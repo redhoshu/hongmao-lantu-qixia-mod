@@ -1,0 +1,153 @@
+﻿项目,环境,结果,证据
+发行构建,本机离线,记录,Route regression: 8/8 passed
+专用服,模拟玩家,通过,dimensions
+专用服,模拟玩家,通过,terrace-79x32x79
+专用服,模拟玩家,通过,meet-before-identity
+专用服,模拟玩家,通过,same-identity-not-counted
+专用服,模拟玩家,通过,visit-and-foes-require-dialogue
+专用服,模拟玩家,通过,dialogue-repeat-no-reward
+专用服,模拟玩家,通过,chapter-one-settled
+专用服,模拟玩家,通过,journal-server-snapshot
+专用服,模拟玩家,通过,journal-isolation
+专用服,模拟玩家,通过,learn-invalid-denied
+专用服,模拟玩家,通过,replay-idempotent
+专用服,模拟玩家,通过,two-player-isolation
+专用服,模拟玩家,通过,skill-prerequisite
+专用服,模拟玩家,通过,learn-repeat-idempotent
+专用服,模拟玩家,通过,skill-unlocked-once
+专用服,模拟玩家,通过,respawn-progress-and-return
+专用服,模拟玩家,通过,switch-route-preserves-acquaintance
+专用服,模拟玩家,通过,path-changhong.yizhaosanshi
+专用服,模拟玩家,通过,path-bingpo.tiannvsanhua
+专用服,模拟玩家,通过,path-yuhua.luohuamantian
+专用服,模拟玩家,通过,path-ziyun.ziqidonglai
+专用服,模拟玩家,通过,path-benlei.benleigungun
+专用服,模拟玩家,通过,path-qingguang.dianshanleiming
+专用服,模拟玩家,通过,path-xuanfeng.fengjuancanyun
+专用服,模拟玩家,通过,path-mojiao.qianshouguanyin
+专用服,模拟玩家,通过,path-combo.qijianhebi
+专用服,模拟玩家,通过,timeline-051
+专用服,模拟玩家,通过,two-distinct-chain-windows
+专用服,模拟玩家,通过,test-entity
+专用服,模拟玩家,通过,single-charge-on-accept
+专用服,模拟玩家,通过,independent-combat
+专用服,模拟玩家,通过,no-early-effect
+专用服,模拟玩家,通过,effect-on-frame-six
+专用服,模拟玩家,通过,same-frame-once-and-recovered
+专用服,模拟玩家,通过,one-poise-per-target
+专用服,模拟玩家,通过,cooldown-no-second-charge
+专用服,模拟玩家,通过,energy-refills-and-caps
+专用服,模拟玩家,通过,second-player-can-start
+专用服,模拟玩家,通过,swap-cancels-before-contact
+专用服,模拟玩家,通过,exhaustion-no-qi-cost
+专用服,模拟玩家,通过,skill-tree-lowers-cost
+专用服,模拟玩家,通过,stagger-interrupts
+专用服,模拟玩家,通过,stagger-expires
+专用服,模拟玩家,记录,[02:08:49] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+跨界与实机,1280×720 GUI 2,通过,disposable-backup
+跨界与实机,1280×720 GUI 2,通过,overworld-to-qixia
+跨界与实机,1280×720 GUI 2,性能待查, Is the server overloaded? Running 5059ms or 101 ticks behind
+跨界与实机,1280×720 GUI 2,通过,music-active
+跨界与实机,1280×720 GUI 2,通过,hub-hongmao-dialogue
+跨界与实机,1280×720 GUI 2,通过,screenshot-talk 1280x720 gui=2.0 area=640x360
+跨界与实机,1280×720 GUI 2,通过,dialogue-escape
+跨界与实机,1280×720 GUI 2,通过,overworld-return-position-and-flag
+跨界与实机,1280×720 GUI 2,通过,screenshot-story 1280x720 gui=2.0 area=640x360
+跨界与实机,1280×720 GUI 2,通过,live-goals
+跨界与实机,1280×720 GUI 2,通过,mouse-tracking
+跨界与实机,1280×720 GUI 2,通过,screenshot-skills 1280x720 gui=2.0 area=640x360
+跨界与实机,1280×720 GUI 2,通过,skill-preview
+跨界与实机,1280×720 GUI 2,通过,screenshot-modal 1280x720 gui=2.0 area=640x360
+跨界与实机,1280×720 GUI 2,通过,preview-no-spend
+跨界与实机,1280×720 GUI 2,通过,server-only-learn
+跨界与实机,1280×720 GUI 2,通过,screenshot-gallery 1280x720 gui=2.0 area=640x360
+跨界与实机,1280×720 GUI 2,通过,repeat-keeps-points
+跨界与实机,1280×720 GUI 2,通过,screenshot-guest 1280x720 gui=2.0 area=640x360
+跨界与实机,1280×720 GUI 2,通过,gallery-expression-R
+跨界与实机,1280×720 GUI 2,通过,gallery-turn
+跨界与实机,1280×720 GUI 2,通过,gallery-back
+跨界与实机,1280×720 GUI 2,通过,reread
+跨界与实机,1280×720 GUI 2,通过,return-to-play
+跨界与实机,1280×720 GUI 2,通过,screenshot-hud 1280x720 gui=2.0 area=640x360
+跨界与实机,1280×720 GUI 2,通过,sound-portal.cross
+跨界与实机,1280×720 GUI 2,通过,sound-npc.greet
+跨界与实机,1280×720 GUI 2,通过,sound-music.explore
+跨界与实机,1280×720 GUI 2,通过,sound-ui.page
+跨界与实机,1280×720 GUI 2,通过,sound-action.contact
+跨界与实机,1280×720 GUI 2,通过,music-left-dimension
+跨界与实机,1280×720 GUI 2,记录,"QA05-AUDIO {music.explore=1, action.contact=1, ui.page=6, portal.cross=1, npc.greet=1}"
+跨界与实机,1280×720 GUI 2,通过,music-start-once
+跨界与实机,1280×720 GUI 2,通过,network-contact-once
+跨界与实机,1280×720 GUI 2,通过,greet-portal-page
+跨界与实机,1280×720 GUI 2,通过,rig-doudou bones=29
+跨界与实机,1280×720 GUI 2,通过,rig-lantu bones=29
+跨界与实机,1280×720 GUI 2,通过,rig-ma_sanniang bones=30
+跨界与实机,1280×720 GUI 2,通过,model-view-0
+跨界与实机,1280×720 GUI 2,通过,model-view-1
+跨界与实机,1280×720 GUI 2,性能待查, Is the server overloaded? Running 13368ms or 267 ticks behind
+跨界与实机,1280×720 GUI 2,通过,model-view-2
+跨界与实机,1280×720 GUI 2,通过,model-view-3
+跨界与实机,1280×720 GUI 2,通过,model-view-4
+跨界与实机,1280×720 GUI 2,通过,model-view-5
+跨界与实机,1280×720 GUI 2,通过,model-view-6
+跨界与实机,1280×720 GUI 2,通过,model-view-7
+跨界与实机,1280×720 GUI 2,通过,model-view-8
+跨界与实机,1280×720 GUI 2,通过,screenshot-fx-0-2 1280x720 gui=2.0 area=640x360
+跨界与实机,1280×720 GUI 2,通过,screenshot-fx-0-4 1280x720 gui=2.0 area=640x360
+跨界与实机,1280×720 GUI 2,通过,screenshot-fx-0-6 1280x720 gui=2.0 area=640x360
+跨界与实机,1280×720 GUI 2,通过,screenshot-fx-1-2 1280x720 gui=2.0 area=640x360
+跨界与实机,1280×720 GUI 2,通过,screenshot-fx-1-4 1280x720 gui=2.0 area=640x360
+跨界与实机,1280×720 GUI 2,通过,screenshot-fx-1-6 1280x720 gui=2.0 area=640x360
+跨界与实机,1280×720 GUI 2,通过,screenshot-fx-2-2 1280x720 gui=2.0 area=640x360
+跨界与实机,1280×720 GUI 2,通过,screenshot-fx-2-4 1280x720 gui=2.0 area=640x360
+跨界与实机,1280×720 GUI 2,通过,screenshot-fx-2-6 1280x720 gui=2.0 area=640x360
+跨界与实机,1280×720 GUI 2,记录,[02:10:03] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+跨界与实机,1280×720 GUI 2,通过,return-title
+重启与重登,1440×900 GUI 3,通过,reopened-player-progress
+重启与重登,1440×900 GUI 3,通过,reopened-terrain-queue cursor=1182
+重启与重登,1440×900 GUI 3,通过,reopen-learned
+重启与重登,1440×900 GUI 3,通过,screenshot-story 1440x900 gui=3.0 area=480x300
+重启与重登,1440×900 GUI 3,通过,live-goals
+重启与重登,1440×900 GUI 3,通过,mouse-tracking
+重启与重登,1440×900 GUI 3,通过,screenshot-skills 1440x900 gui=3.0 area=480x300
+重启与重登,1440×900 GUI 3,通过,skill-preview
+重启与重登,1440×900 GUI 3,通过,screenshot-modal 1440x900 gui=3.0 area=480x300
+重启与重登,1440×900 GUI 3,通过,preview-no-spend
+重启与重登,1440×900 GUI 3,通过,server-only-learn
+重启与重登,1440×900 GUI 3,通过,screenshot-gallery 1440x900 gui=3.0 area=480x300
+重启与重登,1440×900 GUI 3,通过,repeat-keeps-points
+重启与重登,1440×900 GUI 3,通过,screenshot-guest 1440x900 gui=3.0 area=480x300
+重启与重登,1440×900 GUI 3,通过,gallery-expression-R
+重启与重登,1440×900 GUI 3,通过,gallery-turn
+重启与重登,1440×900 GUI 3,通过,gallery-back
+重启与重登,1440×900 GUI 3,通过,return-to-play
+重启与重登,1440×900 GUI 3,通过,screenshot-hud 1440x900 gui=3.0 area=480x300
+重启与重登,1440×900 GUI 3,通过,sound-portal.cross
+重启与重登,1440×900 GUI 3,通过,sound-npc.greet
+重启与重登,1440×900 GUI 3,通过,sound-music.explore
+重启与重登,1440×900 GUI 3,通过,sound-ui.page
+重启与重登,1440×900 GUI 3,通过,sound-action.contact
+重启与重登,1440×900 GUI 3,通过,music-left-dimension
+重启与重登,1440×900 GUI 3,记录,QA05-AUDIO {ui.page=5}
+重启与重登,1440×900 GUI 3,通过,rig-doudou bones=29
+重启与重登,1440×900 GUI 3,通过,rig-lantu bones=29
+重启与重登,1440×900 GUI 3,通过,rig-ma_sanniang bones=30
+重启与重登,1440×900 GUI 3,通过,model-view-0
+重启与重登,1440×900 GUI 3,通过,model-view-1
+重启与重登,1440×900 GUI 3,通过,model-view-2
+重启与重登,1440×900 GUI 3,通过,model-view-3
+重启与重登,1440×900 GUI 3,通过,model-view-4
+重启与重登,1440×900 GUI 3,通过,model-view-5
+重启与重登,1440×900 GUI 3,通过,model-view-6
+重启与重登,1440×900 GUI 3,通过,model-view-7
+重启与重登,1440×900 GUI 3,通过,model-view-8
+重启与重登,1440×900 GUI 3,记录,[02:10:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+重启与重登,1440×900 GUI 3,通过,return-title
+源码复建,全新隔离目录,记录,Route regression: 8/8 passed
+复建,解压源码,通过,交付 JAR 与复建 JAR 逐字节一致
+建模,三套,通过,BBMODEL 方块、UV、层级、纹理、动画引用，GLB 文件与游戏资源重建
+试听,五个样例,通过,OGG 重新编码后解码波形逐样本相同，无峰值溢出
+离线页面,Edge WebGL 2,通过,3 × 20 个片段切换，5 个音频解码，390×844 与 1080×760 视口
+联机,两台设备实连,未执行,集成测试阶段验证
+模型,Blockbench 桌面端回存,未执行,已检查交换格式与结构
+场景,全部技能与连续多次切维度,未执行,阶段 06 逐类抽测与计时

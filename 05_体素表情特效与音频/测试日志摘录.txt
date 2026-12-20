@@ -1,0 +1,166 @@
+﻿[发行构建 | 本机离线]
+Route regression: 8/8 passed
+BUILD SUCCESSFUL in 17s
+
+[专用服 | 模拟玩家]
+QA05-PASS dimensions
+QA05-PASS terrace-79x32x79
+QA05-PASS meet-before-identity
+QA05-PASS same-identity-not-counted
+QA05-PASS visit-and-foes-require-dialogue
+QA05-PASS dialogue-repeat-no-reward
+QA05-PASS chapter-one-settled
+QA05-PASS journal-server-snapshot
+QA05-PASS journal-isolation
+QA05-PASS learn-invalid-denied
+QA05-PASS replay-idempotent
+QA05-PASS two-player-isolation
+QA05-PASS skill-prerequisite
+QA05-PASS learn-repeat-idempotent
+QA05-PASS skill-unlocked-once
+QA05-PASS respawn-progress-and-return
+QA05-PASS switch-route-preserves-acquaintance
+QA05-PASS path-changhong.yizhaosanshi
+QA05-PASS path-bingpo.tiannvsanhua
+QA05-PASS path-yuhua.luohuamantian
+QA05-PASS path-ziyun.ziqidonglai
+QA05-PASS path-benlei.benleigungun
+QA05-PASS path-qingguang.dianshanleiming
+QA05-PASS path-xuanfeng.fengjuancanyun
+QA05-PASS path-mojiao.qianshouguanyin
+QA05-PASS path-combo.qijianhebi
+QA05-PASS timeline-051
+QA05-PASS two-distinct-chain-windows
+QA05-PASS test-entity
+QA05-PASS single-charge-on-accept
+QA05-PASS independent-combat
+QA05-PASS no-early-effect
+QA05-PASS effect-on-frame-six
+QA05-PASS same-frame-once-and-recovered
+QA05-PASS one-poise-per-target
+QA05-PASS cooldown-no-second-charge
+QA05-PASS energy-refills-and-caps
+QA05-PASS second-player-can-start
+QA05-PASS swap-cancels-before-contact
+QA05-PASS exhaustion-no-qi-cost
+QA05-PASS skill-tree-lowers-cost
+QA05-PASS stagger-interrupts
+QA05-PASS stagger-expires
+QA05-END OK
+[02:08:49] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+BUILD SUCCESSFUL in 39s
+
+[跨界与实机 | 1280×720 GUI 2]
+QA05-PASS disposable-backup
+QA05-PASS overworld-to-qixia
+[02:09:21] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 5059ms or 101 ticks behind
+QA05-PASS music-active
+QA05-PASS hub-hongmao-dialogue
+QA05-PASS screenshot-talk 1280x720 gui=2.0 area=640x360
+QA05-PASS dialogue-escape
+QA05-PASS overworld-return-position-and-flag
+QA05-PASS screenshot-story 1280x720 gui=2.0 area=640x360
+QA05-PASS live-goals
+QA05-PASS mouse-tracking
+QA05-PASS screenshot-skills 1280x720 gui=2.0 area=640x360
+QA05-PASS skill-preview
+QA05-PASS screenshot-modal 1280x720 gui=2.0 area=640x360
+QA05-PASS preview-no-spend
+QA05-PASS server-only-learn
+QA05-PASS screenshot-gallery 1280x720 gui=2.0 area=640x360
+QA05-PASS repeat-keeps-points
+QA05-PASS screenshot-guest 1280x720 gui=2.0 area=640x360
+QA05-PASS gallery-expression-R
+QA05-PASS gallery-turn
+QA05-PASS gallery-back
+QA05-PASS reread
+QA05-PASS return-to-play
+QA05-PASS screenshot-hud 1280x720 gui=2.0 area=640x360
+QA05-PASS sound-portal.cross
+QA05-PASS sound-npc.greet
+QA05-PASS sound-music.explore
+QA05-PASS sound-ui.page
+QA05-PASS sound-action.contact
+QA05-PASS music-left-dimension
+QA05-AUDIO {music.explore=1, action.contact=1, ui.page=6, portal.cross=1, npc.greet=1}
+QA05-PASS music-start-once
+QA05-PASS network-contact-once
+QA05-PASS greet-portal-page
+QA05-PASS rig-doudou bones=29
+QA05-PASS rig-lantu bones=29
+QA05-PASS rig-ma_sanniang bones=30
+QA05-PASS model-view-0
+QA05-PASS model-view-1
+[02:09:49] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 13368ms or 267 ticks behind
+QA05-PASS model-view-2
+QA05-PASS model-view-3
+QA05-PASS model-view-4
+QA05-PASS model-view-5
+QA05-PASS model-view-6
+QA05-PASS model-view-7
+QA05-PASS model-view-8
+QA05-PASS screenshot-fx-0-2 1280x720 gui=2.0 area=640x360
+QA05-PASS screenshot-fx-0-4 1280x720 gui=2.0 area=640x360
+QA05-PASS screenshot-fx-0-6 1280x720 gui=2.0 area=640x360
+QA05-PASS screenshot-fx-1-2 1280x720 gui=2.0 area=640x360
+QA05-PASS screenshot-fx-1-4 1280x720 gui=2.0 area=640x360
+QA05-PASS screenshot-fx-1-6 1280x720 gui=2.0 area=640x360
+QA05-PASS screenshot-fx-2-2 1280x720 gui=2.0 area=640x360
+QA05-PASS screenshot-fx-2-4 1280x720 gui=2.0 area=640x360
+QA05-PASS screenshot-fx-2-6 1280x720 gui=2.0 area=640x360
+[02:10:03] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+QA05-PASS return-title
+QA05-END OK
+BUILD SUCCESSFUL in 1m 13s
+
+[重启与重登 | 1440×900 GUI 3]
+QA05-PASS reopened-player-progress
+QA05-PASS reopened-terrain-queue cursor=1182
+QA05-PASS reopen-learned
+QA05-PASS screenshot-story 1440x900 gui=3.0 area=480x300
+QA05-PASS live-goals
+QA05-PASS mouse-tracking
+QA05-PASS screenshot-skills 1440x900 gui=3.0 area=480x300
+QA05-PASS skill-preview
+QA05-PASS screenshot-modal 1440x900 gui=3.0 area=480x300
+QA05-PASS preview-no-spend
+QA05-PASS server-only-learn
+QA05-PASS screenshot-gallery 1440x900 gui=3.0 area=480x300
+QA05-PASS repeat-keeps-points
+QA05-PASS screenshot-guest 1440x900 gui=3.0 area=480x300
+QA05-PASS gallery-expression-R
+QA05-PASS gallery-turn
+QA05-PASS gallery-back
+QA05-PASS return-to-play
+QA05-PASS screenshot-hud 1440x900 gui=3.0 area=480x300
+QA05-PASS sound-portal.cross
+QA05-PASS sound-npc.greet
+QA05-PASS sound-music.explore
+QA05-PASS sound-ui.page
+QA05-PASS sound-action.contact
+QA05-PASS music-left-dimension
+QA05-AUDIO {ui.page=5}
+QA05-PASS rig-doudou bones=29
+QA05-PASS rig-lantu bones=29
+QA05-PASS rig-ma_sanniang bones=30
+QA05-PASS model-view-0
+QA05-PASS model-view-1
+QA05-PASS model-view-2
+QA05-PASS model-view-3
+QA05-PASS model-view-4
+QA05-PASS model-view-5
+QA05-PASS model-view-6
+QA05-PASS model-view-7
+QA05-PASS model-view-8
+[02:10:42] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+QA05-PASS return-title
+QA05-END OK
+BUILD SUCCESSFUL in 38s
+
+[源码复建 | 全新隔离目录]
+Route regression: 8/8 passed
+BUILD SUCCESSFUL in 29s
+
+[SHA256]
+发行 b7afb18da77eb51c44ecdd08270bbb885be184b046957cc6e2c0c6d69bafe16f
+复建 b7afb18da77eb51c44ecdd08270bbb885be184b046957cc6e2c0c6d69bafe16f

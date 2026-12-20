@@ -1,0 +1,6 @@
+﻿事件,曲名,文件,秒,采样率,声道,峰值dBFS,均方根dBFS,首尾采样差,字节
+portal.cross,镜开云涌,portal_cross.ogg,1.84,44100,1,-3.66,-16.25,9.89e-05,16173
+music.explore,雨歇青山,music_explore.ogg,64.0,44100,2,-3.43,-17.51,0.0,816632
+npc.greet,故人相见,npc_greet.ogg,0.78,44100,1,-3.59,-12.87,5.28e-05,8652
+ui.page,书页轻翻,ui_page.ogg,0.26,44100,1,-3.49,-20.43,5.21e-05,6184
+action.contact,气劲相接,action_contact.ogg,0.57,44100,1,-3.73,-17.12,7.31e-05,8548
