@@ -1,0 +1,115 @@
+﻿[发行构建 | 离线 Gradle]
+Route regression: 8/8 passed
+BUILD SUCCESSFUL in 15s
+
+[专用服 | 回环专用服和测试玩家]
+QA04-PASS dimensions
+QA04-PASS terrace-79x32x79
+QA04-PASS meet-before-identity
+QA04-PASS same-identity-not-counted
+QA04-PASS visit-and-foes-require-dialogue
+QA04-PASS dialogue-repeat-no-reward
+QA04-PASS chapter-one-settled
+QA04-PASS journal-server-snapshot
+QA04-PASS journal-isolation
+QA04-PASS learn-invalid-denied
+QA04-PASS replay-idempotent
+QA04-PASS two-player-isolation
+QA04-PASS skill-prerequisite
+QA04-PASS learn-repeat-idempotent
+QA04-PASS skill-unlocked-once
+QA04-PASS respawn-progress-and-return
+QA04-PASS switch-route-preserves-acquaintance
+QA04-PASS timeline-051
+QA04-PASS two-distinct-chain-windows
+QA04-PASS test-entity
+QA04-PASS single-charge-on-accept
+QA04-PASS independent-combat
+QA04-PASS no-early-effect
+QA04-PASS effect-on-frame-six
+QA04-PASS same-frame-once-and-recovered
+QA04-PASS one-poise-per-target
+QA04-PASS cooldown-no-second-charge
+QA04-PASS energy-refills-and-caps
+QA04-PASS second-player-can-start
+QA04-PASS swap-cancels-before-contact
+QA04-PASS exhaustion-no-qi-cost
+QA04-PASS skill-tree-lowers-cost
+QA04-PASS stagger-interrupts
+QA04-PASS stagger-expires
+QA04-END OK
+[01:26:20] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+BUILD SUCCESSFUL in 37s
+
+[首次进入 | 1280×720 / GUI 2]
+QA04-PASS overworld-to-qixia
+[01:27:08] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 3499ms or 69 ticks behind
+QA04-PASS hub-hongmao-dialogue
+QA04-PASS screenshot-talk 1280x720 gui=2.0 area=640x360
+QA04-PASS dialogue-escape
+QA04-PASS overworld-return-position-and-flag
+QA04-PASS screenshot-story 1280x720 gui=2.0 area=640x360
+QA04-PASS live-goals
+QA04-PASS mouse-tracking
+QA04-PASS screenshot-skills 1280x720 gui=2.0 area=640x360
+QA04-PASS skill-preview
+QA04-PASS screenshot-modal 1280x720 gui=2.0 area=640x360
+QA04-PASS preview-no-spend
+QA04-PASS server-only-learn
+QA04-PASS screenshot-gallery 1280x720 gui=2.0 area=640x360
+QA04-PASS repeat-keeps-points
+QA04-PASS screenshot-guest 1280x720 gui=2.0 area=640x360
+QA04-PASS gallery-turn
+QA04-PASS gallery-back
+QA04-PASS reread
+QA04-PASS return-to-play
+QA04-PASS screenshot-hud 1280x720 gui=2.0 area=640x360
+QA04-PASS rig-doudou bones=11
+QA04-PASS rig-lantu bones=12
+QA04-PASS rig-ma_sanniang bones=11
+QA04-PASS model-view-0
+QA04-PASS model-view-1
+QA04-PASS model-view-2
+[01:27:35] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+QA04-PASS return-title
+QA04-END OK
+BUILD SUCCESSFUL in 1m 15s
+
+[重新进入 | 1440×900 / GUI 3]
+QA04-PASS reopened-player-progress
+QA04-PASS reopened-terrain-queue cursor=394
+QA04-PASS reopen-learned
+QA04-PASS screenshot-story 1440x900 gui=3.0 area=480x300
+QA04-PASS live-goals
+QA04-PASS mouse-tracking
+QA04-PASS screenshot-skills 1440x900 gui=3.0 area=480x300
+QA04-PASS skill-preview
+QA04-PASS screenshot-modal 1440x900 gui=3.0 area=480x300
+QA04-PASS preview-no-spend
+QA04-PASS server-only-learn
+QA04-PASS screenshot-gallery 1440x900 gui=3.0 area=480x300
+QA04-PASS repeat-keeps-points
+QA04-PASS screenshot-guest 1440x900 gui=3.0 area=480x300
+QA04-PASS gallery-turn
+QA04-PASS gallery-back
+QA04-PASS return-to-play
+QA04-PASS screenshot-hud 1440x900 gui=3.0 area=480x300
+QA04-PASS rig-doudou bones=11
+QA04-PASS rig-lantu bones=12
+QA04-PASS rig-ma_sanniang bones=11
+QA04-PASS model-view-0
+QA04-PASS model-view-1
+QA04-PASS model-view-2
+[01:28:09] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2010ms or 40 ticks behind
+[01:28:15] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+QA04-PASS return-title
+QA04-END OK
+BUILD SUCCESSFUL in 39s
+
+[解包复建 | 离线 Gradle]
+Route regression: 8/8 passed
+BUILD SUCCESSFUL in 18s
+
+[JAR SHA-256]
+交付    e4e427f99a3e2b1edad15f21637eff0c34a351a36d375f803099a74665e6f428
+解包复建 e4e427f99a3e2b1edad15f21637eff0c34a351a36d375f803099a74665e6f428

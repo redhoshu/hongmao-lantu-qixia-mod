@@ -1,0 +1,102 @@
+﻿环节,环境,结果,项目或证据
+发行构建,离线 Gradle,通过,路线回归 8/8
+专用服,回环专用服和测试玩家,通过,dimensions
+专用服,回环专用服和测试玩家,通过,terrace-79x32x79
+专用服,回环专用服和测试玩家,通过,meet-before-identity
+专用服,回环专用服和测试玩家,通过,same-identity-not-counted
+专用服,回环专用服和测试玩家,通过,visit-and-foes-require-dialogue
+专用服,回环专用服和测试玩家,通过,dialogue-repeat-no-reward
+专用服,回环专用服和测试玩家,通过,chapter-one-settled
+专用服,回环专用服和测试玩家,通过,journal-server-snapshot
+专用服,回环专用服和测试玩家,通过,journal-isolation
+专用服,回环专用服和测试玩家,通过,learn-invalid-denied
+专用服,回环专用服和测试玩家,通过,replay-idempotent
+专用服,回环专用服和测试玩家,通过,two-player-isolation
+专用服,回环专用服和测试玩家,通过,skill-prerequisite
+专用服,回环专用服和测试玩家,通过,learn-repeat-idempotent
+专用服,回环专用服和测试玩家,通过,skill-unlocked-once
+专用服,回环专用服和测试玩家,通过,respawn-progress-and-return
+专用服,回环专用服和测试玩家,通过,switch-route-preserves-acquaintance
+专用服,回环专用服和测试玩家,通过,timeline-051
+专用服,回环专用服和测试玩家,通过,two-distinct-chain-windows
+专用服,回环专用服和测试玩家,通过,test-entity
+专用服,回环专用服和测试玩家,通过,single-charge-on-accept
+专用服,回环专用服和测试玩家,通过,independent-combat
+专用服,回环专用服和测试玩家,通过,no-early-effect
+专用服,回环专用服和测试玩家,通过,effect-on-frame-six
+专用服,回环专用服和测试玩家,通过,same-frame-once-and-recovered
+专用服,回环专用服和测试玩家,通过,one-poise-per-target
+专用服,回环专用服和测试玩家,通过,cooldown-no-second-charge
+专用服,回环专用服和测试玩家,通过,energy-refills-and-caps
+专用服,回环专用服和测试玩家,通过,second-player-can-start
+专用服,回环专用服和测试玩家,通过,swap-cancels-before-contact
+专用服,回环专用服和测试玩家,通过,exhaustion-no-qi-cost
+专用服,回环专用服和测试玩家,通过,skill-tree-lowers-cost
+专用服,回环专用服和测试玩家,通过,stagger-interrupts
+专用服,回环专用服和测试玩家,通过,stagger-expires
+专用服,回环专用服和测试玩家,已记录,All dimensions are saved
+首次进入,1280×720 / GUI 2,通过,overworld-to-qixia
+首次进入,1280×720 / GUI 2,观察到延迟,Is the server overloaded? Running 3499ms or 69 ticks behind
+首次进入,1280×720 / GUI 2,通过,hub-hongmao-dialogue
+首次进入,1280×720 / GUI 2,通过,screenshot-talk 1280x720 gui=2.0 area=640x360
+首次进入,1280×720 / GUI 2,通过,dialogue-escape
+首次进入,1280×720 / GUI 2,通过,overworld-return-position-and-flag
+首次进入,1280×720 / GUI 2,通过,screenshot-story 1280x720 gui=2.0 area=640x360
+首次进入,1280×720 / GUI 2,通过,live-goals
+首次进入,1280×720 / GUI 2,通过,mouse-tracking
+首次进入,1280×720 / GUI 2,通过,screenshot-skills 1280x720 gui=2.0 area=640x360
+首次进入,1280×720 / GUI 2,通过,skill-preview
+首次进入,1280×720 / GUI 2,通过,screenshot-modal 1280x720 gui=2.0 area=640x360
+首次进入,1280×720 / GUI 2,通过,preview-no-spend
+首次进入,1280×720 / GUI 2,通过,server-only-learn
+首次进入,1280×720 / GUI 2,通过,screenshot-gallery 1280x720 gui=2.0 area=640x360
+首次进入,1280×720 / GUI 2,通过,repeat-keeps-points
+首次进入,1280×720 / GUI 2,通过,screenshot-guest 1280x720 gui=2.0 area=640x360
+首次进入,1280×720 / GUI 2,通过,gallery-turn
+首次进入,1280×720 / GUI 2,通过,gallery-back
+首次进入,1280×720 / GUI 2,通过,reread
+首次进入,1280×720 / GUI 2,通过,return-to-play
+首次进入,1280×720 / GUI 2,通过,screenshot-hud 1280x720 gui=2.0 area=640x360
+首次进入,1280×720 / GUI 2,通过,rig-doudou bones=11
+首次进入,1280×720 / GUI 2,通过,rig-lantu bones=12
+首次进入,1280×720 / GUI 2,通过,rig-ma_sanniang bones=11
+首次进入,1280×720 / GUI 2,通过,model-view-0
+首次进入,1280×720 / GUI 2,通过,model-view-1
+首次进入,1280×720 / GUI 2,通过,model-view-2
+首次进入,1280×720 / GUI 2,已记录,All dimensions are saved
+首次进入,1280×720 / GUI 2,通过,return-title
+重新进入,1440×900 / GUI 3,通过,reopened-player-progress
+重新进入,1440×900 / GUI 3,通过,reopened-terrain-queue cursor=394
+重新进入,1440×900 / GUI 3,通过,reopen-learned
+重新进入,1440×900 / GUI 3,通过,screenshot-story 1440x900 gui=3.0 area=480x300
+重新进入,1440×900 / GUI 3,通过,live-goals
+重新进入,1440×900 / GUI 3,通过,mouse-tracking
+重新进入,1440×900 / GUI 3,通过,screenshot-skills 1440x900 gui=3.0 area=480x300
+重新进入,1440×900 / GUI 3,通过,skill-preview
+重新进入,1440×900 / GUI 3,通过,screenshot-modal 1440x900 gui=3.0 area=480x300
+重新进入,1440×900 / GUI 3,通过,preview-no-spend
+重新进入,1440×900 / GUI 3,通过,server-only-learn
+重新进入,1440×900 / GUI 3,通过,screenshot-gallery 1440x900 gui=3.0 area=480x300
+重新进入,1440×900 / GUI 3,通过,repeat-keeps-points
+重新进入,1440×900 / GUI 3,通过,screenshot-guest 1440x900 gui=3.0 area=480x300
+重新进入,1440×900 / GUI 3,通过,gallery-turn
+重新进入,1440×900 / GUI 3,通过,gallery-back
+重新进入,1440×900 / GUI 3,通过,return-to-play
+重新进入,1440×900 / GUI 3,通过,screenshot-hud 1440x900 gui=3.0 area=480x300
+重新进入,1440×900 / GUI 3,通过,rig-doudou bones=11
+重新进入,1440×900 / GUI 3,通过,rig-lantu bones=12
+重新进入,1440×900 / GUI 3,通过,rig-ma_sanniang bones=11
+重新进入,1440×900 / GUI 3,通过,model-view-0
+重新进入,1440×900 / GUI 3,通过,model-view-1
+重新进入,1440×900 / GUI 3,通过,model-view-2
+重新进入,1440×900 / GUI 3,观察到延迟,Is the server overloaded? Running 2010ms or 40 ticks behind
+重新进入,1440×900 / GUI 3,已记录,All dimensions are saved
+重新进入,1440×900 / GUI 3,通过,return-title
+解包复建,离线 Gradle,通过,路线回归 8/8
+一致性,JAR,通过,e4e427f99a3e2b1edad15f21637eff0c34a351a36d375f803099a74665e6f428
+模型,离线结构检查,通过,三套骨骼层级、网格、UV、内嵌纹理、七段动作名称、JAR 内资源一致
+模型,从源码包重新运行本地脚本,通过,三人共十二个文件及江湖志底图与交付结果一致
+预览,Edge / WebGL 2,通过,1080×760 下切换角色与七段动作，暂停、复位、环绕。390×844 下检查无横向溢出
+后续验收,Blockbench,未执行,手动导入、编辑与回存
+后续验收,真实联机,未执行,两台客户端联入同一专用服并发推进
+后续验收,压力与性能,未执行,持续帧率、极端连续切维度与快速关服
