@@ -1,0 +1,9 @@
+# 构建产物与运行目录不入库
+build/
+run/
+out/
+.gradle/
+.idea/
+*.jar
+*.zip
+*.log

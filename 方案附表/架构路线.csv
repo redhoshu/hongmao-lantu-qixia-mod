@@ -1,0 +1,7 @@
+﻿次序,现有入口,重构边界,必须保持的行为
+1,QixiaVolume及构建配置,版本和启动检查与玩法注册分开,普通门可回退且独服不加载客户端渲染类
+2,QixiaScenery及QixiaSites和QixiaRoads,地标表提供稳定ID并保留专用生成器,地图标记与实际落点同源
+3,QixiaChapters及QixiaHeroEntity,章节条件读取结识等玩家事实并统一结算,可恢复且重复触发不重复奖励
+4,QixiaArtCast及QixiaSkillFx和QixiaSwingAnim,服务端动作时间轴与客户端演出订阅分开,动作中断后清理挂起的声音和特效
+5,QixiaSkillTree及QixiaQi,保留原树和真气并给新增状态独立字段,重登不叠加加成且资源扣除一次
+6,QixiaAtlasScreen及QixiaPanelScreen,视图只读玩家快照与地点数据,切屏不修改章节且多人互不污染
