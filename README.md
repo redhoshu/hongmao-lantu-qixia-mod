@@ -22,6 +22,21 @@
 | `stage14` | 伞阵与侠影 | 伞坊、反手剑、角弓、结伴 |
 | `stage15` | 山河与重锋 | 山河图、兵器架、酒器、NPC 刷新 |
 
+## 下载构建产物
+
+阶段 15 的可运行包挂在 **Releases**（不占仓库体积）：
+
+**https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage15**
+
+| 附件 | 说明 |
+|---|---|
+| `guoman-16.81.0-stage15.1.jar` | Mod 本体（17.3 MB） |
+| `guoman-16.81.0-stage15.1-src.zip` | 对应源码包（18.9 MB） |
+| `SHA256.txt` | 全部产物的校验和，下载后可核对 |
+| `INSTALL-zh.md` | 装机与操作说明 |
+
+其余 14 个阶段的 jar / 源码包目前只在本机，暂未挂出。
+
 ## 不放进仓库的东西
 
 构建产物不入库（见 `.gitignore`）：`*.jar`、`*.zip`、`build/`、`run/`、`.gradle/`。
@@ -37,20 +52,19 @@ C:\Users\zhangjiaqing\Documents\Codex\2026-12-12\e-deepseek-workspace-doubao\out
 
 ## 常用命令
 
-git 用的是便携版，没装进系统 PATH：
+git 与 gh 都是便携版，目录已加入用户 PATH（新开的终端直接可用）：
 
 ```powershell
-$git = 'E:\deepseek-workspace\tools\PortableGit\cmd\git.exe'
 cd 'E:\deepseek-workspace\虹猫蓝兔七侠传git文件'
 
-& $git log --oneline --decorate --graph     # 15 个阶段一览
-& $git show stage08 --stat                  # 阶段 08 改了什么
-& $git diff stage13 stage14                 # 13→14 的差异
-& $git checkout stage08                     # 回到阶段 08（只读查看）
-& $git switch main                          # 回到最新
+git log --oneline --decorate --graph     # 15 个阶段一览
+git show stage08 --stat                  # 阶段 08 改了什么
+git diff stage13 stage14                 # 13→14 的差异
+git checkout stage08                     # 回到阶段 08（只读查看）
+git switch main                          # 回到最新
 ```
 
-想把 git 加进系统 PATH（以后直接敲 `git`）：把 `E:\deepseek-workspace\tools\PortableGit\cmd` 加到用户环境变量 PATH 即可。
+推送凭据由 `gh auth setup-git` 接管（token 存在 Windows 凭据管理器），不需要再手填密码；对 GitHub 的访问走本机 FlClash 代理 `127.0.0.1:7890`。
 
 ## 许可
 
@@ -66,4 +80,5 @@ cd 'E:\deepseek-workspace\虹猫蓝兔七侠传git文件'
 
 ## 后续
 
-- 大文件（jar/zip）不上仓库，需要发布时走 GitHub Releases 或 Git LFS。
+- 其余阶段如需对外发布，同样按 `stage15` 的方式各开一个 Release 挂 jar + 源码包。
+- 若单个附件超过 100 MB，需要改走 Git LFS 或拆分分卷。
