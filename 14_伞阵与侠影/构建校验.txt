@@ -1,0 +1,8 @@
+guoman-16.81.0-stage14.3.jar
+SHA-256  7b24c127c8f0867b9c8d8a3d8b3666b1c6e184ce8bc848bf7047ccd257b00a91
+源码包  3eafe4e7818e20a6b8d4b848c51eddda5e39460763b55673f6666275318bc623
+解压源码重建  7b24c127c8f0867b9c8d8a3d8b3666b1c6e184ce8bc848bf7047ccd257b00a91
+路线  8/8
+场景  37/37
+联调音频记录  [['专用服', 496, []], ['客户端联调', 521, ['[06:09:16] [Sound engine/ERROR] [mojang/OpenAlUtil]: Stop: Invalid name parameter.']], ['客户端重登', 207, []], ['反手剑与伞坊复测', 6, []]]
+伞坊实战 MP4  story15 366 27.45
