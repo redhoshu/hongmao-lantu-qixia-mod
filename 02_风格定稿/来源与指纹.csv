@@ -1,0 +1,30 @@
+﻿对应样例,文件或条目,SHA256,用途,授权状态
+01,E:\deepseek-workspace\doubao\虹猫蓝兔七侠传-mod\06_美术资产\03_美术_模型_场景\角色模型_GPT版\gpt版建模\1._虹猫_长虹少剑主.bbmodel,778014a38827745aeaba1e65280a05bc45a19ffeed45d16702387d5e0343b8ae,指定源母版,用户提供，授权进行中，内部评审
+02,E:\deepseek-workspace\doubao\虹猫蓝兔七侠传-mod\06_美术资产\03_美术_模型_场景\角色模型_全套v6\01_bbmodel\lantu.bbmodel,755b0b571dad8e8b61e77607b711f8904f95fa70d636d33c004f7ac3c030c1c0,改造源件,用户提供，授权进行中，内部评审
+02,E:\deepseek-workspace\doubao\虹猫蓝兔七侠传-mod\06_美术资产\03_美术_模型_场景\典藏高清图\IMG_0014.JPG,415255445f840621a184fb7256f90267670c6e1470376bfe219e23e0671c0f4d,仅作本地服色参考,用户提供，授权进行中，内部评审
+05,E:\deepseek-workspace\doubao\虹猫蓝兔七侠传-mod\06_美术资产\03_美术_模型_场景\建筑包\02_预览图\yuchan_gong_front.png,c996afc71e4398fdfea1675c893908969a27df129e1352a48aa744987331c167,截取建筑正视图合成环境,用户提供，授权进行中，内部评审
+03,E:\deepseek-workspace\doubao\虹猫蓝兔七侠传-mod\01_主工程\guoman\src\main\resources\assets\guoman\models\item\qixia_changhong_sword.json,109f403f8b1895dec5709905f866f061694b9d51d7ecb560d7fc1e62fe18c979,主工程显示配置,用户提供，授权进行中，内部评审
+03,E:\deepseek-workspace\doubao\虹猫蓝兔七侠传-mod\01_主工程\guoman\src\main\resources\assets\guoman\models\item\qixia_changhong_sword.obj,25b5cd64fa2b381721acee489a21fbc9049983a5e16f033c265fdcf1c5fdf883,同一几何,用户提供，授权进行中，内部评审
+03,E:\deepseek-workspace\doubao\虹猫蓝兔七侠传-mod\01_主工程\guoman\src\main\resources\assets\guoman\textures\item\qixia_changhong_sword.png,fd0ab45fa68f014d1551cab401d0496d1b38120afcc54697c7010c41336c3627,同一贴图,用户提供，授权进行中，内部评审
+01/03/04,E:\deepseek-workspace\doubao\虹猫蓝兔七侠传-mod\03_发布包\guoman-16.81.0.jar,af80c22848cd41fb406c7774b6c8d9d5ccecc5e3414a39cea236c3faebe3cc62,目标运行包,用户提供，授权进行中，内部评审
+04,E:\deepseek-workspace\doubao\虹猫蓝兔七侠传-mod\03_发布包\guoman-16.81.0-src.zip,8715fd4d4a9b37c5e6d66b5b54023f33935edbf5aeac97932f0ba65fd22af9fe,核对渲染与时间标记逻辑,用户提供，授权进行中，内部评审
+01,E:\deepseek-workspace\doubao\虹猫蓝兔七侠传-mod\03_发布包\guoman-16.81.0.jar!/assets/guoman/rig/hongmao.json,3f4476482edf457f22d2f732da54f22defe70bff4dc71a935ce8b2e1308e9392,JAR内的对照资源,用户提供，授权进行中，内部评审
+01,E:\deepseek-workspace\doubao\虹猫蓝兔七侠传-mod\03_发布包\guoman-16.81.0.jar!/assets/guoman/textures/entity/qixia/hongmao.png,0ec878cbfc87675062a8c1c62b39abcbd1a28878c585622372984e339f77096c,JAR内的对照资源,用户提供，授权进行中，内部评审
+03,E:\deepseek-workspace\doubao\虹猫蓝兔七侠传-mod\03_发布包\guoman-16.81.0.jar!/assets/guoman/models/item/qixia_changhong_sword.json,465751c967be5be7cce8a8812e909a05178d1e67bec74e0965d9e9bee5cda1aa,JAR内的对照资源,用户提供，授权进行中，内部评审
+03,E:\deepseek-workspace\doubao\虹猫蓝兔七侠传-mod\03_发布包\guoman-16.81.0.jar!/assets/guoman/models/item/qixia_changhong_sword.obj,25b5cd64fa2b381721acee489a21fbc9049983a5e16f033c265fdcf1c5fdf883,JAR内的对照资源,用户提供，授权进行中，内部评审
+03,E:\deepseek-workspace\doubao\虹猫蓝兔七侠传-mod\03_发布包\guoman-16.81.0.jar!/assets/guoman/textures/item/qixia_changhong_sword.png,fd0ab45fa68f014d1551cab401d0496d1b38120afcc54697c7010c41336c3627,JAR内的对照资源,用户提供，授权进行中，内部评审
+04,E:\deepseek-workspace\doubao\虹猫蓝兔七侠传-mod\03_发布包\guoman-16.81.0.jar!/assets/guoman/meshes/skill/051.qmsh,21ce546ea4a24cad52a04886f97993eb0aac44d5ca836948e26e3321a308c468,JAR内的对照资源,用户提供，授权进行中，内部评审
+04,E:\deepseek-workspace\doubao\虹猫蓝兔七侠传-mod\03_发布包\guoman-16.81.0-src.zip!/src/main/java/com/guoman/dimension/client/fx/QixiaSkillParticle.java,467d42b52d9ea680e610f3a882bba63ee72ff10856a56840032b2eefac11203c,静态核对源码,来源及许可待核
+04,E:\deepseek-workspace\doubao\虹猫蓝兔七侠传-mod\03_发布包\guoman-16.81.0-src.zip!/src/main/java/com/guoman/dimension/volumes/qixia/fx/QixiaSkillFx.java,609c60015cf26f46d4107c0d0100b316c7b0b8353f30ae67562820451898f1e2,静态核对源码,来源及许可待核
+04,E:\deepseek-workspace\doubao\虹猫蓝兔七侠传-mod\03_发布包\guoman-16.81.0-src.zip!/src/main/java/com/guoman/dimension/volumes/qixia/fx/QixiaArtFx.java,e790e7d8e30a995164e28b87beed6a3cb59688b763c76a1ae3c0f315a80b4113,静态核对源码,来源及许可待核
+04,E:\deepseek-workspace\doubao\虹猫蓝兔七侠传-mod\03_发布包\guoman-16.81.0-src.zip!/src/main/java/com/guoman/dimension/client/fx/QixiaSkillMesh.java,d4c8ca9c2a400fbf581f106110471f8b5ea1ae817db0dd9d9c0ee0cc7a0ecec7,静态核对源码,来源及许可待核
+02,E:\deepseek-workspace\doubao\虹猫蓝兔七侠传-mod\03_发布包\guoman-16.81.0-src.zip!/src/main/java/com/guoman/dimension/client/QixiaClientEvents.java,bd72f895bff8110ad49e7f694a0b33c0361bf611a407dbc4768661695b060122,静态核对源码,来源及许可待核
+本轮输出,lantu_meeting_v001.bbmodel,f4759f000629faa7c31087b9edf97055cce9e430c43648c745929135b729a59d,2026-12-13 本地编辑或渲染，v001,衍生样例，仅内部评审
+本轮输出,lantu_meeting_v001.png,b30032852728e26dbe5ab80be5ea26c5f22ad218bfb470e147f44c04c7af4120,2026-12-13 本地编辑或渲染，v001,衍生样例，仅内部评审
+本轮输出,七侠绘卷_五项交互样例.html,0397cad2cf7af0635a2633ec99d712318af2dccf6595e2d2069f0c142155cfb3,2026-12-13 本地编辑或渲染，v001,衍生样例，仅内部评审
+本轮输出,玉蟾初会.png,a39b7631df5ec91694bd64e4cd6b042200dc4d5ed095bc7ba7c6556efe5b035a,2026-12-13 本地编辑或渲染，v001,衍生样例，仅内部评审
+本轮输出,预览/01_虹猫母版.png,216ced432e4abbed7d50bd19ee2d56fbab2aa9712430ffe06d67cb51614097d9,2026-12-13 本地编辑或渲染，v001,衍生样例，仅内部评审
+本轮输出,预览/02_蓝兔会面.png,0e848723be47b5b730e7430c3f9e30f08105820e5a323419219706717866d609,2026-12-13 本地编辑或渲染，v001,衍生样例，仅内部评审
+本轮输出,预览/03_第三人称.png,5edd26d57262d30505d14ce9f84b9bfe5872c9967e6f533f09731b3a3abcebb6,2026-12-13 本地编辑或渲染，v001,衍生样例，仅内部评审
+本轮输出,预览/04_技能节奏.png,a535bff6073cb1c11213e224a0a3d50d7f6213a52452a63adde046d3bb26e3b8,2026-12-13 本地编辑或渲染，v001,衍生样例，仅内部评审
+本轮输出,预览/05_玉蟾初会.png,e766c3c9b208f6673dd351b1157b92af78214b83ba71809968c00e3122711cb9,2026-12-13 本地编辑或渲染，v001,衍生样例，仅内部评审
