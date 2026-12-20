@@ -1,0 +1,52 @@
+﻿检查组,测试项,结果,证据或范围
+开发专用服,dimensions,通过,server.log
+开发专用服,terrace-79x32x79,通过,server.log
+开发专用服,meet-before-identity,通过,server.log
+开发专用服,same-identity-not-counted,通过,server.log
+开发专用服,visit-and-foes-require-dialogue,通过,server.log
+开发专用服,dialogue-repeat-no-reward,通过,server.log
+开发专用服,chapter-one-settled,通过,server.log
+开发专用服,replay-idempotent,通过,server.log
+开发专用服,two-player-isolation,通过,server.log
+开发专用服,skill-prerequisite,通过,server.log
+开发专用服,skill-unlocked-once,通过,server.log
+开发专用服,respawn-progress-and-return,通过,server.log
+开发专用服,switch-route-preserves-acquaintance,通过,server.log
+开发专用服,timeline-051,通过,server.log
+开发专用服,two-distinct-chain-windows,通过,server.log
+开发专用服,test-entity,通过,server.log
+开发专用服,single-charge-on-accept,通过,server.log
+开发专用服,independent-combat,通过,server.log
+开发专用服,no-early-effect,通过,server.log
+开发专用服,effect-on-frame-six,通过,server.log
+开发专用服,same-frame-once-and-recovered,通过,server.log
+开发专用服,one-poise-per-target,通过,server.log
+开发专用服,cooldown-no-second-charge,通过,server.log
+开发专用服,energy-refills-and-caps,通过,server.log
+开发专用服,second-player-can-start,通过,server.log
+开发专用服,swap-cancels-before-contact,通过,server.log
+开发专用服,exhaustion-no-qi-cost,通过,server.log
+开发专用服,skill-tree-lowers-cost,通过,server.log
+开发专用服,stagger-interrupts,通过,server.log
+开发专用服,stagger-expires,通过,server.log
+客户端跨界,overworld-to-qixia,通过,trip.log
+客户端跨界,hub-hongmao-dialogue,通过,trip.log
+客户端跨界,overworld-return-position-and-flag,通过,trip.log
+客户端跨界,in-world-preview-0,通过,trip.log
+客户端跨界,in-world-preview-1,通过,trip.log
+客户端跨界,in-world-preview-2,通过,trip.log
+客户端重登,reopened-player-progress,通过,reopen.log
+客户端重登,reopened-terrain-queue cursor=394,通过,reopen.log
+客户端重登,in-world-preview-0,通过,reopen.log
+客户端重登,in-world-preview-1,通过,reopen.log
+客户端重登,in-world-preview-2,通过,reopen.log
+编译,重复制包,通过,c38fb2d6ec9d62d2cb5548f70a8be4958ea471bb564b9d2795f3adfef0c8cfeb
+独立回归,RouteRegression,通过,8/8
+服务器,结构实际尺寸,通过,36/36，麒麟台 79×32×79
+资源,游戏客户端加载日志,通过,未再出现 guoman 模型加载错误及物品缺图告警
+资源,64 个 OBJ 模型 JSON 的结构化差异核对,通过,仅改第三人称的左右手显示字段，未逐件实机验收
+资源,19 份骨架和 435 张特效条带、140 份 QMSH2,通过,文件与发布版逐字节一致，JSON 可解析，PNG 可校验，网格头有效
+性能,首次传送与首批建筑生成,待优化,出现服务器落后警告，未设帧率目标
+联机,两个真实客户端同时连接,未验收,本轮使用本地服务与 FakePlayer
+外观,全动作和全部角色模型完整性,待复核,目前仅验证部分关键帧与固定角度
+兼容,完整外部 Mod 组合及旧存档,未测试,隔离环境未加载可选模组，旧档不在目标范围

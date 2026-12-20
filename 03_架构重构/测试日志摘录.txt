@@ -1,0 +1,67 @@
+[release.log]
+Route regression: 8/8 passed
+BUILD SUCCESSFUL in 15s
+
+[server.log]
+虹猫蓝兔大世界 16.81.0-stage03.1 (guoman)
+[00:55:32] [Server thread/INFO] [minecraft/DedicatedServer]: Done (4.807s)! For help, type "help"
+[00:55:33] [Server thread/INFO] [co.gu.di.GuomanMod/]: [七侠] 场景自检：36/36 结构可用
+QA03-PASS dimensions
+QA03-PASS terrace-79x32x79
+QA03-PASS meet-before-identity
+QA03-PASS same-identity-not-counted
+QA03-PASS visit-and-foes-require-dialogue
+QA03-PASS dialogue-repeat-no-reward
+QA03-PASS chapter-one-settled
+QA03-PASS replay-idempotent
+QA03-PASS two-player-isolation
+QA03-PASS skill-prerequisite
+QA03-PASS skill-unlocked-once
+QA03-PASS respawn-progress-and-return
+QA03-PASS switch-route-preserves-acquaintance
+QA03-PASS timeline-051
+QA03-PASS two-distinct-chain-windows
+QA03-PASS test-entity
+QA03-PASS single-charge-on-accept
+QA03-PASS independent-combat
+QA03-PASS no-early-effect
+QA03-PASS effect-on-frame-six
+QA03-PASS same-frame-once-and-recovered
+QA03-PASS one-poise-per-target
+QA03-PASS cooldown-no-second-charge
+QA03-PASS energy-refills-and-caps
+QA03-PASS second-player-can-start
+QA03-PASS swap-cancels-before-contact
+QA03-PASS exhaustion-no-qi-cost
+QA03-PASS skill-tree-lowers-cost
+QA03-PASS stagger-interrupts
+QA03-PASS stagger-expires
+QA03-END OK
+BUILD SUCCESSFUL in 37s
+
+[trip.log]
+虹猫蓝兔大世界 16.81.0-stage03.1 (guoman)
+[00:56:11] [Server thread/INFO] [co.gu.di.GuomanMod/]: [七侠] 场景自检：36/36 结构可用
+[00:56:16] [Server thread/INFO] [co.gu.di.GuomanMod/]: [七侠] Dev 进入次元，落点 BlockPos{x=0, y=96, z=0}（未选身份）
+QA03-PASS overworld-to-qixia
+[00:56:17] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 3523ms or 70 ticks behind
+[00:56:24] [Server thread/INFO] [co.gu.di.GuomanMod/]: [七侠] 场景落成：qixia_qilin_terrace @ BlockPos{x=-119, y=97, z=72} (79×79×32，0环) 陈设 4 件
+QA03-PASS hub-hongmao-dialogue
+[00:56:24] [Server thread/INFO] [co.gu.di.GuomanMod/]: [七侠] Dev 离开次元
+QA03-PASS overworld-return-position-and-flag
+QA03-PASS in-world-preview-0
+QA03-PASS in-world-preview-1
+QA03-PASS in-world-preview-2
+QA03-END OK
+BUILD SUCCESSFUL in 40s
+
+[reopen.log]
+虹猫蓝兔大世界 16.81.0-stage03.1 (guoman)
+[00:56:50] [Server thread/INFO] [co.gu.di.GuomanMod/]: [七侠] 场景自检：36/36 结构可用
+QA03-PASS reopened-player-progress
+QA03-PASS reopened-terrain-queue cursor=394
+QA03-PASS in-world-preview-0
+QA03-PASS in-world-preview-1
+QA03-PASS in-world-preview-2
+QA03-END OK
+BUILD SUCCESSFUL in 25s
