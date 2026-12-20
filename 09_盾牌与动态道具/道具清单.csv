@@ -1,0 +1,5 @@
+﻿物品,注册ID,模型,贴图,贴图尺寸,项目参考文件,参考SHA256,来源,授权状态
+虹猫的竹剑,guoman:qixia_zhu_jian,assets/guoman/models/item/qixia_zhu_jian.json,assets/guoman/textures/item/qixia_zhu_jian.png,128×128,背着竹子剑的虹猫.png,a6a7186736414e3098b3d98d5e4253f883cb6fe1cf6161a741df5fc0610dda88,本地手工程序绘制，依据用户截图与描述,授权进行中，内部非商用
+大奔的芭蕉扇,guoman:qixia_bajiao_shan,assets/guoman/models/item/qixia_bajiao_shan.json,assets/guoman/textures/item/qixia_bajiao_shan.png,256×256,大奔扇风.png,2b64e2c6b2828fe4e43a60ec6dce2bfbf3e3ce667cc4f913b58f7574383be76a,本地手工程序绘制，依据用户截图与描述,授权进行中，内部非商用
+招魂引解药,guoman:qixia_zhaohunyin_jieyao,assets/guoman/models/item/qixia_zhaohunyin_jieyao.json,assets/guoman/textures/item/qixia_zhaohunyin_jieyao.png,256×256,解药照片.png,d0c46b757335794b06bd7fe1dec1d52dd3d08589b8f4448002986c978951d6ef,本地手工程序绘制，依据用户截图与描述,授权进行中，内部非商用
+流星锤,guoman:qixia_liuxing_chui,assets/guoman/models/item/qixia_liuxing_chui.json,assets/guoman/textures/item/qixia_liuxing_chui.png,256×256,猪无戒用流星锤.png,7c36457b1f5f86cefee53bafa4d103d4fd293d6a9e1b0e098832fe87e517cafb,本地手工程序绘制，依据用户截图与描述,授权进行中，内部非商用
