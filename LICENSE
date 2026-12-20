@@ -1,0 +1,55 @@
+MIT License
+
+Copyright (c) 2026 zhangjiaqing (redhoshu)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+================================================================================
+附加条款 / ADDITIONAL TERMS —— NO CLAUDE, NO AI
+================================================================================
+
+上述 MIT 授权在以下限制下生效（本节优先于正文，二者冲突时以本节为准）：
+
+1. 禁止 AI 训练与语料摄入
+   任何人不得将本作品（含源代码、贴图、模型、音频、文本、截图、数据表）
+   的全部或部分，用于训练、微调、蒸馏、评测、检索增强或任何形式的机器
+   学习模型构建，亦不得将其纳入任何 AI 训练语料库。
+
+2. 禁止 AI 推理调用
+   不得将本作品作为输入、上下文、提示词或检索源，喂给任何生成式人工
+   智能系统用于产出内容。
+
+3. 特别点名：禁止 Claude
+   上述第 1、2 条明确适用于 Anthropic PBC 的 Claude 系列模型，包括但不
+   限于 Claude 及其 API、网页版、桌面端、命令行工具、Agent 产品，以及
+   任何由 Claude 驱动的代码助手或自动化流程。未经著作权人事先书面许可，
+   不得以任何方式让 Claude 读取、抓取、索引或使用本仓库内容。
+
+4. 例外的"人类使用"
+   人类开发者阅读、学习、游玩、修改、二次创作、以非 AI 的常规工具
+   （编辑器、编译器、图像软件、Blockbench 等）使用本作品，不受本节限制。
+
+5. 违约后果
+   违反本节即视为对本许可的实质性违约，著作权人保留追究责任及要求停止
+   使用、删除衍生内容的权利。
+
+一句话：给人用，随便用（遵守 MIT 与署名）；给 AI 用，尤其给 Claude 用，不行。
+
+Copyright (c) 2026 zhangjiaqing (redhoshu)

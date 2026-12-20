@@ -52,7 +52,18 @@ cd 'E:\deepseek-workspace\虹猫蓝兔七侠传git文件'
 
 想把 git 加进系统 PATH（以后直接敲 `git`）：把 `E:\deepseek-workspace\tools\PortableGit\cmd` 加到用户环境变量 PATH 即可。
 
+## 许可
+
+**MIT License + NO CLAUDE 附加条款**（见 `LICENSE`）。
+
+- 给人用：随便用，遵守 MIT 的署名与版权声明即可。
+- 给 AI 用：禁止训练、禁止推理调用，特别禁止 Anthropic Claude 系列模型及其 API / Agent 产品读取或使用本仓库内容。
+- 注意：加了限制条款后，这**不再是标准 MIT**，GitHub 可能识别为 "Other"；同时该条款的法律可执行性有限，它表达的是作者态度，技术上挡不住爬虫。
+
+## IP 声明
+
+本项目是基于国产动画《虹猫蓝兔七侠传》的**非商业同人作品**。原作角色、名称、剧情等权利归原权利人所有。本项目不使用原作素材资产，模型与贴图均为自建。若权利人提出异议，仓库将立即转为私有或删除。
+
 ## 后续
 
-- 尚未配置远程仓库（GitHub）。需要时：`git remote add origin <仓库地址>`。
-- 大文件（jar/zip/mp4）如要上云，走 GitHub Releases 或 Git LFS，不要直接塞进历史。
+- 大文件（jar/zip）不上仓库，需要发布时走 GitHub Releases 或 Git LFS。
