@@ -1,0 +1,353 @@
+﻿[交付构建]
+Route regression: 8/8 passed
+BUILD SUCCESSFUL in 16s
+SHA-256 80309b3a444d5a7d9cb4d0ec57daaa318719ab02c14e38ec7067316b8298c3f5
+
+[从压缩包复建]
+Route regression: 8/8 passed
+BUILD SUCCESSFUL in 17s
+SHA-256 80309b3a444d5a7d9cb4d0ec57daaa318719ab02c14e38ec7067316b8298c3f5
+
+[专用服]
+QA06-PASS dimensions
+QA06-PASS terrace-79x32x79
+QA06-PASS meet-before-identity
+QA06-PASS same-identity-not-counted
+QA06-PASS visit-and-foes-require-dialogue
+QA06-PASS dialogue-repeat-no-reward
+QA06-PASS chapter-one-settled
+QA06-PASS journal-server-snapshot
+QA06-PASS journal-isolation
+QA06-PASS learn-invalid-denied
+QA06-PASS replay-idempotent
+QA06-PASS two-player-isolation
+QA06-PASS skill-prerequisite
+QA06-PASS learn-repeat-idempotent
+QA06-PASS skill-unlocked-once
+QA06-PASS respawn-progress-and-return
+QA06-PASS switch-route-preserves-acquaintance
+QA06-PASS index-size-118
+QA06-PASS first-only-and-milestone
+QA06-PASS observation-reward-no-repeat
+QA06-PASS real-cow-loot-habitats
+QA06-PASS query-all-pages-118
+QA06-PASS flight-start
+QA06-PASS flight-reset
+QA06-PASS flight-external-grant
+QA06-PASS faction-before-MA_SANNIANG
+QA06-PASS convert-once-MA_SANNIANG
+QA06-PASS owned-ally-MA_SANNIANG
+QA06-PASS companion-bag-reload-MA_SANNIANG
+QA06-PASS faction-before-MO_JIAO_XIAOBING
+QA06-PASS convert-once-MO_JIAO_XIAOBING
+QA06-PASS owned-ally-MO_JIAO_XIAOBING
+QA06-PASS companion-bag-reload-MO_JIAO_XIAOBING
+QA06-PASS forge-north-39-cells-and-clear
+QA06-PASS forge-east-39-cells-and-clear
+QA06-PASS forge-south-39-cells-and-clear
+QA06-PASS forge-west-39-cells-and-clear
+QA06-PASS invalid-fuel-no-consume
+QA06-PASS one-coal
+QA06-PASS two-batches-remaining-heat
+QA06-PASS dan-match-zhenqi_dan
+QA06-PASS dan-match-huiqi_dan
+QA06-PASS dan-match-ximai_dan
+QA06-PASS fresh-wine-age-weighting
+QA06-PASS full-tank-no-dup
+QA06-PASS open-vat-pauses
+QA06-PASS sealed-vat-resumes
+QA06-PASS vanilla-bottle-roundtrip
+QA06-PASS still-fuel-front
+QA06-PASS all-eight-wine-recipes
+QA06-PASS tower-start
+QA06-PASS interrupted-no-free-wine
+QA06-PASS distill-sugar-3000mb
+QA06-PASS path-changhong.yizhaosanshi
+QA06-PASS path-bingpo.tiannvsanhua
+QA06-PASS path-yuhua.luohuamantian
+QA06-PASS path-ziyun.ziqidonglai
+QA06-PASS path-benlei.benleigungun
+QA06-PASS path-qingguang.dianshanleiming
+QA06-PASS path-xuanfeng.fengjuancanyun
+QA06-PASS path-mojiao.qianshouguanyin
+QA06-PASS path-combo.qijianhebi
+QA06-PASS timeline-051
+QA06-PASS two-distinct-chain-windows
+QA06-PASS test-entity
+QA06-PASS single-charge-on-accept
+QA06-PASS independent-combat
+QA06-PASS no-early-effect
+QA06-PASS effect-on-frame-six
+QA06-PASS same-frame-once-and-recovered
+QA06-PASS one-poise-per-target
+QA06-PASS cooldown-no-second-charge
+QA06-PASS energy-refills-and-caps
+QA06-PASS second-player-can-start
+QA06-PASS swap-cancels-before-contact
+QA06-PASS exhaustion-no-qi-cost
+QA06-PASS skill-tree-lowers-cost
+QA06-PASS stagger-interrupts
+QA06-PASS stagger-expires
+QA06-PASS classic-single-queue
+QA06-PASS classic-windup
+QA06-PASS classic-contact
+QA06-PASS skill-friendly-guard
+QA06-PASS dash-blocked-by-wall
+QA06-PASS unarmed-1
+QA06-PASS unarmed-2
+QA06-PASS unarmed-3
+QA06-PASS unarmed-4
+QA06-PASS miss-breaks-combo
+QA06-PASS npc-windup
+QA06-PASS npc-lost-target-no-charge
+QA06-PASS flow-add-target
+QA06-PASS flow-live-target
+QA06-PASS flow-protected-classes
+QA06-PASS flow-friendly-guard
+QA06-PASS flow-switch-restarts
+QA06-PASS flow-parry-once-energy
+QA06-PASS flow-parry-refractory
+QA06-PASS flow-parry-expiry
+QA06-PASS flow-break-opens
+QA06-PASS flow-finisher-start
+QA06-PASS flow-contested
+QA06-PASS flow-no-early-damage
+QA06-PASS flow-swap-releases
+QA06-PASS flow-second-claim
+QA06-PASS flow-range-interrupt
+QA06-PASS flow-reacquire
+QA06-PASS flow-logout-release
+QA06-PASS flow-hit-and-recovery
+QA06-PASS flow-chapter-credit-once
+QA06-PASS flow-recovery-end
+QA06-PASS dance-lock-HEI_XIAOHU
+QA06-PASS dance-dodge-HEI_XIAOHU
+QA06-PASS dance-no-tracking-HEI_XIAOHU
+QA06-PASS dance-target-gone-HEI_XIAOHU
+QA06-PASS dance-lock-ZHU_WUJIE
+QA06-PASS dance-dodge-ZHU_WUJIE
+QA06-PASS dance-no-tracking-ZHU_WUJIE
+QA06-PASS dance-target-gone-ZHU_WUJIE
+QA06-PASS dance-lock-NIU_XUANFENG
+QA06-PASS dance-dodge-NIU_XUANFENG
+QA06-PASS dance-no-tracking-NIU_XUANFENG
+QA06-PASS dance-target-gone-NIU_XUANFENG
+QA06-PASS dance-lock-QI_CAI_ZHU
+QA06-PASS dance-dodge-QI_CAI_ZHU
+QA06-PASS dance-no-tracking-QI_CAI_ZHU
+QA06-PASS dance-target-gone-QI_CAI_ZHU
+QA06-PASS dance-poise-interrupt
+QA06-PASS dance-phase-0
+QA06-PASS dance-damage-gate-0
+QA06-PASS dance-phase-1
+QA06-PASS dance-damage-gate-1
+QA06-PASS dance-phase-2
+QA06-PASS dance-inner-and-outer-safe
+QA06-PASS story-56-open-close
+QA06-PASS flow-no-early-buffer
+QA06-PASS flow-4tick-input
+QA06-PASS flow-buffer-plays-once
+QA06-PASS flow-buffer-out-of-reach
+QA06-PASS dance-bounded-WU_YI_SHI_CHU
+QA06-PASS dance-bounded-SHI_FEN_CHANG_JIAN
+QA06-PASS dance-bounded-BAI_LI_TIAO_YI
+QA06-PASS dance-bounded-QIAN_ZAI_NAN_FENG
+QA06-PASS dance-bounded-WAN_ZHONG_ZHU_MU
+QA06-PASS dance-bounded-WANG_ZHE_WU_DI
+QA06-PASS dance-bounded-CHAO_FAN_RU_SHENG
+QA06-PASS story-seated-reload
+QA06-PASS dance-no-distant-chunk-tickets
+QA06-END OK
+BUILD SUCCESSFUL in 39s
+
+[1280×720 首次进入]
+QA06-PASS disposable-backup
+QA06-PASS overworld-to-qixia
+[04:34:33] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 3893ms or 77 ticks behind
+QA06-PASS music-active
+QA06-PASS hub-hongmao-dialogue
+QA06-PASS screenshot-talk 1280x720 gui=2.0 area=640x360
+QA06-PASS dialogue-escape
+QA06-PASS overworld-return-position-and-flag
+QA06-PASS screenshot-story 1280x720 gui=2.0 area=640x360
+QA06-PASS live-goals
+QA06-PASS mouse-tracking
+QA06-PASS screenshot-skills 1280x720 gui=2.0 area=640x360
+QA06-PASS skill-preview
+QA06-PASS screenshot-modal 1280x720 gui=2.0 area=640x360
+QA06-PASS preview-no-spend
+QA06-PASS server-only-learn
+[04:34:53] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 4652ms or 93 ticks behind
+QA06-PASS screenshot-gallery 1280x720 gui=2.0 area=640x360
+QA06-PASS repeat-keeps-points
+QA06-PASS screenshot-guest 1280x720 gui=2.0 area=640x360
+QA06-PASS gallery-expression-R
+QA06-PASS gallery-turn
+QA06-PASS gallery-back
+QA06-PASS reread
+QA06-PASS return-to-play
+QA06-PASS screenshot-hud 1280x720 gui=2.0 area=640x360
+QA06-PASS sound-portal.cross
+QA06-PASS sound-npc.greet
+QA06-PASS sound-music.explore
+QA06-PASS sound-ui.page
+QA06-PASS sound-action.contact
+QA06-PASS music-left-dimension
+QA06-PASS music-start-once
+QA06-PASS network-contact-once
+QA06-PASS greet-portal-page
+QA06-PASS screenshot-directory 1280x720 gui=2.0 area=640x360
+QA06-PASS screenshot-blue 1280x720 gui=2.0 area=640x360
+QA06-PASS screenshot-search 1280x720 gui=2.0 area=640x360
+QA06-PASS screenshot-drops 1280x720 gui=2.0 area=640x360
+QA06-PASS screenshot-habitats 1280x720 gui=2.0 area=640x360
+QA06-PASS screenshot-cult 1280x720 gui=2.0 area=640x360
+QA06-PASS screenshot-foe 1280x720 gui=2.0 area=640x360
+QA06-PASS screenshot-flower 1280x720 gui=2.0 area=640x360
+QA06-PASS screenshot-manual 1280x720 gui=2.0 area=640x360
+QA06-PASS sword-render-state
+QA06-PASS live-flight-17t
+QA06-PASS screenshot-flight 1280x720 gui=2.0 area=640x360
+QA06-FLIGHT mayfly=false flying=false active=false
+QA06-PASS live-flight-off
+QA06-PASS screenshot-forge 1280x720 gui=2.0 area=640x360
+QA06-PASS screenshot-story-opening 1280x720 gui=2.0 area=640x360
+QA06-PASS screenshot-boss-line 1280x720 gui=2.0 area=640x360
+QA06-PASS screenshot-evade 1280x720 gui=2.0 area=640x360
+QA06-PASS drama-boss-frame
+QA06-PASS screenshot-poise 1280x720 gui=2.0 area=640x360
+QA06-PASS screenshot-finisher 1280x720 gui=2.0 area=640x360
+QA06-PASS drama-live-finish
+QA06-PASS screenshot-impact 1280x720 gui=2.0 area=640x360
+QA06-PASS drama-live-release
+QA06-PASS live-scene-captures
+QA06-PASS role-bindings-32-clips-124
+QA06-PASS vanilla-poses-83-samples-364-cycles
+QA06-PASS 21-rigs-6-actions
+QA06-PASS rig-doudou bones=29
+QA06-PASS rig-lantu bones=29
+QA06-PASS rig-ma_sanniang bones=30
+QA06-PASS model-view-0
+QA06-PASS model-view-1
+QA06-PASS model-view-2
+QA06-PASS model-view-3
+QA06-PASS model-view-4
+QA06-PASS model-view-5
+QA06-PASS model-view-6
+QA06-PASS model-view-7
+QA06-PASS model-view-8
+QA06-PASS model-view-9
+QA06-PASS model-view-10
+QA06-PASS model-view-11
+QA06-PASS model-view-12
+QA06-PASS model-view-13
+QA06-PASS model-view-14
+QA06-PASS model-view-15
+QA06-PASS model-view-16
+QA06-PASS model-view-17
+QA06-PASS model-view-18
+QA06-PASS model-view-19
+QA06-PASS model-view-20
+QA06-PASS model-view-21
+QA06-PASS model-view-22
+QA06-PASS model-view-23
+QA06-PASS model-view-24
+QA06-PASS screenshot-fx-0-2 1280x720 gui=2.0 area=640x360
+QA06-PASS screenshot-fx-0-4 1280x720 gui=2.0 area=640x360
+QA06-PASS screenshot-fx-0-6 1280x720 gui=2.0 area=640x360
+QA06-PASS screenshot-fx-1-2 1280x720 gui=2.0 area=640x360
+QA06-PASS screenshot-fx-1-4 1280x720 gui=2.0 area=640x360
+QA06-PASS screenshot-fx-1-6 1280x720 gui=2.0 area=640x360
+QA06-PASS screenshot-fx-2-2 1280x720 gui=2.0 area=640x360
+QA06-PASS screenshot-fx-2-4 1280x720 gui=2.0 area=640x360
+QA06-PASS screenshot-fx-2-6 1280x720 gui=2.0 area=640x360
+QA06-PASS return-title
+QA06-END OK
+BUILD SUCCESSFUL in 1m 21s
+
+[1440×900 重进]
+QA06-PASS reopened-player-progress
+QA06-PASS reopened-terrain-queue cursor=1379
+QA06-PASS reopen-learned
+QA06-PASS screenshot-story 1440x900 gui=3.0 area=480x300
+QA06-PASS live-goals
+QA06-PASS mouse-tracking
+QA06-PASS screenshot-skills 1440x900 gui=3.0 area=480x300
+QA06-PASS skill-preview
+QA06-PASS screenshot-modal 1440x900 gui=3.0 area=480x300
+QA06-PASS preview-no-spend
+QA06-PASS server-only-learn
+QA06-PASS screenshot-gallery 1440x900 gui=3.0 area=480x300
+QA06-PASS repeat-keeps-points
+QA06-PASS screenshot-guest 1440x900 gui=3.0 area=480x300
+QA06-PASS gallery-expression-R
+QA06-PASS gallery-turn
+QA06-PASS gallery-back
+QA06-PASS return-to-play
+QA06-PASS screenshot-hud 1440x900 gui=3.0 area=480x300
+QA06-PASS sound-portal.cross
+QA06-PASS sound-npc.greet
+QA06-PASS sound-music.explore
+QA06-PASS sound-ui.page
+QA06-PASS sound-action.contact
+QA06-PASS music-left-dimension
+QA06-PASS pin-reopened
+QA06-PASS screenshot-directory 1440x900 gui=3.0 area=480x300
+QA06-PASS screenshot-blue 1440x900 gui=3.0 area=480x300
+QA06-PASS screenshot-search 1440x900 gui=3.0 area=480x300
+QA06-PASS screenshot-drops 1440x900 gui=3.0 area=480x300
+QA06-PASS screenshot-habitats 1440x900 gui=3.0 area=480x300
+QA06-PASS screenshot-cult 1440x900 gui=3.0 area=480x300
+QA06-PASS screenshot-foe 1440x900 gui=3.0 area=480x300
+QA06-PASS screenshot-flower 1440x900 gui=3.0 area=480x300
+QA06-PASS screenshot-manual 1440x900 gui=3.0 area=480x300
+QA06-PASS sword-render-state
+QA06-PASS live-flight-17t
+QA06-PASS screenshot-flight 1440x900 gui=3.0 area=480x300
+QA06-FLIGHT mayfly=false flying=false active=false
+QA06-PASS live-flight-off
+QA06-PASS screenshot-forge 1440x900 gui=3.0 area=480x300
+QA06-PASS screenshot-story-opening 1440x900 gui=3.0 area=480x300
+QA06-PASS screenshot-boss-line 1440x900 gui=3.0 area=480x300
+QA06-PASS screenshot-evade 1440x900 gui=3.0 area=480x300
+QA06-PASS drama-boss-frame
+QA06-PASS screenshot-poise 1440x900 gui=3.0 area=480x300
+QA06-PASS screenshot-finisher 1440x900 gui=3.0 area=480x300
+QA06-PASS drama-live-finish
+QA06-PASS screenshot-impact 1440x900 gui=3.0 area=480x300
+QA06-PASS drama-live-release
+QA06-PASS live-scene-captures
+QA06-PASS role-bindings-32-clips-124
+QA06-PASS vanilla-poses-83-samples-364-cycles
+QA06-PASS 21-rigs-6-actions
+QA06-PASS rig-doudou bones=29
+QA06-PASS rig-lantu bones=29
+QA06-PASS rig-ma_sanniang bones=30
+QA06-PASS model-view-0
+QA06-PASS model-view-1
+QA06-PASS model-view-2
+QA06-PASS model-view-3
+QA06-PASS model-view-4
+QA06-PASS model-view-5
+QA06-PASS model-view-6
+QA06-PASS model-view-7
+QA06-PASS model-view-8
+QA06-PASS model-view-9
+QA06-PASS model-view-10
+QA06-PASS model-view-11
+QA06-PASS model-view-12
+QA06-PASS model-view-13
+QA06-PASS model-view-14
+QA06-PASS model-view-15
+QA06-PASS model-view-16
+QA06-PASS model-view-17
+QA06-PASS model-view-18
+QA06-PASS model-view-19
+QA06-PASS model-view-20
+QA06-PASS model-view-21
+QA06-PASS model-view-22
+QA06-PASS model-view-23
+QA06-PASS model-view-24
+QA06-PASS return-title
+QA06-END OK
+BUILD SUCCESSFUL in 1m 1s
