@@ -1,0 +1,119 @@
+﻿实体注册名,角色或资料键,阵营或场景,资料来源,说明
+guoman:qixia_hero_hongmao,虹猫,正派,工程角色条目,运行时注册表与角色资料
+guoman:qixia_hero_lantu,蓝兔,正派,工程角色条目,运行时注册表与角色资料
+guoman:qixia_hero_shali,莎丽,正派,工程角色条目,运行时注册表与角色资料
+guoman:qixia_hero_daben,大奔,正派,工程角色条目,运行时注册表与角色资料
+guoman:qixia_hero_tiaotiao,跳跳,正派,工程角色条目,运行时注册表与角色资料
+guoman:qixia_hero_doudou,逗逗,正派,工程角色条目,运行时注册表与角色资料
+guoman:qixia_hero_dada,达达,正派,工程角色条目,运行时注册表与角色资料
+guoman:qixia_elder,白猫,正派,工程角色条目,运行时注册表与角色资料
+guoman:qixia_cast_da_ben_ganniang,大奔干娘,正派,工程角色条目,运行时注册表与角色资料
+guoman:qixia_cast_zi_tu_shinv,紫兔侍女,正派,工程角色条目,运行时注册表与角色资料
+guoman:qixia_maid,玉蟾女仆,随主人,工程角色条目,运行时注册表与角色资料
+guoman:qixia_zheng_pai_bing,正派白衣兵,正派,工程角色条目,运行时注册表与角色资料
+guoman:qixia_lou_luo,魔教喽啰,魔教,工程角色条目,运行时注册表与角色资料
+guoman:qixia_ying_wei,魔教影卫,魔教,工程角色条目,运行时注册表与角色资料
+guoman:qixia_zhu_wujie,猪无戒,魔教,工程角色条目,运行时注册表与角色资料
+guoman:qixia_niu_xuanfeng,牛旋风,魔教,工程角色条目,运行时注册表与角色资料
+guoman:qixia_hei_xiaohu,黑小虎,魔教,工程角色条目,运行时注册表与角色资料
+guoman:qixia_cast_ma_sanniang,马三娘,魔教,工程角色条目,运行时注册表与角色资料
+guoman:qixia_cast_mo_jiao_xiaobing,魔教小兵,魔教,工程角色条目,运行时注册表与角色资料
+guoman:qixia_cast_heihu_guard,黑虎崖亲兵,魔教,工程角色条目,运行时注册表与角色资料
+guoman:qixia_mo_jiao_jin,魔教·金旗兵,魔教,工程角色条目,运行时注册表与角色资料
+guoman:qixia_mo_jiao_mu,魔教·木旗兵,魔教,工程角色条目,运行时注册表与角色资料
+guoman:qixia_mo_jiao_shui,魔教·水旗兵,魔教,工程角色条目,运行时注册表与角色资料
+guoman:qixia_mo_jiao_huo,魔教·火旗兵,魔教,工程角色条目,运行时注册表与角色资料
+guoman:qixia_mo_jiao_tu,魔教·土旗兵,魔教,工程角色条目,运行时注册表与角色资料
+guoman:qixia_gong_shou,魔教弓手,魔教,工程角色条目,运行时注册表与角色资料
+guoman:qixia_lei_shou,魔教雷手,魔教,工程角色条目,运行时注册表与角色资料
+guoman:qixia_yi_shi,魔教医师,魔教,工程角色条目,运行时注册表与角色资料
+guoman:qixia_chi_hou,魔教斥候,魔教,工程角色条目,运行时注册表与角色资料
+guoman:qixia_ju_mang,巨蟒,山野凶兽,工程角色条目,运行时注册表与角色资料
+guoman:qixia_qi_cai_zhu,七彩蜘蛛,山野凶兽,工程角色条目,运行时注册表与角色资料
+guoman:qixia_heart_tiger,黑心虎,魔教,工程角色条目,运行时注册表与角色资料
+guoman:qixia_qilin,玉麒麟,灵兽,工程角色条目,运行时注册表与角色资料
+guoman:qixia_training_dummy,练功木桩,中立,运行时登记,训练用实体
+minecraft:ender_dragon,ender_dragon,END,r582 迁移,
+minecraft:allay,allay,OVERWORLD,r582 迁移,
+minecraft:axolotl,axolotl,WATER,r582 迁移,
+minecraft:bat,bat,OVERWORLD,r582 迁移,
+minecraft:bee,bee,OVERWORLD,r582 迁移,
+minecraft:camel,camel,OVERWORLD,r582 迁移,
+minecraft:cat,cat,OVERWORLD,r582 迁移,有原创短篇
+minecraft:cave_spider,cave_spider,OVERWORLD,r582 迁移,有原创短篇
+minecraft:chicken,chicken,OVERWORLD,r582 迁移,
+minecraft:cod,cod,WATER,r582 迁移,有原创短篇
+minecraft:cow,cow,OVERWORLD,r582 迁移,有原创短篇
+minecraft:creeper,creeper,OVERWORLD,r582 迁移,
+minecraft:dolphin,dolphin,WATER,r582 迁移,
+minecraft:donkey,donkey,OVERWORLD,r582 迁移,有原创短篇
+minecraft:drowned,drowned,WATER,r582 迁移,有原创短篇
+minecraft:elder_guardian,elder_guardian,WATER,r582 迁移,有原创短篇
+minecraft:enderman,enderman,END,r582 迁移,
+minecraft:endermite,endermite,END,r582 迁移,
+minecraft:end_crystal,end_crystal,END,r582 迁移,
+minecraft:evoker,evoker,OVERWORLD,r582 迁移,有原创短篇
+minecraft:fox,fox,OVERWORLD,r582 迁移,
+minecraft:frog,frog,WATER,r582 迁移,
+minecraft:ghast,ghast,NETHER,r582 迁移,有原创短篇
+minecraft:giant,giant,OVERWORLD,r582 迁移,有原创短篇
+minecraft:glow_squid,glow_squid,WATER,r582 迁移,
+minecraft:goat,goat,OVERWORLD,r582 迁移,
+minecraft:guardian,guardian,WATER,r582 迁移,有原创短篇
+minecraft:hoglin,hoglin,NETHER,r582 迁移,
+minecraft:horse,horse,OVERWORLD,r582 迁移,有原创短篇
+minecraft:husk,husk,OVERWORLD,r582 迁移,有原创短篇
+minecraft:illusioner,illusioner,OVERWORLD,r582 迁移,有原创短篇
+minecraft:iron_golem,iron_golem,OVERWORLD,r582 迁移,有原创短篇
+minecraft:llama,llama,OVERWORLD,r582 迁移,
+minecraft:magma_cube,magma_cube,NETHER,r582 迁移,有原创短篇
+minecraft:mooshroom,mooshroom,OVERWORLD,r582 迁移,
+minecraft:mule,mule,OVERWORLD,r582 迁移,有原创短篇
+minecraft:ocelot,ocelot,OVERWORLD,r582 迁移,有原创短篇
+minecraft:panda,panda,OVERWORLD,r582 迁移,
+minecraft:parrot,parrot,OVERWORLD,r582 迁移,有原创短篇
+minecraft:phantom,phantom,OVERWORLD,r582 迁移,
+minecraft:pig,pig,OVERWORLD,r582 迁移,有原创短篇
+minecraft:piglin,piglin,NETHER,r582 迁移,
+minecraft:piglin_brute,piglin_brute,NETHER,r582 迁移,有原创短篇
+minecraft:pillager,pillager,OVERWORLD,r582 迁移,有原创短篇
+minecraft:polar_bear,polar_bear,OVERWORLD,r582 迁移,有原创短篇
+minecraft:pufferfish,pufferfish,WATER,r582 迁移,有原创短篇
+minecraft:rabbit,rabbit,OVERWORLD,r582 迁移,有原创短篇
+minecraft:ravager,ravager,OVERWORLD,r582 迁移,
+minecraft:salmon,salmon,WATER,r582 迁移,有原创短篇
+minecraft:sheep,sheep,OVERWORLD,r582 迁移,有原创短篇
+minecraft:shulker,shulker,END,r582 迁移,
+minecraft:silverfish,silverfish,OVERWORLD,r582 迁移,有原创短篇
+minecraft:skeleton,skeleton,OVERWORLD,r582 迁移,有原创短篇
+minecraft:skeleton_horse,skeleton_horse,OVERWORLD,r582 迁移,有原创短篇
+minecraft:slime,slime,OVERWORLD,r582 迁移,有原创短篇
+minecraft:sniffer,sniffer,OVERWORLD,r582 迁移,
+minecraft:snow_golem,snow_golem,OVERWORLD,r582 迁移,有原创短篇
+minecraft:spider,spider,OVERWORLD,r582 迁移,有原创短篇
+minecraft:squid,squid,WATER,r582 迁移,有原创短篇
+minecraft:stray,stray,OVERWORLD,r582 迁移,
+minecraft:strider,strider,NETHER,r582 迁移,
+minecraft:tadpole,tadpole,WATER,r582 迁移,
+minecraft:trader_llama,trader_llama,OVERWORLD,r582 迁移,有原创短篇
+minecraft:tropical_fish,tropical_fish,WATER,r582 迁移,有原创短篇
+minecraft:turtle,turtle,WATER,r582 迁移,有原创短篇
+minecraft:vex,vex,OVERWORLD,r582 迁移,有原创短篇
+minecraft:villager,villager,OVERWORLD,r582 迁移,有原创短篇
+minecraft:vindicator,vindicator,OVERWORLD,r582 迁移,有原创短篇
+minecraft:wandering_trader,wandering_trader,OVERWORLD,r582 迁移,
+minecraft:warden,warden,OVERWORLD,r582 迁移,
+minecraft:witch,witch,OVERWORLD,r582 迁移,有原创短篇
+minecraft:wither,wither,NETHER,r582 迁移,
+minecraft:wither_skeleton,wither_skeleton,NETHER,r582 迁移,有原创短篇
+minecraft:wolf,wolf,OVERWORLD,r582 迁移,有原创短篇
+minecraft:zoglin,zoglin,NETHER,r582 迁移,
+minecraft:zombie,zombie,OVERWORLD,r582 迁移,
+minecraft:zombie_horse,zombie_horse,OVERWORLD,r582 迁移,有原创短篇
+minecraft:zombie_villager,zombie_villager,OVERWORLD,r582 迁移,有原创短篇
+minecraft:zombified_piglin,zombified_piglin,NETHER,r582 迁移,
+minecraft:blaze,blaze,NETHER,r582 迁移,有原创短篇
+minecraft:armor_stand,armor_stand,OVERWORLD,r582 迁移,有原创短篇
+minecraft:armadillo,armadillo,OVERWORLD,1.21 新增,
+minecraft:bogged,bogged,OVERWORLD,1.21 新增,
+minecraft:breeze,breeze,OVERWORLD,1.21 新增,

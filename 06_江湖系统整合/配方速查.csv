@@ -1,0 +1,22 @@
+﻿名称,注册名或内部配方键,设备,投入,排列或工序,每批产出
+御剑心诀,guoman:qixia_yujian_scroll,工作台,minecraft:paper ×3、minecraft:gold_ingot ×1、minecraft:lapis_lazuli ×2、minecraft:feather ×1,无序,1
+七侠全录,guoman:qixia_bestiary,工作台,minecraft:paper ×3、minecraft:leather ×2、minecraft:ink_sac ×1,无序,1
+玉蟾桂花糕,guoman:qixia_maid_cake,工作台,minecraft:wheat ×2、minecraft:sugar ×1、minecraft:egg ×1,无序,2
+七侠锻造台,guoman:qixia_forge,工作台,I=minecraft:iron_ingot、S=minecraft:stone_bricks,有序 ISI / S·S / ISI,1
+锻造锤,guoman:qixia_forge_hammer,工作台,minecraft:iron_block ×1、minecraft:stick ×2,无序,1
+营造尺,guoman:qixia_still_kit,工作台,P=minecraft:paper、M=minecraft:mud_bricks、K=guoman:qixia_still,有序 PMP / MKM / PMP,1
+出液口,guoman:qixia_still,工作台,C=minecraft:copper_block、B=minecraft:mud_bricks、M=minecraft:blast_furnace,有序 ·C· / BMB / BBB,1
+酒曲,guoman:qixia_qu,工作台,minecraft:wheat ×2、minecraft:sugar ×1,无序,2
+酒缸,guoman:qixia_brew_keg,工作台,X=minecraft:terracotta,有序 XXX / X·X / XXX,1
+九窍金丹炉,guoman:qixia_alchemy_furnace,工作台,minecraft:copper_ingot ×4、minecraft:iron_ingot ×2、minecraft:gold_ingot ×1、minecraft:redstone ×2,无序,1
+浊酒,zhuojiu,蒸馏塔,小麦或甘蔗 ×1、酒曲 ×1、不加配味,发酵 600 刻，供热蒸馏 400 刻,3000 mB
+烧刀子,shaodaozi,蒸馏塔,小麦或甘蔗 ×1、酒曲 ×1、糖,发酵 600 刻，供热蒸馏 400 刻,3000 mB
+女儿红,nverhong,蒸馏塔,小麦或甘蔗 ×1、酒曲 ×1、甜浆果,发酵 600 刻，供热蒸馏 400 刻,3000 mB
+竹叶青,zhuyeqing,蒸馏塔,小麦或甘蔗 ×1、酒曲 ×1、竹子,发酵 600 刻，供热蒸馏 400 刻,3000 mB
+桂花酿,guihuayun,蒸馏塔,小麦或甘蔗 ×1、酒曲 ×1、蜜脾或蜂蜜瓶,发酵 600 刻，供热蒸馏 400 刻,3000 mB
+青梅煮酒,qingmei,蒸馏塔,小麦或甘蔗 ×1、酒曲 ×1、苹果,发酵 600 刻，供热蒸馏 400 刻,3000 mB
+雪魄,xuepo,蒸馏塔,小麦或甘蔗 ×1、酒曲 ×1、发光浆果,发酵 600 刻，供热蒸馏 400 刻,3000 mB
+醉仙酿,zuixian,蒸馏塔,小麦或甘蔗 ×1、酒曲 ×1、紫颂果,发酵 600 刻，供热蒸馏 400 刻,3000 mB
+回气丹,huiqi_dan,炼丹炉,发光浆果 ×2、糖 ×1,炉内配方，需燃料或余热,1，按品级有概率额外出 1
+真气丹,zhenqi_dan,炼丹炉,紫水晶碎片、蜜脾、发光浆果,炉内配方，需燃料或余热,1，按品级有概率额外出 1
+洗脉丹,ximai_dan,炼丹炉,蜜脾、糖、发光浆果,炉内配方，需燃料或余热,1，按品级有概率额外出 1
