@@ -1,0 +1,10 @@
+﻿参考时段或扩展,人物与表现,动作及特效,演武对应ID,本地预览命令
+00:00–00:05.5,虹猫 · 火舞旋风,张臂蓄势，举剑腾身。朱红和金色的焰带沿剑势拧向前方。,huowu.shisan,/qixiafx form huowu
+00:05.5–00:10.5,蓝兔 · 百凤回巢,从展臂到引剑，冰蓝色剑气托起两股桃花，前端展开羽翼。,bingpo.baifenghuichao,/qixiafx form baifeng
+00:10.5–00:18.4,莎丽 · 紫气东来,高举紫云剑，紫色光束聚到剑尖，随后劈出月牙形剑气。,ziyun.ziqidonglai,/qixiafx form ziqi
+00:18.4–00:23,大奔 · 九天雷动,沉肩提剑，借下落之势斩向落点，金弧压低，飞石向外散开。,benlei.leitingwanjun,/qixiafx form jiutian
+00:23–00:29.5,逗逗 · 大雨纷飞,张臂引出冰蓝剑阵，再依次向目标合拢。飞剑是光效，沿用原伤害判定。,yuhua.dayufenfei,/qixiafx form dayu
+00:29.5–00:33.5,跳跳 · 雷电交加,蓝白雷枝自上而下汇集，随着挥臂转向目标。,qingguang.dianshanleiming,/qixiafx form leidian
+00:33.5–00:39,达达 · 天琴神功,横琴拨弦，竹叶沿青绿色的音波翻卷，旋身收招。,xuanfeng.tianqinshengong,/qixiafx form tianqin
+魔教扩展,魔教 · 截锋,沿用原有危险区域提示，紫黑弯刃围拢，红光勾出锋口。,mojiao.boss.3.1.lane,/qixiafx form mojiao
+合璧扩展,七剑合璧,七柄剑影各取一色，出招时汇聚成一束金白色剑光。,combo.qijianhebi,/qixiafx form hebi

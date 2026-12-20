@@ -1,0 +1,92 @@
+﻿技能ID,招谱原名,门派,技能类型,表现系列,演出枚举,结算
+changhong.yizhaosanshi,一招三式 / 神龙九变,长虹剑法,MULTI_HIT,虹猫 · 火舞旋风,FIRE,原条件及结算
+changhong.caihongmantian,彩虹漫天 / 弧状虹霓,长虹剑法,WAVE_ARC,虹猫 · 火舞旋风,FIRE,原条件及结算
+changhong.rizhaojiuzhou,日照九州,长虹剑法,PALM,虹猫 · 火舞旋风,FIRE,原条件及结算
+changhong.foguangpuzhao,佛光普照,长虹剑法,AURA_PULSE,虹猫 · 火舞旋风,FIRE,原条件及结算
+changhong.wanfochaozong,万佛朝宗,长虹剑法,PALM_ULT,虹猫 · 火舞旋风,FIRE,原条件及结算
+changhong.feilongzaitian,飞龙在天,长虹剑法,AIR_DIVE,虹猫 · 火舞旋风,FIRE,原条件及结算
+changhong.chichuloulong,赤虬出笼,长虹剑法,DASH_CHARGE,虹猫 · 火舞旋风,FIRE,原条件及结算
+changhong.qiguanchanghong,气贯长虹,长虹剑法,PIERCE_LINE,虹猫 · 火舞旋风,FIRE,原条件及结算
+changhong.changhonghuanying,长虹幻影,长虹剑法,CLONE_COUNTER,虹猫 · 火舞旋风,FIRE,原条件及结算
+changhong.changhongdafa,长虹大法,长虹剑法,AURA_TOGGLE,虹猫 · 火舞旋风,FIRE,原条件及结算
+huowu.shier,火舞旋风·第十二式 金光降魔,火舞旋风剑法,WAVE_ARC,虹猫 · 火舞旋风,FIRE,原条件及结算
+huowu.shisan,火舞旋风·第十三式 凤凰涅槃,火舞旋风剑法,AOE_ULT,虹猫 · 火舞旋风,FIRE,原条件及结算
+huowu.tianditongshou,天地同寿,火舞旋风剑法,TABOO_SELFCOST,虹猫 · 火舞旋风,FIRE,原条件及结算
+huowu.xinfa,火舞旋风·心法与十层门槛,火舞旋风剑法,PASSIVE_GATE,被动，无主动演出,,原条件及结算
+combo.changhongguanri,长虹贯日（双剑合璧）,合璧,COMBO_DUAL,虹猫 · 火舞旋风,FIRE,原条件及结算
+bingpo.bingtianxuedi,冰天雪地,冰魄剑法,AOE_FREEZE,蓝兔 · 百凤回巢,ICE,原条件及结算
+bingpo.baifenghuichao,百凤回巢,冰魄剑法,SPIN_VORTEX,蓝兔 · 百凤回巢,ICE,原条件及结算
+bingpo.tiannvsanhua,天女散花,冰魄剑法,MULTI_PROJECTILE,蓝兔 · 百凤回巢,ICE,原条件及结算
+bingpo.liuyunfeixiu,流云飞袖,冰魄剑法,DODGE,蓝兔 · 百凤回巢,ICE,原条件及结算
+bingpo.xiunvshenzhen,绣女神针,冰魄剑法,PROJECTILE_PRECISE,蓝兔 · 百凤回巢,ICE,原条件及结算
+bingpo.shenzhensuomo,神针降魔锁,冰魄剑法,ROOT,蓝兔 · 百凤回巢,ICE,原条件及结算
+bingpo.hanqizhen,冰魄寒气阵,冰魄剑法,FORMATION,蓝兔 · 百凤回巢,ICE,独立特例
+bingpo.jijihuozhuan,冰极火转,冰魄剑法,ELEMENT_CONVERT,蓝兔 · 百凤回巢,ICE,原条件及结算
+bingpo.bingfengqianli,冰封千里,冰魄剑法,AOE_ULT_FREEZE,蓝兔 · 百凤回巢,ICE,原条件及结算
+bingpo.taijifengyin,太极封印,冰魄剑法,SEAL,蓝兔 · 百凤回巢,ICE,独立特例
+ziyun.ziqidonglai,紫气东来,紫云剑法,AOE_WAVE,莎丽 · 紫气东来,PURPLE,原条件及结算
+ziyun.zishuhuakai,紫树花开,紫云剑法,LEFT_HAND_STRIKE,莎丽 · 紫气东来,PURPLE,原条件及结算
+ziyun.zixuefeiyang,紫雪飞扬,紫云剑法,WAVE_ARC,莎丽 · 紫气东来,PURPLE,原条件及结算
+ziyun.fengjuancanyun,风卷残云,紫云剑法,SPIN_VORTEX,莎丽 · 紫气东来,PURPLE,原条件及结算
+ziyun.yangliufufeng,杨柳拂风,紫云剑法,MULTI_HIT,莎丽 · 紫气东来,PURPLE,原条件及结算
+ziyun.zixiamantian,紫霞满天,紫云剑法,AOE_CLOUD,莎丽 · 紫气东来,PURPLE,原条件及结算
+ziyun.ziyuntianzhao,紫云天照,紫云剑法,AOE_BEAM,莎丽 · 紫气东来,PURPLE,原条件及结算
+yuhua.dayufenfei,大雨纷飞,雨花剑法,PROJECTILE_RAIN,逗逗 · 大雨纷飞,RAIN,原条件及结算
+yuhua.bafangfengyu,八方风雨,雨花剑法,AOE_OMNI,逗逗 · 大雨纷飞,RAIN,原条件及结算
+yuhua.luohuamantian,落花满天,雨花剑法,AOE_ZONE,逗逗 · 大雨纷飞,RAIN,原条件及结算
+yuhua.baofengzhouyu,暴风骤雨,雨花剑法,MULTI_HIT,逗逗 · 大雨纷飞,RAIN,原条件及结算
+yuhua.yuguotianqing,雨过天晴,雨花剑法,HEAL_CLEANSE,逗逗 · 大雨纷飞,RAIN,原条件及结算
+yuhua.baibaoxiang,百宝箱,雨花·医术,ITEM_BOX,逗逗 · 大雨纷飞,RAIN,原条件及结算
+yuhua.duyao,毒术与药理,雨花·医术,PASSIVE_CRAFT,被动，无主动演出,,原条件及结算
+benlei.benleigungun,奔雷滚滚,奔雷剑法,AURA_TOGGLE,大奔 · 九天雷动,THUNDER,原条件及结算
+benlei.leitingwanjun,雷霆万钧,奔雷剑法,AOE_ULT_LIGHTNING,大奔 · 九天雷动,THUNDER,原条件及结算
+benlei.paishandaohai,排山倒海,奔雷剑法,WAVE_PUSH,大奔 · 九天雷动,THUNDER,原条件及结算
+benlei.hengsaoqianjun,横扫千军,奔雷剑法,WAVE_ARC,大奔 · 九天雷动,THUNDER,原条件及结算
+benlei.geshandaniou,隔山打牛,奔雷剑法,PIERCE_INTERNAL,大奔 · 九天雷动,THUNDER,原条件及结算
+benlei.qianlongchuhai,潜龙出海,奔雷剑法,UPPER_STRIKE,大奔 · 九天雷动,THUNDER,原条件及结算
+benlei.shuangfengguaner,双峰贯耳 / 双风贯耳,奔雷剑法,MELEE_BURST,大奔 · 九天雷动,THUNDER,原条件及结算
+benlei.taijibaguagun,太极八卦连环棍,奔雷·棍法,COMBO_STAFF,大奔 · 九天雷动,THUNDER,原条件及结算
+xuanfeng.tianxuandizhuan,天旋地转,旋风剑法,SPIN_ULT,达达 · 天琴神功,WIND,原条件及结算
+xuanfeng.fengpinglangjing,风平浪静,旋风剑法,BUFF_CALM,达达 · 天琴神功,WIND,原条件及结算
+xuanfeng.fengyujiaojia,风雨交加,旋风剑法,AOE_WAVE,达达 · 天琴神功,WIND,原条件及结算
+xuanfeng.xuanfengsiqi,旋风四起,旋风剑法,AOE_TORNADO,达达 · 天琴神功,WIND,原条件及结算
+xuanfeng.caoyanfengxing,草偃风行,旋风剑法,AOE_GROUND,达达 · 天琴神功,WIND,原条件及结算
+xuanfeng.xingfengzuolang,兴风作浪,旋风剑法,AOE_PUSH,达达 · 天琴神功,WIND,原条件及结算
+xuanfeng.fengjuancanyun,风卷残云（旋风）,旋风剑法,SPIN_VORTEX,达达 · 天琴神功,WIND,原条件及结算
+xuanfeng.fengqiyunyong,风起云涌,旋风剑法,AOE_ULT,达达 · 天琴神功,WIND,原条件及结算
+xuanfeng.xuanfengwudi,旋风无敌,旋风剑法,INVULN_SPIN,达达 · 天琴神功,WIND,原条件及结算
+xuanfeng.tianqinshengong,天琴神功（漫天花雨）,旋风·琴,RANGED_AURA,达达 · 天琴神功,WIND,原条件及结算
+xuanfeng.feihuadawu,飞花打物 / 摘叶伤人,旋风·琴,IMPROV_PROJECTILE,达达 · 天琴神功,WIND,原条件及结算
+xuanfeng.xifushengong,吸附神功,旋风·琴,PULL,达达 · 天琴神功,WIND,原条件及结算
+combo.xuanfengkuangwu,旋风狂舞（合璧技）,合璧,COMBO_MULTI,达达 · 天琴神功,WIND,原条件及结算
+qingguang.qinglongjiangmo,青龙降魔,青光剑法,AOE_ULT_LIGHTNING,跳跳 · 雷电交加,FLASH,原条件及结算
+qingguang.dianshanleiming,电闪雷鸣,青光剑法,AOE_CHAIN,跳跳 · 雷电交加,FLASH,原条件及结算
+qingguang.fengchidianche,风驰电掣,青光剑法,DASH_LINE,跳跳 · 雷电交加,FLASH,原条件及结算
+qingguang.yingjichangkong,鹰击长空,青光剑法,AIR_DIVE,跳跳 · 雷电交加,FLASH,原条件及结算
+qingguang.qingguangzaitian,青光在天,青光剑法,AOE_BEAM,跳跳 · 雷电交加,FLASH,原条件及结算
+qingguang.jinshiweikai,金石为开,青光剑法,PIERCE_HEAVY,跳跳 · 雷电交加,FLASH,原条件及结算
+qingguang.shuangshoujian,双手剑,青光·身法,PASSIVE_DUAL,被动，无主动演出,,原条件及结算
+qingguang.tiyunzong,梯云纵,青光·身法,MOBILITY,跳跳 · 雷电交加,FLASH,原条件及结算
+qingguang.fuguanglveying,浮光掠影,青光·身法,DODGE_INVIS,跳跳 · 雷电交加,FLASH,原条件及结算
+qingguang.zichuangbianfa,自创鞭法,青光·鞭,COMBO_WHIP,跳跳 · 雷电交加,FLASH,原条件及结算
+qingguang.qingleiyin,青雷引,青光·鞭,SUMMON_BOLT,跳跳 · 雷电交加,FLASH,原条件及结算
+combo.qijianhebi,七剑合璧,合璧,COMBO_SEVEN,七剑合璧,CHORUS,原条件及结算
+combo.guangmingjianfa,光明剑法,合璧,COMBO_ULT,七剑合璧,CHORUS,原条件及结算
+mojiao.heixinshazhang,黑心煞掌,魔教·黑心煞掌,SCALING_PASSIVE,被动，无主动演出,,原条件及结算
+mojiao.wanqiguizong,万气归宗（第五重）,魔教·黑心煞掌,PALM_ULT,魔教 · 截锋,SHADOW,原条件及结算
+mojiao.tianmoluanwu,天魔乱舞,魔教·黑心煞掌,AOE_ULT,魔教 · 截锋,SHADOW,原条件及结算
+mojiao.xixingdafa,吸星大法,魔教·邪功,DRAIN,魔教 · 截锋,SHADOW,原条件及结算
+mojiao.kuafuzhuiri,夸父追日,魔教·邪功,DASH_CHARGE,魔教 · 截锋,SHADOW,原条件及结算
+mojiao.heihutaoxin,黑虎掏心,魔教·邪功,MELEE_FAST,魔教 · 截锋,SHADOW,原条件及结算
+mojiao.heixineisha,黑心恶煞,魔教·邪功,AOE_DARK,魔教 · 截锋,SHADOW,原条件及结算
+mojiao.heibaiwuchang,黑白无常,魔教·邪功,SUMMON_PAIR,魔教 · 截锋,SHADOW,原条件及结算
+mojiao.heiyingzhuangzhuang,黑影幢幢,魔教·邪功,CLONE_DECOY,魔教 · 截锋,SHADOW,原条件及结算
+mojiao.anwutianri,暗无天日,魔教·邪功,FIELD_DARK,魔教 · 截锋,SHADOW,原条件及结算
+mojiao.hamagong,蛤蟆功（猪无戒）,魔教·猪无戒,PALM_CHARGE,魔教 · 截锋,SHADOW,原条件及结算
+mojiao.sanbanfu,三板斧：力劈华山 / 拨云见月 / 翻江倒海,魔教·牛旋风,COMBO_AXE,魔教 · 截锋,SHADOW,原条件及结算
+mojiao.xuanfengzhan,旋风斩（牛旋风）,魔教·牛旋风,SPIN_ATTACK,魔教 · 截锋,SHADOW,原条件及结算
+mojiao.qianlongchuhai,潜龙出海（牛旋风）,魔教·牛旋风,UPPER_STRIKE,魔教 · 截锋,SHADOW,原条件及结算
+mojiao.feifuzaitian,飞斧在天,魔教·牛旋风,THROW_WEAPON,魔教 · 截锋,SHADOW,原条件及结算
+mojiao.shexingjian,蛇形剑（马三娘）,魔教·马三娘,COMBO_SNAKE,魔教 · 截锋,SHADOW,原条件及结算
+mojiao.qianshouguanyin,千手观音,魔教·马三娘,RANGED_BARRAGE,魔教 · 截锋,SHADOW,原条件及结算
+mojiao.fenjinchuogushou,分筋错骨手,魔教·马三娘,GRAPPLE_DEBUFF,魔教 · 截锋,SHADOW,原条件及结算
