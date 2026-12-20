@@ -4,38 +4,50 @@
 
 ## 阶段对照
 
-| Tag | 阶段 | 内容 |
-|---|---|---|
-| `stage01` | 资产审计 | 资产盘点、重构总方案、阶段附表、扫描脚本 |
-| `stage02` | 风格定稿 | 风格样册 |
-| `stage03` | 架构重构 | 工程骨架 |
-| `stage04` | 角色与界面 | 角色、界面 |
-| `stage05` | 体素表情特效与音频 | 表情、特效、音频 |
-| `stage06` | 江湖系统整合 | 江湖系统 |
-| `stage07` | 战斗与剧情演出 | 战斗、剧情演出 |
-| `stage08` | 角色装备与体素重制 | 六相录、装备、体素重制 |
-| `stage09` | 盾牌与动态道具 | 盾牌、动态道具 |
-| `stage10` | 武侠交锋 | 交锋玩法 |
-| `stage11` | 剑影疾风 | 剑招 |
-| `stage12` | 山河与群侠 | 地图、群侠 |
-| `stage13` | 琴心与凌空 | 琴艺、轻功 |
-| `stage14` | 伞阵与侠影 | 伞坊、反手剑、角弓、结伴 |
-| `stage15` | 山河与重锋 | 山河图、兵器架、酒器、NPC 刷新 |
+| Tag | 阶段 | 内容 | 下载 |
+|---|---|---|---|
+| `stage01` | 资产审计 | 资产盘点、重构总方案、阶段附表、扫描脚本 | — |
+| `stage02` | 风格定稿 | 风格样册 | — |
+| `stage03` | 架构重构 | 工程骨架 | [下载](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage03) |
+| `stage04` | 角色与界面 | 角色、界面 | [下载](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage04) |
+| `stage05` | 体素表情特效与音频 | 表情、特效、音频 | [下载](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage05) |
+| `stage06` | 江湖系统整合 | 江湖系统 | [下载](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage06) |
+| `stage07` | 战斗与剧情演出 | 战斗、剧情演出 | [下载](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage07) |
+| `stage08` | 角色装备与体素重制 | 六相录、装备、体素重制 | [下载](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage08) |
+| `stage09` | 盾牌与动态道具 | 盾牌、动态道具 | [下载](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage09) |
+| `stage10` | 武侠交锋 | 交锋玩法 | [下载](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage10) |
+| `stage11` | 剑影疾风 | 剑招 | [下载](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage11) |
+| `stage12` | 山河与群侠 | 地图、群侠 | [下载](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage12) |
+| `stage13` | 琴心与凌空 | 琴艺、轻功 | [下载](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage13) |
+| `stage14` | 伞阵与侠影 | 伞坊、反手剑、角弓、结伴 | [下载](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage14) |
+| `stage15` | 山河与重锋 | 山河图、兵器架、酒器、NPC 刷新 | [下载](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage15) |
+
+stage01 与 stage02 是审计与风格定稿阶段，没有可运行的 jar，只在仓库里保留文档与资产清单。
 
 ## 下载构建产物
 
-阶段 15 的可运行包挂在 **Releases**（不占仓库体积）：
-
-**https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage15**
+阶段 03–15 共 13 个可运行构建全部挂在 **Releases**（不占仓库体积），每个 Release 固定四个附件：
 
 | 附件 | 说明 |
 |---|---|
-| `guoman-16.81.0-stage15.1.jar` | Mod 本体（17.3 MB） |
-| `guoman-16.81.0-stage15.1-src.zip` | 对应源码包（18.9 MB） |
-| `SHA256.txt` | 全部产物的校验和，下载后可核对 |
-| `INSTALL-zh.md` | 装机与操作说明 |
+| `guoman-16.81.0-stageNN.x.jar` | Mod 本体 |
+| `guoman-16.81.0-stageNN.x-src.zip` | 对应源码包 |
+| `SHA256SUMS.txt` / `SHA256.txt` | 该阶段全部产物的校验和 |
+| `STAGE-NOTES-zh.md` / `INSTALL-zh.md` | 该阶段的装机、试玩与验收说明 |
 
-其余 14 个阶段的 jar / 源码包目前只在本机，暂未挂出。
+全部 26 个 jar / zip 已按登记值逐个比对 GitHub 侧的 sha256，结果一致。各阶段体积：
+
+| 阶段 | jar | 源码包 | 阶段 | jar | 源码包 |
+|---|---|---|---|---|---|
+| 03 | 26.7 MB | 28.0 MB | 10 | 13.4 MB | 15.3 MB |
+| 04 | 27.6 MB | 28.9 MB | 11 | 13.5 MB | 15.3 MB |
+| 05 | 28.1 MB | 29.4 MB | 12 | 15.1 MB | 16.9 MB |
+| 06 | 33.9 MB | 35.2 MB | 13 | 15.2 MB | 17.0 MB |
+| 07 | 34.0 MB | 35.2 MB | 14 | 15.7 MB | 17.4 MB |
+| 08 | 34.1 MB | 35.9 MB | 15 | 17.3 MB | 18.9 MB |
+| 09 | 34.1 MB | 36.0 MB | | | |
+
+各阶段目录里的附加素材（可编辑模型、实机原图等 zip）没有上传，仍只在本机。
 
 ## 不放进仓库的东西
 
