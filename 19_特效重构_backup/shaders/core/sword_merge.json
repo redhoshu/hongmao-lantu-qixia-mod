@@ -1,0 +1,7 @@
+{
+  "vertex": "triggered_performance:sword_screen",
+  "fragment": "triggered_performance:sword_merge",
+  "attributes": ["Position"],
+  "samplers": [{"name":"Sampler0"}, {"name":"Sampler1"}],
+  "uniforms": []
+}
