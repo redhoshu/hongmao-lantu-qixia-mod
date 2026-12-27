@@ -1,6 +1,6 @@
 # 虹猫蓝兔七侠传 Mod — 资产与阶段历史
 
-这是 `虹猫蓝兔七侠传Mod` 从资产审计到阶段 15 的可回溯版本历史。每个阶段一次提交、一个 tag，可直接回到任何一期看当时的状态。
+这是 `虹猫蓝兔七侠传Mod` 从资产审计到阶段 19 的可回溯版本历史。每个阶段一次提交、一个 tag，可直接回到任何一期看当时的状态。
 
 ## 阶段对照
 
@@ -21,12 +21,16 @@
 | `stage13` | 琴心与凌空 | 琴艺、轻功 | [下载](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage13) |
 | `stage14` | 伞阵与侠影 | 伞坊、反手剑、角弓、结伴 | [下载](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage14) |
 | `stage15` | 山河与重锋 | 山河图、兵器架、酒器、NPC 刷新 | [下载](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage15) |
+| `stage16` | 触发演出融合 | 蓄力/格挡/招架/硬直/破势、七剑分色剑光与音效、shader 与参数资料 | [下载](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage16) |
+| `stage17` | 七剑合璧关键帧 | 九段状态机、终击帧结算、按视频整理的关键帧表 | [下载](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage17) |
+| `stage18` | 大招前摇 | 七阶段前摇模板，玩家与 NPC 全角色接入、可取消 | [下载](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage18) |
+| `stage19` | 触发演出融合·握持攻击黑心虎 | 七剑网格与握点、黑心虎独立 rig、光效统一、56/56 物品板验收 | [下载](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage19) |
 
 stage01 与 stage02 是审计与风格定稿阶段，没有可运行的 jar，只在仓库里保留文档与资产清单。
 
 ## 下载构建产物
 
-阶段 03–15 共 13 个可运行构建全部挂在 **Releases**（不占仓库体积），每个 Release 固定四个附件：
+阶段 03–19 共 17 个可运行构建全部挂在 **Releases**（不占仓库体积），每个 Release 固定四个附件：
 
 | 附件 | 说明 |
 |---|---|
@@ -35,7 +39,7 @@ stage01 与 stage02 是审计与风格定稿阶段，没有可运行的 jar，�
 | `SHA256SUMS.txt` / `SHA256.txt` | 该阶段全部产物的校验和 |
 | `STAGE-NOTES-zh.md` / `INSTALL-zh.md` | 该阶段的装机、试玩与验收说明 |
 
-全部 26 个 jar / zip 已按登记值逐个比对 GitHub 侧的 sha256，结果一致。各阶段体积：
+全部 34 个 jar / zip 已按登记值逐个比对 GitHub 侧的 sha256，结果一致。各阶段体积：
 
 | 阶段 | jar | 源码包 | 阶段 | jar | 源码包 |
 |---|---|---|---|---|---|
@@ -45,9 +49,16 @@ stage01 与 stage02 是审计与风格定稿阶段，没有可运行的 jar，�
 | 06 | 33.9 MB | 35.2 MB | 13 | 15.2 MB | 17.0 MB |
 | 07 | 34.0 MB | 35.2 MB | 14 | 15.7 MB | 17.4 MB |
 | 08 | 34.1 MB | 35.9 MB | 15 | 17.3 MB | 18.9 MB |
-| 09 | 34.1 MB | 36.0 MB | | | |
+| 09 | 34.1 MB | 36.0 MB | 16 | 20.0 MB | 21.9 MB |
+| | | | 17 | 20.0 MB | 21.9 MB |
+| | | | 18 | 20.0 MB | 21.9 MB |
+| | | | 19 | 20.0 MB | 19.3 MB |
+
+阶段 16–18 的构建沿用了 `stage15.1` 版本文案（避免与已装存档冲突），文件名相同但内容各不相同，靠 `SHA256.txt` 区分；阶段 19 起版本号改为 `stage19.0`。
 
 各阶段目录里的附加素材（可编辑模型、实机原图等 zip）没有上传，仍只在本机。
+
+阶段 19 目录额外收了三块：`验收记录/`（动效板、逐帧图与两份 QA 日志，日志是 `.gitignore` 白名单里唯一放行的）、根目录的 `19_特效重构_backup/`（光效重构前的 `fx` / shader / 纹理源码备份）、以及 `要求实现内容_源码审计.md`（对照《要求实现内容.txt》的完成度审计）。
 
 ## 不放进仓库的东西
 
@@ -69,7 +80,7 @@ git 与 gh 都是便携版，目录已加入用户 PATH（新开的终端直接�
 ```powershell
 cd 'E:\deepseek-workspace\虹猫蓝兔七侠传git文件'
 
-git log --oneline --decorate --graph     # 15 个阶段一览
+git log --oneline --decorate --graph     # 19 个阶段一览
 git show stage08 --stat                  # 阶段 08 改了什么
 git diff stage13 stage14                 # 13→14 的差异
 git checkout stage08                     # 回到阶段 08（只读查看）
@@ -92,5 +103,5 @@ git switch main                          # 回到最新
 
 ## 后续
 
-- 其余阶段如需对外发布，同样按 `stage15` 的方式各开一个 Release 挂 jar + 源码包。
+- 阶段 20 之后继续按同样方式：目录入库 + 一次提交 + 一个 `stageNN` tag + 一个 Release 挂 jar 与源码包。
 - 若单个附件超过 100 MB，需要改走 Git LFS 或拆分分卷。
