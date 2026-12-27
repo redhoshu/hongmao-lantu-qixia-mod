@@ -1,0 +1,4 @@
+QA06-END OK
+Route regression: 8/8 passed
+Qixia ultimate: 9-stage state machine, final-impact-only damage gate
+Video frames packaged: no
