@@ -1,6 +1,0 @@
-QA06-END OK
-Route regression: 8/8 passed
-Windup coverage: player core/ultimate/high-tier arts + NPC major arts
-Damage gate: release/contact frame only
-Cancellation: target loss, hurt/stagger, weapon swap, death, dimension change
-Video frames packaged: yes, original video excluded
