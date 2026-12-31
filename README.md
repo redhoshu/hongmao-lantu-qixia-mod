@@ -2,7 +2,7 @@
 
 这是 `虹猫蓝兔七侠传Mod` 从资产审计到阶段 19 的可回溯版本历史。每个阶段一次提交，逐版改动与验收结论汇总在 **[CHANGELOG.md](CHANGELOG.md)**。
 
-**Releases 只挂最新版 `stage19`（16.81.0-stage19.0）**。旧的 stage03–18 构建已下架，产物仍在本机 `outputs\` 各阶段目录里；旧版本可用提交历史查看（`git log --oneline --graph`、`git show <commit> --stat`、`git diff <commit> <commit>`）。
+**Releases 只挂最新版 `stage19`（16.81.0-stage19.0）**。旧的 stage03–18 构建已下架，旧版本可用提交历史查看（`git log --oneline --graph`、`git show <commit> --stat`、`git diff <commit> <commit>`）。
 
 ## 阶段对照
 
@@ -41,50 +41,7 @@ stage01 与 stage02 是审计与风格定稿阶段，没有可运行的 jar，�
 | `SHA256.txt` | 该阶段全部产物的校验和 |
 | `INSTALL-zh.md` | 装机、本阶段内容与验收说明 |
 
-上传后逐个比对 GitHub 返回的 `digest` 与本机 sha256，一致。历史版本（stage03–stage18）的改动与体积见 [CHANGELOG.md](CHANGELOG.md)；它们的构建已下架，但文件仍在本机：
-
-```text
-C:\Users\zhangjiaqing\Documents\Codex\2026-12-12\e-deepseek-workspace-doubao\outputs\
-  虹猫蓝兔七侠传Mod_阶段15山河与重锋.zip
-  15_山河与重锋\guoman-16.81.0-stage15.1.jar
-  19_触发演出融合_握持攻击黑心虎\guoman-16.81.0-stage19.0.jar
-  ...
-```
-
-各阶段目录里的附加素材（可编辑模型、实机原图等 zip）没有上传，仍只在本机。
-
-阶段 19 目录额外收了三块：`验收记录/`（动效板、逐帧图与两份 QA 日志，日志是 `.gitignore` 白名单里唯一放行的）、根目录的 `19_特效重构_backup/`（光效重构前的 `fx` / shader / 纹理源码备份）、以及 `要求实现内容_源码审计.md`（对照《要求实现内容.txt》的完成度审计）。
-
-## 不放进仓库的东西
-
-构建产物不入库（见 `.gitignore`）：`*.jar`、`*.zip`、`build/`、`run/`、`.gradle/`。
-
-原始阶段的 jar 与源码包仍在：
-
-```
-C:\Users\zhangjiaqing\Documents\Codex\2026-12-12\e-deepseek-workspace-doubao\outputs\
-  虹猫蓝兔七侠传Mod_阶段15山河与重锋.zip
-  15_山河与重锋\guoman-16.81.0-stage15.1.jar
-  ...
-```
-
-## 常用命令
-
-git 与 gh 都是便携版，目录已加入用户 PATH（新开的终端直接可用）：
-
-```powershell
-cd 'E:\deepseek-workspace\虹猫蓝兔七侠传git文件'
-
-git log --oneline --decorate --graph     # 19 个阶段一览
-git show HEAD~15 --stat                  # 阶段 08 改了什么（按提交号看）
-git diff HEAD~6 HEAD~5                   # 13→14 的差异
-git switch --detach HEAD~15              # 回到阶段 08（只读查看）
-git switch main                          # 回到最新
-```
-
-远端只保留 `stage01`、`stage02`、`stage19` 三个 tag（03–18 的 tag 随 Release 一起下架），本地 `stageNN` tag 仍可作为锚点使用。
-
-推送凭据由 `gh auth setup-git` 接管（token 存在 Windows 凭据管理器），不需要再手填密码；对 GitHub 的访问走本机 FlClash 代理 `127.0.0.1:7890`。
+上传后逐个比对 GitHub 返回的 `digest` 与本地 sha256，一致。历史版本（stage03–stage18）的改动与体积见 [CHANGELOG.md](CHANGELOG.md)；它们的构建已下架。
 
 ## 许可
 
