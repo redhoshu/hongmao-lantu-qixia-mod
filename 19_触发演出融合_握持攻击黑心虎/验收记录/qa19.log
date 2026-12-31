@@ -1,10 +1,10 @@
-隔离目录 E:\deepseek-workspace\doubao\work\gm15_7iwmfq_3
-运行 release E:\deepseek-workspace\doubao\work\gm15_7iwmfq_3\release.log
+隔离目录 <project>\work\gm15_7iwmfq_3
+运行 release <project>\work\gm15_7iwmfq_3\release.log
 Route regression: 8/8 passed
 BUILD SUCCESSFUL in 19s
-JAR E:\deepseek-workspace\doubao\work\gm15_7iwmfq_3\guoman\build\libs\guoman-16.81.0-stage19.0.jar 
+JAR <project>\work\gm15_7iwmfq_3\guoman\build\libs\guoman-16.81.0-stage19.0.jar 
 SHA-256 f0da1e94a023f681dcfba58c56d35251bb00d1e82d3e6a21bf4ceb04ef1fcbfc
-运行 server E:\deepseek-workspace\doubao\work\gm15_7iwmfq_3\server.log
+运行 server <project>\work\gm15_7iwmfq_3\server.log
 QA06-PASS dimensions
 QA06-PASS terrace-79x32x79
 QA06-PASS meet-before-identity

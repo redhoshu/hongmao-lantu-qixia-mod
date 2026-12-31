@@ -3,7 +3,7 @@
 `虹猫蓝兔七侠传 Mod` 从阶段 01 到阶段 19 的逐版改动记录。每一版对应一个 `stageNN` 提交；阶段目录里保留了当时的说明、验收数据和截图，这份文档把它们压成一页可读的清单。
 
 - **当前最新版本：`stage19`（16.81.0-stage19.0）**，仓库 Releases 里只挂这一份构建。
-- 阶段 03–18 的 Release 已下架，构建产物仍在本机 `C:\Users\zhangjiaqing\Documents\Codex\2026-12-12\e-deepseek-workspace-doubao\outputs\` 各阶段目录里。
+- 阶段 03–18 的 Release 已下架，构建产物仍在本机 `<outputs>\` 各阶段目录里。
 - 旧版本仍可通过提交历史查看：`git log --oneline --graph`、`git show <commit> --stat`、`git diff <commit> <commit>`。
 
 ## 一览表

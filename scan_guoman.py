@@ -14,7 +14,7 @@ except ImportError:
     Image = None
 
 VER = "16.81.0"
-ROOT = Path(r"E:\deepseek-workspace\doubao")
+ROOT = Path(r"<project>")
 MOD = "虹猫蓝兔七侠传-mod"
 SRC = "src/main/resources/"
 GEN = "src/generated/resources/"
