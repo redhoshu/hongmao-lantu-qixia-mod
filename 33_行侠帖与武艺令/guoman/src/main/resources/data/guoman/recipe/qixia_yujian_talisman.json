@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "qixia_tools",
+  "ingredients": [
+    { "item": "minecraft:gold_ingot" },
+    { "item": "minecraft:gold_ingot" },
+    { "item": "minecraft:emerald" },
+    { "item": "minecraft:redstone" }
+  ],
+  "result": { "id": "guoman:qixia_yujian_talisman", "count": 1 }
+}

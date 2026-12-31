@@ -1,0 +1,8 @@
+{
+  "vertex": "guoman:sword_screen",
+  "fragment": "guoman:sword_merge",
+  "attributes": ["Position"],
+  "samplers": [{"name":"Sampler0"}, {"name":"Sampler1"}],
+  "uniforms": []
+}
+

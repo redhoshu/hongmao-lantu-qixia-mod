@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>七侠演武 ｜ 动作与特效库</title>
+<style>
+:root{color-scheme:dark;--bg:#0c191b;--deck:#132528;--rule:#304448;--ink:#f5edda;--soft:#adc2bc;--gold:#efc78b;--teal:#89dbca}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1050px 510px at 74% 0%,#19313555,transparent),var(--bg);color:var(--ink);font:15px/1.6 'Microsoft YaHei UI','Noto Sans SC',sans-serif}
+main{width:94%;max-width:1560px;margin:auto}button,input,select{font:inherit;border:1px solid var(--rule);color:inherit;background:#132427;border-radius:5px;padding:7px 13px;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+input[type=search],input[type=number],input[readonly]{cursor:text}
+button:hover,select:hover,.chip:hover{border-color:var(--gold);color:var(--gold)}
+button:active{transform:translateY(1px)}button.on,.cta{background:var(--gold);color:#132427;font-weight:700;border-color:var(--gold)}.cta:hover{background:#f9daad;color:#0b1718}
+a{text-decoration:none;color:var(--soft)}a:hover{color:var(--gold);text-decoration:underline}
+h1,h2,h3,p{margin:0}h1,h2{font-family:'STSong','Songti SC','SimSun',serif;font-weight:700;letter-spacing:2px;line-height:1.32}
+h1{font-size:32px}h2{font-size:25px}small,.sub{color:var(--soft);font-size:13px}
+header,.row,.tabs,.bar,.field,.box,.meta,footer{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header{justify-content:space-between;padding:23px 0 17px;border-bottom:1px solid var(--rule);margin-bottom:20px}
+header a{margin-left:16px;font-size:14px}.mark{display:grid;place-content:center;border:1px solid #efc78b;border-radius:4px;outline:1px solid #e0a15a;outline-offset:-5px;background:#a43925;width:49px;height:49px;color:#fff1dd;letter-spacing:1px;font:700 16px/1.12 SimSun}
+.headline{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}.tabs{gap:4px}.tabs button{padding:6px 14px;font-size:14px}
+.bar{justify-content:space-between}.num,code,.time{font-family:'Cascadia Mono',Consolas,monospace;font-variant-numeric:tabular-nums}.num,.time{color:var(--gold)}.num{font-size:16px}
+.player{border:1px solid var(--rule);border-radius:8px;background:#0d181a;overflow:hidden;margin-top:12px}
+#player{display:block;background:#071112;width:100%;object-fit:contain;max-height:60vh;aspect-ratio:1816/744;cursor:pointer}#player:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.timeline{display:grid;align-items:center;grid-template-columns:max-content 1fr max-content;gap:17px;padding:10px 16px;background:var(--deck);border-top:1px solid var(--rule)}.timeline .row{gap:5px}.timeline input[type=range]{accent-color:var(--gold);width:100%;padding:0;margin:0}.timeline button,.timeline select{font-size:14px;padding:5px 12px}
+#frame{width:79px;color:var(--gold);padding:4px 6px;text-align:center}#info{display:flex;gap:23px;align-items:center;flex-wrap:wrap;padding:12px 4px}
+#info strong{color:var(--teal);font-size:16px}#caption{color:#e4e1d3}.hint{margin-left:auto;font-size:13px;color:var(--soft)}
+.layerbar{display:flex;align-items:center;gap:7px 10px;margin:0 0 12px;font-size:13px}
+.layerbar>span{color:var(--soft);white-space:nowrap;padding:0 4px}
+#layers{display:flex;align-items:center;gap:6px;min-height:33px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin}
+#layers button{display:inline-flex;gap:7px;align-items:center;font-size:13px;line-height:18px;white-space:nowrap;padding:4px 9px;border-radius:16px;background:#14292d}
+#layers button:hover,#layers button:focus-visible{color:var(--ink);border-color:var(--hue);background:#263a3d}
+#layers button:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--hue);box-shadow:0 0 5px var(--hue)}
+#layers small{color:var(--soft);line-height:18px}#back{color:var(--teal)}#back[hidden]{display:none}
+#segments{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin:1px 0 28px}
+#segments button{position:relative;text-align:left;padding:9px 11px;color:var(--soft);overflow:hidden;line-height:1.6}
+#segments button b{display:block;font-size:17px;color:var(--ink)}#segments button i{width:22%;position:absolute;top:0;left:0;height:2px;background:var(--hue)}#segments button.sel{border-color:var(--hue);background:#203639}#segments .sel b{color:var(--hue)}#segments .num{font-size:12px;color:var(--soft)}
+.deckhead{padding-top:21px;border-top:1px solid var(--rule);scroll-margin-top:12px}.filters{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0}.chip{background:transparent;padding:5px 14px;border-radius:24px;font-size:14px}.chip.on{color:var(--teal);background:#173532;border-color:#387b71}
+#find{width:min(330px,80vw);padding:6px 12px}#find::placeholder{color:#95aba7}.library{display:grid;grid-template-columns:minmax(0,1fr) 323px;gap:20px;align-items:start}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(212px,1fr));gap:14px}
+.card{padding:0;border-radius:7px;display:block;overflow:hidden;background:var(--deck);text-align:left;min-width:0}
+.card img{object-fit:cover;width:100%;display:block;aspect-ratio:1.6;background:#213235}.card .body{display:block;padding:10px 12px 11px}
+.card .name{font-size:16px;display:block;font-weight:bold;color:var(--ink);border-left:3px solid var(--hue);padding-left:8px}
+.card span.sub{display:flex;gap:5px;justify-content:space-between;align-items:baseline;margin-top:6px}.card .time{font-size:12px}
+.card[aria-pressed=true]{box-shadow:0 0 0 1px var(--gold);border-color:var(--gold)}
+aside{position:sticky;top:10px;background:#14272a;border:1px solid var(--rule);padding:18px;border-radius:7px;display:grid;gap:11px}
+aside h3{font-size:21px}aside h3 span{margin-left:8px;font-weight:400;color:var(--soft);font:14px Consolas,monospace}
+#snap{aspect-ratio:1.6;width:100%;border-radius:4px}#rgb{width:50px;height:35px;padding:3px}
+#command{width:100%;font:13px/1.5 Consolas,monospace;color:var(--teal);background:#071619;border:1px solid var(--rule);padding:10px;overflow-wrap:anywhere;user-select:all}
+#origin{color:var(--gold);font-size:14px}#span,#power{font-size:13px;color:var(--soft)}
+#result{color:var(--teal);min-height:1.5em;font-size:13px}#go{width:100%}#copy{flex:1}.minimap{height:3px;background:#395052;position:relative}#lamp{display:block;position:absolute;inset:0;background:var(--gold)}
+footer{justify-content:space-between;margin-top:38px;padding:19px 0 26px;border-top:1px solid var(--rule);color:var(--soft);font-size:13px}
+#empty{grid-column:1/-1;color:var(--soft);padding:30px 15px}.warn{color:#ffce93;padding:9px 13px;border:1px solid #795f37;font-size:14px}
+@media(min-width:1500px){#grid{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:1150px){#segments{grid-template-columns:repeat(4,1fr)}.library{grid-template-columns:minmax(0,1fr) 288px}#grid{gap:10px;grid-template-columns:repeat(auto-fill,minmax(174px,1fr))}.timeline{gap:9px}}
+@media(max-width:815px){header .headline .sub{display:none}header a{margin:0 12px 0 0}.library{grid-template-columns:1fr;gap:14px}aside{grid-row:1;position:static;grid-template-columns:1fr 1fr;gap:10px;padding:12px}aside #snap{display:none}aside>*{grid-column:1/-1}#grid{grid-template-columns:repeat(2,minmax(0,1fr))}#segments{grid-template-columns:repeat(3,minmax(0,1fr))}.timeline{grid-template-columns:1fr max-content}.timeline input[type=range]{grid-column:1/-1;grid-row:1}.timeline .row{gap:4px}.timeline button,.timeline select{padding:5px 9px}.hint{margin:0}#info{gap:5px 12px}header{margin-bottom:13px}.card .body{padding:9px}.card span.sub{flex-wrap:wrap}.tabs button{padding:5px 9px}}
+@media(max-width:500px){h1{font-size:26px}h2{font-size:21px}.timeline{grid-template-columns:1fr}.timeline .row{justify-content:space-between}.headline{gap:5px 10px}#segments{gap:5px}#segments button{padding:6px 9px}.card .name{font-size:15px}}
+</style></head><body><main>
+<header><div class="row"><span class="mark" aria-hidden="true">七侠<br>演武</span><div class="headline"><h1>七侠演武</h1><span class="sub">动作与特效库 &nbsp; · &nbsp; 虹猫蓝兔七侠传</span></div></div>
+<nav><a href="#library">浏览特效</a><a href="验收/实战命中.jpg">实战验收</a><a href="特效库.csv">下载清单</a></nav></header>
+<section id="watch"><div class="bar"><div class="tabs" id="views"><button data-view="0" class="on">原片对照</button><button data-view="1">实机跟拍</button><button data-view="2">固定正面</button></div>
+<div class="row"><small>30 帧 / 秒</small><span class="num" id="elapsed">00:00.000</span></div></div>
+<div class="player"><video id="player" playsinline muted preload="metadata" tabindex="0" aria-label="播放或暂停七侠演武"></video>
+<div class="timeline"><div class="row"><button type="button" aria-label="上一帧" id="prev">◁</button><button type="button" id="toggle" class="cta">播放</button><button type="button" aria-label="下一帧" id="next">▷</button>
+<select id="rate" aria-label="播放速度"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option></select></div>
+<input type="range" id="scrub" min="0" max="1477" step="1" value="216" aria-label="拖动逐帧预览">
+<label class="row"><small>帧号</small><input id="frame" type="number" min="0" max="1477" value="216"><small> / 1477</small></label></div></div>
+<p id="missing" hidden class="warn">未找到预览。请将此页面和三段视频放在同一目录。下方的特效卡和指令仍可使用。</p>
+<div id="info"><strong id="actor"></strong><span id="caption"></span><span class="hint">空格播放 &nbsp; · &nbsp; ← → 逐帧 &nbsp; · &nbsp; 点击角色定位</span></div>
+<div class="layerbar"><span>本帧特效</span><div id="layers" role="group" aria-label="选择当前画面使用的特效"></div></div>
+<div id="segments"></div></section>
+<div class="bar deckhead" id="library"><div class="headline"><h2>通用特效库</h2><span class="sub" id="count"></span></div>
+<input type="search" id="find" autocomplete="off" placeholder="搜索角色、招式、形态或英文键" aria-label="搜索特效"></div>
+<div class="filters" id="roles"></div>
+<div class="library"><div id="grid"></div>
+<aside id="detail"><div><div id="origin"></div><h3 id="shape"></h3></div><img alt="当前选中的单层效果" id="snap">
+<div class="bar" id="span"></div><div class="minimap"><i id="lamp"></i></div><div id="power"></div>
+<button id="go">在对照视频中查看</button><button id="back" hidden>返回选中帧</button>
+<div class="bar"><label for="rgb">游戏预览色</label><input type="color" id="rgb" aria-label="预览色"><button id="reset">还原</button></div>
+<div id="command"></div><div class="row"><button id="copy" class="cta">复制单层指令</button><button id="whole">复制整招</button></div>
+<div class="sub">在创造模式的聊天栏粘贴。改色仅影响游戏内的单层演武，画面保留实机取样原色。</div><p id="result" role="status"></p></aside></div>
+<footer><span>16.81.0-stage27.1 &nbsp; / &nbsp; 逐帧排演无伤害 &nbsp; · &nbsp; 视频无声</span><span>蓝兔与莎丽的第二招使用项目暂名</span><a href="#watch">回到预览 ↑</a></footer></main>
+<script id="database" type="application/json">DATA_HERE</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), {cards,timeline,chapters}=JSON.parse($('database').textContent);
+const player=$('player'),files=['原片与实机_逐帧对照.mp4','七侠演武_实机跟拍.mp4','七侠演武_固定正面.mp4'];
+let frame=216,view=-1,fx=cards.find(c=>c.kind==='icefan'),role='',tint='',seeking=false,raf=0;
+function node(tag,cl,text){const e=document.createElement(tag);if(cl)e.className=cl;if(text)e.textContent=text;return e}
+function pad(n,d=2){return String(n).padStart(d,'0')}
+let lastLayers='',mark=null;
+const cardById=new Map(cards.map(c=>[c.id,c]));
+function frameLayers(item){
+  const ids=item[view===2?4:3],signature=item[5]+'|'+ids.join(',');
+  if(signature===lastLayers)return;
+  lastLayers=signature;
+  const strip=$('layers');strip.replaceChildren();strip.scrollLeft=0;
+  if(!ids.length){strip.append(node('small','','此帧没有单层特效'));return}
+  for(const id of ids){
+    const c=cardById.get(id),b=node('button','',c.key===item[5]?c.label:c.name+' · '+c.label);
+    b.dataset.cue=c.key+' '+c.cue;
+    b.title=c.name+' · '+c.label+'  F '+c.on+'–'+c.off+'  查看单层与指令';
+    b.style.setProperty('--hue',c.rgb);
+    b.onclick=()=>{
+      player.pause();mark={i:frame,mode:view};fx=c;
+      $('find').value='';
+      const chip=Array.from($('roles').children).find(el=>el.textContent===c.name);
+      chip.click();
+      $('back').hidden=false;$('back').textContent='返回选中帧  F '+pad(mark.i,4);
+      $('library').scrollIntoView({block:'start'});$('go').focus({preventScroll:true})
+    };
+    strip.append(b)
+  }
+}
+$('back').onclick=()=>{if(mark){switchView(mark.mode);go(mark.i);$('toggle').focus({preventScroll:true})}};
+function tick(i){
+  const item=timeline[i];frame=i;frameLayers(item);
+  $('actor').textContent=item[0]+'  ·  '+item[1];$('caption').textContent=item[2];
+  $('elapsed').textContent='00:'+pad(Math.floor(i/30))+'.'+pad(Math.floor(i%30*1000/30),3);
+  $('scrub').value=i;
+  if(document.activeElement!==$('frame'))$('frame').value=i;
+  Array.from($('segments').children).forEach((btn,j)=>{btn.classList.toggle('sel',item[0]===chapters[j][0])});
+}
+function seek(i){
+  player.pause();
+  i=Math.max(0,Math.min(1477,Math.round(Number(i)||0)));
+  tick(i);$('frame').value=i;
+  if(player.readyState>=1)player.currentTime=(i+.2)/30;
+}
+function loop(){
+  if(!player.paused&&!player.ended){
+    tick(Math.min(1477,Math.floor(player.currentTime*30+0.0001)));
+    raf=requestAnimationFrame(loop)
+  }
+}
+function switchView(index){
+  if(index===view)return;
+  player.pause();view=index;$('missing').hidden=true;
+  player.style.aspectRatio=index?'16/9':'1816/744';
+  document.querySelectorAll('#views button').forEach(b=>b.classList.toggle('on',Number(b.dataset.view)===index));
+  player.src=files[index];player.load();tick(frame)
+}
+function toggle(){
+  if(player.paused){
+    if(frame>=1477)seek(0);
+    player.play().catch(e=>{if(e.name!=='AbortError')$('missing').hidden=false})
+  }else player.pause()
+}
+function go(i){seek(i);$('watch').scrollIntoView({block:'start',behavior:'instant'})}
+player.addEventListener('loadedmetadata',()=>{player.playbackRate=+$('rate').value;seek(frame)});
+player.addEventListener('error',()=>{$('missing').hidden=false});
+player.addEventListener('play',()=>{$('toggle').textContent='暂停';cancelAnimationFrame(raf);loop()});
+player.addEventListener('pause',()=>{$('toggle').textContent='播放';cancelAnimationFrame(raf)});
+player.addEventListener('ended',()=>tick(1477));
+player.onclick=toggle;$('toggle').onclick=toggle;
+$('prev').onclick=()=>seek(frame-1);$('next').onclick=()=>seek(frame+1);
+$('rate').onchange=e=>player.playbackRate=+e.target.value;
+$('scrub').oninput=e=>seek(+e.target.value);$('frame').onchange=e=>seek(+e.target.value);
+$('frame').onkeydown=e=>{if(e.key==='Enter'){seek(e.target.value);e.target.blur()}};
+document.querySelectorAll('#views button').forEach(btn=>btn.onclick=()=>switchView(+btn.dataset.view));
+document.addEventListener('keydown',e=>{
+  if(['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName)||e.altKey||e.ctrlKey||e.metaKey)return;
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();seek(frame+(e.key==='ArrowRight'?1:-1))}
+  if(e.code==='Space'&&!['BUTTON','A'].includes(e.target.tagName)){e.preventDefault();toggle()}
+});
+for(const [name,key,start,hex] of chapters){
+  const b=node('button');b.append(node('i'),node('b','',name),node('span','num','F '+pad(start,4)));b.style.setProperty('--hue',hex);
+  b.onclick=()=>seek(start);b.title=timeline[start][1];$('segments').append(b)
+}
+function update(){
+  $('command').textContent='/qixiafx solo '+fx.key+' '+fx.cue+(tint?' '+tint:'');
+  $('result').textContent=''
+}
+function choose(c,scroll=false){
+  fx=c;tint='';
+  $('snap').src='data:image/jpeg;base64,'+c.thumb;
+  $('origin').textContent=c.art==='转场 · '+c.name?c.name+'  /  转场':c.name===c.art?c.name:c.name+'  /  '+c.art;
+  $('shape').replaceChildren(document.createTextNode(c.label),node('span','',c.cue));
+  $('span').textContent='出现 '+c.on+'   ·   最亮 '+c.rise+'–'+c.fall+'   ·   结束 '+c.off;
+  $('lamp').style.cssText='background:'+c.rgb+';left:'+100*(c.rise-c.on)/(c.off-c.on)+'%;right:'+100*(c.off-c.fall)/(c.off-c.on)+'%';
+  $('power').textContent='基色 '+c.rgb+'    ·    强度 '+c.power+'    ·    F '+pad(c.f,4);
+  $('rgb').value=c.rgb;$('go').textContent='查看第 '+c.f+' 帧';
+  document.querySelectorAll('.card').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.id)===c.id?'true':'false'));
+  update();if(scroll&&window.innerWidth<=815)$('detail').scrollIntoView({block:'start'})
+}
+function filter(){
+  const q=$('find').value.trim().toLowerCase();
+  const list=cards.filter(c=>(!role||c.name===role)&&[c.label,c.key,c.cue,c.art,c.name].join(' ').toLowerCase().includes(q));
+  $('count').textContent=new Set(list.map(c=>c.kind)).size+' 种形态  ·  '+list.length+' 个时段';
+  $('grid').replaceChildren();$('detail').hidden=!list.length;$('detail').style.display=list.length?'grid':'none';
+  if(!list.length){const p=node('p','', '没有匹配项。试试“剑”“雷”或角色名。');p.id='empty';$('grid').append(p);return}
+  for(const c of list){
+    const b=node('button','card');b.dataset.id=c.id;b.style.setProperty('--hue',c.rgb);b.onclick=()=>choose(c,true);
+    const im=node('img');im.loading='lazy';im.alt=c.label+'单层预览';im.src='data:image/jpeg;base64,'+c.thumb;
+    const body=node('span','body'),meta=node('span','sub');
+    meta.append(node('span','',c.art==='转场 · '+c.name?c.name+' · 转场':c.name===c.art?c.name:c.name+' · '+c.art),node('span','time','F '+pad(c.f,4)));
+    body.append(node('span','name',c.label),meta);b.append(im,body);$('grid').append(b)
+  }
+  choose(list.includes(fx)?fx:list[0])
+}
+for(const r of ['',...new Set(cards.map(c=>c.name))]){
+  const b=node('button','chip'+(r?'':' on'),r||'全部');
+  b.onclick=()=>{role=r;document.querySelectorAll('.chip').forEach(z=>z.classList.toggle('on',b===z));filter()};
+  $('roles').append(b)
+}
+$('find').oninput=filter;
+$('rgb').oninput=e=>{tint=e.target.value.slice(1);update()};
+$('reset').onclick=()=>choose(fx);
+$('go').onclick=()=>{if(fx.key==='guard'||fx.key==='piper')switchView(0);go(fx.f)};
+async function copy(word){
+  try{
+    await navigator.clipboard.writeText(word);
+    $('result').textContent='已复制，可粘贴到游戏聊天栏'
+  }catch(e){
+    $('command').textContent=word;
+    const range=document.createRange();range.selectNodeContents($('command'));const sel=window.getSelection();sel.removeAllRanges();sel.addRange(range);
+    $('result').textContent='指令已选中，请按 Ctrl+C'
+  }
+}
+$('copy').onclick=()=>{update();copy($('command').textContent)};
+$('whole').onclick=()=>copy('/qixiafx play '+fx.key);
+filter();switchView(0);
+</script></body></html>

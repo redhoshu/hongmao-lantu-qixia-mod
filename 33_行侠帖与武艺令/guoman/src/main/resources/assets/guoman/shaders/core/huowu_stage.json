@@ -1,0 +1,98 @@
+{
+  "vertex": "guoman:sword_screen",
+  "fragment": "guoman:huowu_stage",
+  "attributes": [
+    "Position"
+  ],
+  "samplers": [
+    {
+      "name": "Sampler0"
+    },
+    {
+      "name": "Sampler1"
+    },
+    {
+      "name": "Sampler2"
+    },
+    {
+      "name": "Sampler3"
+    },
+    {
+      "name": "Sampler4"
+    },
+    {
+      "name": "Sampler5"
+    },
+    {
+      "name": "Sampler6"
+    },
+    {
+      "name": "Sampler7"
+    },
+    {
+      "name": "Sampler8"
+    },
+    {
+      "name": "Sampler9"
+    }
+  ],
+  "uniforms": [
+    {
+      "name": "Contact",
+      "type": "float",
+      "count": 4,
+      "values": [
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "name": "Plate",
+      "type": "float",
+      "count": 4,
+      "values": [
+        0.2,
+        0.2,
+        0.2,
+        0
+      ]
+    },
+    {
+      "name": "Frame",
+      "type": "float",
+      "count": 1,
+      "values": [
+        0
+      ]
+    },
+    {
+      "name": "Viewport",
+      "type": "float",
+      "count": 2,
+      "values": [
+        1280,
+        720
+      ]
+    },
+    {
+      "name": "Cel",
+      "type": "float",
+      "count": 1,
+      "values": [
+        0
+      ]
+    },
+    {
+      "name": "Grade",
+      "type": "float",
+      "count": 3,
+      "values": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

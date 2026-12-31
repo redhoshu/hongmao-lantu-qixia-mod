@@ -1,0 +1,9 @@
+{
+  "type": "guoman:mo_dao",
+  "attributes": {
+    "common": {
+      "impact": 1.7,
+      "max_strikes": 2
+    }
+  }
+}

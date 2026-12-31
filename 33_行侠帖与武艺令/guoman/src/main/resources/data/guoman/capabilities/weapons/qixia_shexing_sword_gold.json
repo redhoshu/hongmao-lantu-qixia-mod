@@ -1,0 +1,9 @@
+{
+  "type": "guoman:ma_sanniang",
+  "attributes": {
+    "common": {
+      "impact": 1.48,
+      "max_strikes": 2
+    }
+  }
+}

@@ -1,0 +1,71 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+
+[[mods]]
+modId = "guoman"
+version = "${mod_version}"
+displayName = "虹猫蓝兔大世界"
+authors = ""
+description = '''
+虹猫蓝兔大世界：把《虹猫蓝兔七侠传》的天下装进一个可以走下去的 Minecraft 次元。
+以史诗战斗驱动兵器交锋，使用车万女仆的任务与背包管理从属，反派接入烦人的村民战术行为。
+本试验版需同时安装上述三个模组，建议使用独立的新世界。
+非官方同人作品，角色与世界观版权归原权利人所有，仅供学习交流。
+'''
+
+# 保留乐器与外装渲染
+[[mixins]]
+config = "guoman.mixins.json"
+
+[[dependencies.guoman]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.268,21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.guoman]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.guoman]]
+modId = "geckolib"
+type = "optional"
+versionRange = "[4.7.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+# Moonlight 只在开发期跑数据生成时使用（动态贴图重着色），
+# 生成出的贴图是静态资源，玩家不装也能正常玩，因此声明为 optional。
+[[dependencies.guoman]]
+modId = "moonlight"
+type = "optional"
+versionRange = "[1.21.1-3.9.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.guoman]]
+modId = "epicfight"
+type = "required"
+versionRange = "[21.18.0,21.19)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.guoman]]
+modId = "touhou_little_maid"
+type = "required"
+versionRange = "[1.5.4,1.6)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.guoman]]
+modId = "annoyingvillagers"
+type = "required"
+versionRange = "[2.0.8,2.1)"
+ordering = "AFTER"
+side = "BOTH"

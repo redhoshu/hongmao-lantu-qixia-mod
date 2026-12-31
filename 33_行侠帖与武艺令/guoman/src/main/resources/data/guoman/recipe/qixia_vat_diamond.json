@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MMM",
+    "MKM",
+    "MMM"
+  ],
+  "key": {
+    "M": {
+      "item": "minecraft:diamond"
+    },
+    "K": {
+      "item": "guoman:qixia_vat_gold"
+    }
+  },
+  "result": {
+    "id": "guoman:qixia_vat_diamond",
+    "count": 1
+  }
+}

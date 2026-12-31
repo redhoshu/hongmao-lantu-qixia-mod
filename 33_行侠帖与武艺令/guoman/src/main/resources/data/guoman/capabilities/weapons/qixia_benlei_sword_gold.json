@@ -1,0 +1,9 @@
+{
+  "type": "guoman:daben",
+  "attributes": {
+    "common": {
+      "impact": 2.22,
+      "max_strikes": 4
+    }
+  }
+}

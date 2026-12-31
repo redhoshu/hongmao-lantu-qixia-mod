@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " SR",
+  "S R",
+  " SR"
+ ],
+ "key": {
+  "S": {
+   "item": "minecraft:stick"
+  },
+  "R": {
+   "item": "minecraft:string"
+  }
+ },
+ "result": {
+  "id": "guoman:qixia_foe_bow",
+  "count": 1
+ }
+}

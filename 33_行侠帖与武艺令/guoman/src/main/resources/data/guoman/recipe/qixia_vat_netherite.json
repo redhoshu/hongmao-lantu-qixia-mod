@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MMM",
+    "MKM",
+    "MMM"
+  ],
+  "key": {
+    "M": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "K": {
+      "item": "guoman:qixia_vat_diamond"
+    }
+  },
+  "result": {
+    "id": "guoman:qixia_vat_netherite",
+    "count": 1
+  }
+}

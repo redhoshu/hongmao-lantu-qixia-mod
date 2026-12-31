@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["GSG", "SES", "GSG"],
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "S": { "item": "minecraft:stone_bricks" },
+    "E": { "item": "minecraft:emerald" }
+  },
+  "result": { "id": "guoman:qixia_altar", "count": 1 }
+}

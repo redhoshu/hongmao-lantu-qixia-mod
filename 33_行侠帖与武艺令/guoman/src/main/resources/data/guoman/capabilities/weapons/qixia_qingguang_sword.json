@@ -1,0 +1,9 @@
+{
+  "type": "guoman:tiaotiao",
+  "attributes": {
+    "common": {
+      "impact": 1.75,
+      "max_strikes": 2
+    }
+  }
+}

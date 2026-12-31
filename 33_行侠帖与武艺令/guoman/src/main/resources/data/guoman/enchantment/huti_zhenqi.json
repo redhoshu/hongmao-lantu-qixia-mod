@@ -1,0 +1,23 @@
+{
+  "anvil_cost": 6,
+  "description": {
+    "translate": "enchantment.guoman.huti_zhenqi",
+    "color": "#6FA8F2"
+  },
+  "exclusive_set": "#guoman:exclusive_set/armor",
+  "max_cost": {
+    "base": 45,
+    "per_level_above_first": 12
+  },
+  "max_level": 3,
+  "min_cost": {
+    "base": 10,
+    "per_level_above_first": 8
+  },
+  "primary_items": "#guoman:qixia_raiments",
+  "slots": [
+    "armor"
+  ],
+  "supported_items": "#guoman:qixia_raiments",
+  "weight": 3
+}

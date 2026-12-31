@@ -1,0 +1,187 @@
+plugins {
+    id 'java-library'
+    // 若此处解析失败，换成 plugins.gradle.org 上 net.neoforged.moddev 的最新版本
+    id 'net.neoforged.moddev' version '2.0.122'
+}
+
+group = mod_group_id
+version = mod_version
+base {
+    archivesName = mod_id
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+neoForge {
+    // 版本锁定见 docs/国漫次元-果宝特攻-Mod生成剧本.md 第 1.1 节
+    version = neoforge_version
+
+    runs {
+        client {
+            client()
+            if (project.hasProperty('nativeQA') && project.hasProperty('quickPlay')) {
+                systemProperty 'guoman.nativePreview', project.property('quickPlay').toString()
+                if (project.hasProperty('unionQA')) systemProperty 'guoman.unionQA','true'
+                def large=project.hasProperty('qaLarge')
+                programArguments.addAll '--width', (large?'1440':'1280'), '--height', (large?'900':'720')
+            }
+            systemProperty 'neoforge.enabledGameTestNamespaces', mod_id
+            // 验收用：-PquickPlay=存档名 直接进世界，省掉手点主菜单
+            if (project.hasProperty('quickPlay')) {
+                programArguments.addAll '--quickPlaySingleplayer', project.property('quickPlay').toString()
+            }
+        }
+        if(project.hasProperty('nativeQA')) {
+            gameTestServer {
+                type = "gameTestServer"
+                gameDirectory = file("build/native-server")
+                if (project.hasProperty('unionQA')) systemProperty 'guoman.unionQA','true'
+                if (project.hasProperty('whiteQA')) systemProperty 'guoman.whiteQA','true'
+                if (project.hasProperty('artQA')) systemProperty 'guoman.artQA','true' 
+                systemProperty 'neoforge.enabledGameTestNamespaces', mod_id
+            }
+        }
+        server {
+            server()
+            programArgument '--nogui'
+            systemProperty 'neoforge.enabledGameTestNamespaces', mod_id
+        }
+        data {
+            data()
+            programArguments.addAll '--mod', mod_id, '--all',
+                    '--output', file('src/generated/resources/').getAbsolutePath(),
+                    '--existing', file('src/main/resources/').getAbsolutePath()
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+sourceSets.main.resources {
+    srcDir 'src/generated/resources'
+}
+
+repositories {
+    // 可选依赖（E01 之后按需启用）
+    // maven { name = 'Jared\'s Maven'; url = 'https://maven.blamejared.com' }   // JEI
+    maven { name = 'Modrinth'; url = 'https://api.modrinth.com/maven' }  // Moonlight 等
+}
+
+dependencies {
+    implementation files('libs/epic-fight-21.18.0-mc1.21.1-neoforge.jar',
+            'libs/touhoulittlemaid-1.5.4-neoforge+mc1.21.1.jar',
+            'libs/AnnoyingVillagers-1.21.1-2.0.8.jar')
+    // Immersive Portals：只做编译期软依赖。玩家装不装都能跑，
+    // 装了才会由 QixiaPortals 反射调 QixiaImmersiveBridge 开出真正的跨维度门。
+    compileOnly files('libs/immersive_portals-6.0.7-all.jar')
+    // Moonlight：只用于数据生成阶段的动态贴图管线（调色板提取 + 自动重着色）。
+    // 生成出来的 PNG 是静态资源，运行期玩家不需要安装 Moonlight，故 mods.toml 里只声明 optional。
+    // -PnoMoonlight：把 Moonlight 降为 compileOnly，用来验证"玩家不装 Moonlight 也能跑"。
+    if (project.hasProperty('noMoonlight')) {
+        compileOnly "maven.modrinth:moonlight:GqMmkb57"
+    } else {
+        implementation "maven.modrinth:moonlight:GqMmkb57" // Moonlight 1.21.1-3.9.2
+    }
+}
+
+tasks.named('processResources', ProcessResources).configure {
+    // src/generated/resources 与 src/main/resources 会有同名文件（datagen 重写了一份
+    // 手写的剑模型/配方）。main 先入，generated 重复项丢弃，以手写那份为准。
+    exclude '**/.cache/**', '**/*.bak', '**/*.v14bak', '**/*.v15bak'
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    def replaceProperties = [
+            minecraft_version: minecraft_version,
+            neoforge_version : neoforge_version,
+            mod_id           : mod_id,
+            mod_name         : mod_name,
+            mod_version      : mod_version
+    ]
+    inputs.properties replaceProperties
+    filesMatching(['META-INF/neoforge.mods.toml']) {
+        expand replaceProperties + [project: project]
+    }
+}
+
+tasks.named('jar', Jar).configure {
+    manifest {
+        attributes([
+                'Specification-Title'     : mod_id,
+                'Specification-Vendor'    : mod_group_id,
+                'Specification-Version'   : '1',
+                'Implementation-Title'    : mod_name,
+                'Implementation-Version'  : mod_version,
+                'Implementation-Vendor'   : mod_group_id
+        ])
+    }
+}
+
+// 离线渲染自检：把客户端依赖的完整 classpath 落盘，供 tools/rendercheck 无头渲染七侠模型用。
+tasks.register('dumpClientClasspath') {
+    dependsOn 'classes'
+    doLast {
+        def out = file('build/clientcp.txt')
+        out.parentFile.mkdirs()
+        out.text = sourceSets.main.runtimeClasspath.files.collect { it.absolutePath }.join(';')
+    }
+}
+
+sourceSets.test.compileClasspath += sourceSets.main.compileClasspath
+sourceSets.test.runtimeClasspath += sourceSets.main.runtimeClasspath
+tasks.register('routeRegression', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.guoman.dimension.volumes.qixia.RouteRegression'
+}
+tasks.named('check') { dependsOn 'routeRegression' }
+
+tasks.withType(AbstractArchiveTask).configureEach {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+// 专用运行目录内的集成验收，不混入发行包。
+if (project.hasProperty("nativeQA")) {
+    sourceSets.main.java.srcDir('src/nativeQA/java')
+    if (project.hasProperty('unionQA')) {
+        sourceSets.main.java.exclude { f ->
+            f.path.contains('/nativeqa/') && f.name.endsWith('.java') && !f.name.startsWith('Union')
+        }
+    }
+    if (project.hasProperty('whiteQA')) {
+        sourceSets.main.java.exclude { f ->
+            f.path.contains('/nativeqa/') && f.name.endsWith('.java') &&
+                !['WhiteProbe.java','WhiteTest.java','FireDuelTest.java','StrikeTest.java','WhiteMoveProbe.java'].contains(f.name)
+        }
+    }
+    if (project.hasProperty('artAuto')) {
+        sourceSets.main.java.exclude { f ->
+            f.path.contains('/nativeqa/') && f.name.endsWith('.java') && f.name != 'ArtAiTest.java'
+        }
+    } else {
+        sourceSets.main.java.exclude '**/nativeqa/ArtAiTest.java'
+    }
+    if (project.hasProperty('artQA')) {
+        sourceSets.main.java.exclude { f ->
+            f.path.contains('/nativeqa/') && f.name.endsWith('.java') && !['StrikeTest.java','ArtTest.java','ArtProbe.java'].contains(f.name)
+        }
+    }
+    if (project.hasProperty('fireQA')) {
+        sourceSets.main.java.exclude { f ->
+            f.path.contains('/nativeqa/') && f.name.endsWith('.java') && f.name != 'FireDuelTest.java'
+        }
+    }
+    sourceSets.main.resources.srcDir('src/nativeQA/resources')
+}
+tasks.named('jar') {
+    exclude '**/nativeqa/**', '**/client/fx/WhiteControl.class', 'data/guoman/structure/native_arena.nbt'
+    // Package-private integration tests in the production packages.
+    exclude '**/journey/UnionRoadTest*.class', '**/wuyi/UnionWuyiTests*.class', '**/combat/UnionTrace*.class'
+}
+tasks.withType(JavaCompile).configureEach { options.incremental = false }

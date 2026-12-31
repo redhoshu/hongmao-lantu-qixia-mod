@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "  B",
+  " B ",
+  "S  "
+ ],
+ "key": {
+  "B": {
+   "item": "minecraft:iron_nugget"
+  },
+  "S": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "id": "guoman:qixia_fei_dao",
+  "count": 2
+ }
+}

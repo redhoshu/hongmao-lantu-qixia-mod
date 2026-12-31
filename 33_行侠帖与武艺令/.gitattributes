@@ -1,0 +1,3 @@
+guoman/** -text
+*.md text eol=lf
+prepare_deps.py text eol=lf

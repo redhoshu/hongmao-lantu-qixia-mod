@@ -1,0 +1,9 @@
+{
+  "type": "guoman:hongmao",
+  "attributes": {
+    "common": {
+      "impact": 2.15,
+      "max_strikes": 3
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "GGG",
+  "GNG",
+  "GGG"
+ ],
+ "key": {
+  "G": {
+   "item": "minecraft:gold_block"
+  },
+  "N": {
+   "item": "guoman:qixia_benlei_staff_netherite"
+  }
+ },
+ "result": {
+  "id": "guoman:qixia_benlei_staff_true",
+  "count": 1
+ }
+}

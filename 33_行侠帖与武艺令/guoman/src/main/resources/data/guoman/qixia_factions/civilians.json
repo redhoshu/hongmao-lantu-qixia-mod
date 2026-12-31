@@ -1,0 +1,19 @@
+{
+  "factions": [
+    {
+      "id": "civilian",
+      "cn": "百姓",
+      "color": "#9AA0A6",
+      "members": [
+        "minecraft:villager",
+        "minecraft:wandering_trader",
+        "minecraft:iron_golem",
+        "minecraft:snow_golem"
+      ]
+    }
+  ],
+  "relations": [
+    { "a": "cult", "b": "civilian", "relation": "hostile" },
+    { "a": "hero", "b": "civilian", "relation": "friendly" }
+  ]
+}

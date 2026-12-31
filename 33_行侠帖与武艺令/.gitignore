@@ -1,0 +1,25 @@
+# Keep local runtime files and private resources outside this code snapshot.
+guoman/libs/
+guoman/gradle/wrapper/gradle-wrapper.jar
+**/__pycache__/
+**/.cache/
+*.ogg
+*.mp3
+*.flac
+*.wav
+*.m4a
+*.mp4
+*.mov
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.bbmodel
+*.nbt
+*.obj
+*.mtl
+*.qpx
+*.bin
+**/saves/
+**/logs/
+*.log

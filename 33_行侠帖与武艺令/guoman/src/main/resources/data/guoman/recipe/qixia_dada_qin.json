@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "SSS",
+    "JBJ",
+    "B B"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:string"
+    },
+    "J": {
+      "item": "minecraft:prismarine_shard"
+    },
+    "B": {
+      "item": "minecraft:bamboo_planks"
+    }
+  },
+  "result": {
+    "id": "guoman:qixia_dada_qin",
+    "count": 1
+  }
+}

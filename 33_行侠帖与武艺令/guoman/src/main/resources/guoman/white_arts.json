@@ -1,0 +1,964 @@
+[
+ {
+  "key": "fire_open",
+  "title": "破木接斧",
+  "first": 0,
+  "layers": [
+   {
+    "shape": "splinters",
+    "caption": "破木飞屑",
+    "on": 48,
+    "rise": 65,
+    "fall": 77,
+    "off": 111,
+    "color": 15052150,
+    "power": 1
+   },
+   {
+    "shape": "blade_glint",
+    "caption": "迎斧寒芒",
+    "on": 62,
+    "rise": 66,
+    "fall": 70,
+    "off": 82,
+    "color": 16775625,
+    "power": 0.95
+   },
+   {
+    "shape": "parry_sparks",
+    "caption": "架斧火星",
+    "on": 83,
+    "rise": 87,
+    "fall": 90,
+    "off": 104,
+    "color": 16767368,
+    "power": 1
+   },
+   {
+    "shape": "blade_arc",
+    "caption": "转身回刃",
+    "on": 92,
+    "rise": 99,
+    "fall": 108,
+    "off": 128,
+    "color": 13559039,
+    "power": 0.9
+   }
+  ],
+  "last": 131
+ },
+ {
+  "key": "fire_kick",
+  "title": "点剑连踢",
+  "first": 132,
+  "layers": [
+   {
+    "shape": "ground_pulse",
+    "caption": "剑尖点地",
+    "on": 132,
+    "rise": 135,
+    "fall": 139,
+    "off": 157,
+    "color": 16773312,
+    "power": 0.9
+   },
+   {
+    "shape": "foot_sweep",
+    "caption": "单足腾身",
+    "on": 151,
+    "rise": 161,
+    "fall": 167,
+    "off": 176,
+    "color": 16772282,
+    "power": 1
+   },
+   {
+    "shape": "kick_train",
+    "caption": "连踢风弧",
+    "on": 168,
+    "rise": 175,
+    "fall": 246,
+    "off": 261,
+    "color": 13494783,
+    "power": 1
+   },
+   {
+    "shape": "kick_impact",
+    "caption": "连环震点",
+    "on": 172,
+    "rise": 175,
+    "fall": 248,
+    "off": 259,
+    "color": 16774091,
+    "power": 1
+   },
+   {
+    "shape": "knockback",
+    "caption": "蹬开气浪",
+    "on": 251,
+    "rise": 258,
+    "fall": 267,
+    "off": 287,
+    "color": 16763276,
+    "power": 1
+   }
+  ],
+  "last": 292
+ },
+ {
+  "key": "fire_break",
+  "title": "闯阵分击",
+  "first": 293,
+  "layers": [
+   {
+    "shape": "blade_arc",
+    "caption": "横剑穿阵",
+    "on": 301,
+    "rise": 309,
+    "fall": 331,
+    "off": 341,
+    "color": 14411775,
+    "power": 0.86
+   },
+   {
+    "shape": "parry_sparks",
+    "caption": "两刃交击",
+    "on": 348,
+    "rise": 354,
+    "fall": 357,
+    "off": 371,
+    "color": 16764024,
+    "power": 1
+   },
+   {
+    "shape": "foot_sweep",
+    "caption": "腾身分踢",
+    "on": 382,
+    "rise": 391,
+    "fall": 400,
+    "off": 415,
+    "color": 14084607,
+    "power": 1
+   },
+   {
+    "shape": "parry_sparks",
+    "caption": "踢中甲片",
+    "on": 391,
+    "rise": 396,
+    "fall": 399,
+    "off": 408,
+    "color": 16776170,
+    "power": 1
+   },
+   {
+    "shape": "knockback",
+    "caption": "回肘击退",
+    "on": 428,
+    "rise": 438,
+    "fall": 446,
+    "off": 459,
+    "color": 16760199,
+    "power": 1
+   },
+   {
+    "shape": "blade_arc",
+    "caption": "拨开双刀",
+    "on": 456,
+    "rise": 467,
+    "fall": 476,
+    "off": 492,
+    "color": 14280703,
+    "power": 1
+   }
+  ],
+  "last": 494
+ },
+ {
+  "key": "fire_dance",
+  "title": "环阵起舞",
+  "first": 495,
+  "layers": [
+   {
+    "shape": "ground_pulse",
+    "caption": "定步震尘",
+    "on": 509,
+    "rise": 521,
+    "fall": 534,
+    "off": 551,
+    "color": 13410430,
+    "power": 0.82
+   },
+   {
+    "shape": "blade_glint",
+    "caption": "蓄势闪刃",
+    "on": 550,
+    "rise": 563,
+    "fall": 574,
+    "off": 585,
+    "color": 16773309,
+    "power": 1
+   },
+   {
+    "shape": "flying_steel",
+    "caption": "八刃离心",
+    "on": 570,
+    "rise": 586,
+    "fall": 653,
+    "off": 668,
+    "color": 16770991,
+    "power": 1
+   },
+   {
+    "shape": "ember_coil",
+    "caption": "旋刃绕身",
+    "on": 586,
+    "rise": 608,
+    "fall": 646,
+    "off": 667,
+    "color": 16746862,
+    "power": 1
+   },
+   {
+    "shape": "wind_skirt",
+    "caption": "风裙初起",
+    "on": 604,
+    "rise": 621,
+    "fall": 657,
+    "off": 668,
+    "color": 16761266,
+    "power": 0.9
+   }
+  ],
+  "last": 667
+ },
+ {
+  "key": "fire_funnel",
+  "title": "风眼卷林",
+  "first": 668,
+  "layers": [
+   {
+    "shape": "gravel",
+    "caption": "砂石离地",
+    "on": 668,
+    "rise": 675,
+    "fall": 685,
+    "off": 696,
+    "color": 15715750,
+    "power": 1
+   },
+   {
+    "shape": "wind_eye",
+    "caption": "俯冲风眼",
+    "on": 687,
+    "rise": 704,
+    "fall": 719,
+    "off": 728,
+    "color": 16759981,
+    "power": 1
+   },
+   {
+    "shape": "wind_spout",
+    "caption": "二重风柱",
+    "on": 719,
+    "rise": 731,
+    "fall": 811,
+    "off": 826,
+    "color": 15632877,
+    "power": 1
+   },
+   {
+    "shape": "gust_streak",
+    "caption": "横风过镜",
+    "on": 748,
+    "rise": 753,
+    "fall": 779,
+    "off": 794,
+    "color": 16770493,
+    "power": 1
+   },
+   {
+    "shape": "gravel",
+    "caption": "风壁乱石",
+    "on": 780,
+    "rise": 792,
+    "fall": 805,
+    "off": 818,
+    "color": 15120786,
+    "power": 0.85
+   },
+   {
+    "shape": "wind_skirt",
+    "caption": "林间卷尘",
+    "on": 814,
+    "rise": 841,
+    "fall": 863,
+    "off": 888,
+    "color": 15967604,
+    "power": 1
+   },
+   {
+    "shape": "drag_rings",
+    "caption": "逆风滑痕",
+    "on": 865,
+    "rise": 879,
+    "fall": 907,
+    "off": 924,
+    "color": 15308456,
+    "power": 1
+   }
+  ],
+  "last": 924
+ },
+ {
+  "key": "fire_echo",
+  "title": "翻锋分影",
+  "first": 925,
+  "layers": [
+   {
+    "shape": "violet_core",
+    "caption": "紫气聚掌",
+    "on": 925,
+    "rise": 933,
+    "fall": 945,
+    "off": 954,
+    "color": 13793535,
+    "power": 1
+   },
+   {
+    "shape": "flame_hook",
+    "caption": "白炽钩焰",
+    "on": 950,
+    "rise": 953,
+    "fall": 981,
+    "off": 987,
+    "color": 16734254,
+    "power": 1
+   },
+   {
+    "shape": "gust_streak",
+    "caption": "侧风逼退",
+    "on": 984,
+    "rise": 990,
+    "fall": 1003,
+    "off": 1011,
+    "color": 12553946,
+    "power": 0.81
+   },
+   {
+    "shape": "slit",
+    "caption": "缩身成线",
+    "on": 1005,
+    "rise": 1017,
+    "fall": 1027,
+    "off": 1044,
+    "color": 16773561,
+    "power": 1
+   },
+   {
+    "shape": "echo_ring",
+    "caption": "四方金影",
+    "on": 1049,
+    "rise": 1056,
+    "fall": 1079,
+    "off": 1082,
+    "color": 16104447,
+    "power": 1
+   }
+  ],
+  "last": 1081
+ },
+ {
+  "key": "fire_warning",
+  "title": "逆风示警",
+  "first": 1082,
+  "layers": [
+   {
+    "shape": "gust_streak",
+    "caption": "迎面风压",
+    "on": 1082,
+    "rise": 1089,
+    "fall": 1137,
+    "off": 1146,
+    "color": 9220060,
+    "power": 0.65
+   },
+   {
+    "shape": "drag_rings",
+    "caption": "靴底裂痕",
+    "on": 1137,
+    "rise": 1148,
+    "fall": 1170,
+    "off": 1182,
+    "color": 11247006,
+    "power": 1
+   },
+   {
+    "shape": "gravel",
+    "caption": "碎土内聚",
+    "on": 1141,
+    "rise": 1149,
+    "fall": 1168,
+    "off": 1179,
+    "color": 13808794,
+    "power": 0.75
+   },
+   {
+    "shape": "gust_streak",
+    "caption": "斗篷逆流",
+    "on": 1170,
+    "rise": 1182,
+    "fall": 1254,
+    "off": 1262,
+    "color": 12891647,
+    "power": 0.72
+   }
+  ],
+  "last": 1261
+ },
+ {
+  "key": "fire_ten",
+  "title": "十成飞剑",
+  "first": 1262,
+  "layers": [
+   {
+    "shape": "echo_rank",
+    "caption": "列阵剑影",
+    "on": 1262,
+    "rise": 1265,
+    "fall": 1333,
+    "off": 1342,
+    "color": 16771783,
+    "power": 1
+   },
+   {
+    "shape": "flame_hook",
+    "caption": "翻腕提火",
+    "on": 1263,
+    "rise": 1270,
+    "fall": 1280,
+    "off": 1294,
+    "color": 16737328,
+    "power": 1
+   },
+   {
+    "shape": "flame_hook",
+    "caption": "背斩过顶",
+    "on": 1291,
+    "rise": 1297,
+    "fall": 1306,
+    "off": 1315,
+    "color": 16731929,
+    "power": 1
+   },
+   {
+    "shape": "blade_arc",
+    "caption": "上方平拂",
+    "on": 1305,
+    "rise": 1310,
+    "fall": 1317,
+    "off": 1324,
+    "color": 16773557,
+    "power": 1
+   },
+   {
+    "shape": "light_lance",
+    "caption": "举剑通天",
+    "on": 1319,
+    "rise": 1330,
+    "fall": 1338,
+    "off": 1345,
+    "color": 16768393,
+    "power": 1
+   },
+   {
+    "shape": "wind_eye",
+    "caption": "赤眼内收",
+    "on": 1341,
+    "rise": 1345,
+    "fall": 1352,
+    "off": 1365,
+    "color": 16739895,
+    "power": 1
+   },
+   {
+    "shape": "sky_blade",
+    "caption": "火剑穿云",
+    "on": 1358,
+    "rise": 1375,
+    "fall": 1412,
+    "off": 1442,
+    "color": 16757830,
+    "power": 1
+   }
+  ],
+  "last": 1441
+ },
+ {
+  "key": "fire_cloud",
+  "title": "火云落柱",
+  "first": 1442,
+  "layers": [
+   {
+    "shape": "solar_eye",
+    "caption": "云心蓄火",
+    "on": 1442,
+    "rise": 1479,
+    "fall": 1508,
+    "off": 1526,
+    "color": 16752967,
+    "power": 1
+   },
+   {
+    "shape": "solar_dust",
+    "caption": "碎金入旋",
+    "on": 1461,
+    "rise": 1485,
+    "fall": 1504,
+    "off": 1515,
+    "color": 16768381,
+    "power": 1
+   },
+   {
+    "shape": "sun_pillar",
+    "caption": "漏斗贯地",
+    "on": 1508,
+    "rise": 1521,
+    "fall": 1552,
+    "off": 1556,
+    "color": 16749613,
+    "power": 1
+   },
+   {
+    "shape": "ground_pulse",
+    "caption": "地火外涌",
+    "on": 1522,
+    "rise": 1528,
+    "fall": 1537,
+    "off": 1554,
+    "color": 16759890,
+    "power": 1
+   },
+   {
+    "shape": "log_swarm",
+    "caption": "断木入旋",
+    "on": 1520,
+    "rise": 1530,
+    "fall": 1549,
+    "off": 1556,
+    "color": 11168580,
+    "power": 1
+   }
+  ],
+  "last": 1555
+ },
+ {
+  "key": "fire_pull",
+  "title": "拔木卷阵",
+  "first": 1556,
+  "layers": [
+   {
+    "shape": "log_swarm",
+    "caption": "树根崩离",
+    "on": 1556,
+    "rise": 1564,
+    "fall": 1596,
+    "off": 1612,
+    "color": 12421466,
+    "power": 1
+   },
+   {
+    "shape": "gust_streak",
+    "caption": "横掠林间",
+    "on": 1602,
+    "rise": 1611,
+    "fall": 1652,
+    "off": 1663,
+    "color": 10274012,
+    "power": 1
+   },
+   {
+    "shape": "gravel",
+    "caption": "拔根甩石",
+    "on": 1654,
+    "rise": 1664,
+    "fall": 1679,
+    "off": 1698,
+    "color": 13539195,
+    "power": 1
+   },
+   {
+    "shape": "violet_core",
+    "caption": "握拳抗风",
+    "on": 1688,
+    "rise": 1704,
+    "fall": 1727,
+    "off": 1739,
+    "color": 13011199,
+    "power": 0.7
+   },
+   {
+    "shape": "leaf_sheet",
+    "caption": "枝叶成幕",
+    "on": 1732,
+    "rise": 1749,
+    "fall": 1785,
+    "off": 1805,
+    "color": 9678458,
+    "power": 1
+   },
+   {
+    "shape": "sun_pillar",
+    "caption": "火柱卷兵",
+    "on": 1797,
+    "rise": 1805,
+    "fall": 1819,
+    "off": 1829,
+    "color": 16745772,
+    "power": 1
+   },
+   {
+    "shape": "wind_skirt",
+    "caption": "入壁挣扎",
+    "on": 1818,
+    "rise": 1825,
+    "fall": 1843,
+    "off": 1848,
+    "color": 16767916,
+    "power": 1
+   }
+  ],
+  "last": 1847
+ },
+ {
+  "key": "fire_guard",
+  "title": "倒悬结罩",
+  "first": 1848,
+  "layers": [
+   {
+    "shape": "blade_arc",
+    "caption": "单腿升空",
+    "on": 1848,
+    "rise": 1851,
+    "fall": 1859,
+    "off": 1871,
+    "color": 16773104,
+    "power": 1
+   },
+   {
+    "shape": "twin_ghost",
+    "caption": "翻身双影",
+    "on": 1852,
+    "rise": 1858,
+    "fall": 1888,
+    "off": 1907,
+    "color": 16769243,
+    "power": 1
+   },
+   {
+    "shape": "blade_arc",
+    "caption": "倒悬抹剑",
+    "on": 1874,
+    "rise": 1883,
+    "fall": 1897,
+    "off": 1904,
+    "color": 16579324,
+    "power": 0.93
+   },
+   {
+    "shape": "mist_dome",
+    "caption": "双掌护体",
+    "on": 1902,
+    "rise": 1915,
+    "fall": 1955,
+    "off": 1966,
+    "color": 7915519,
+    "power": 1
+   },
+   {
+    "shape": "violet_core",
+    "caption": "紫气护心",
+    "on": 1912,
+    "rise": 1921,
+    "fall": 1953,
+    "off": 1964,
+    "color": 13460735,
+    "power": 0.8
+   },
+   {
+    "shape": "sun_pillar",
+    "caption": "罩外风柱",
+    "on": 1962,
+    "rise": 1967,
+    "fall": 1978,
+    "off": 1985,
+    "color": 16752195,
+    "power": 1
+   },
+   {
+    "shape": "wind_skirt",
+    "caption": "金带横卷",
+    "on": 1978,
+    "rise": 1984,
+    "fall": 2004,
+    "off": 2012,
+    "color": 16764064,
+    "power": 1
+   },
+   {
+    "shape": "mist_dome",
+    "caption": "合掌结罩",
+    "on": 2005,
+    "rise": 2009,
+    "fall": 2022,
+    "off": 2025,
+    "color": 11565311,
+    "power": 1
+   }
+  ],
+  "last": 2024
+ },
+ {
+  "key": "fire_return",
+  "title": "俯冲聚焰",
+  "first": 2025,
+  "layers": [
+   {
+    "shape": "twin_ghost",
+    "caption": "斜向坠影",
+    "on": 2025,
+    "rise": 2031,
+    "fall": 2043,
+    "off": 2051,
+    "color": 16773612,
+    "power": 1
+   },
+   {
+    "shape": "sun_pillar",
+    "caption": "天火压顶",
+    "on": 2046,
+    "rise": 2052,
+    "fall": 2092,
+    "off": 2100,
+    "color": 16748855,
+    "power": 1
+   },
+   {
+    "shape": "solar_eye",
+    "caption": "天盘旋火",
+    "on": 2047,
+    "rise": 2055,
+    "fall": 2090,
+    "off": 2097,
+    "color": 16758867,
+    "power": 0.9
+   },
+   {
+    "shape": "echo_rank",
+    "caption": "仰身长啸",
+    "on": 2095,
+    "rise": 2108,
+    "fall": 2143,
+    "off": 2157,
+    "color": 16773366,
+    "power": 0.8
+   },
+   {
+    "shape": "light_lance",
+    "caption": "贯体金焰",
+    "on": 2133,
+    "rise": 2148,
+    "fall": 2161,
+    "off": 2169,
+    "color": 16767298,
+    "power": 1
+   },
+   {
+    "shape": "fire_shell",
+    "caption": "聚火半球",
+    "on": 2161,
+    "rise": 2172,
+    "fall": 2185,
+    "off": 2194,
+    "color": 16747054,
+    "power": 1
+   },
+   {
+    "shape": "mist_dome",
+    "caption": "紫罩受压",
+    "on": 2186,
+    "rise": 2191,
+    "fall": 2206,
+    "off": 2209,
+    "color": 9860351,
+    "power": 1
+   }
+  ],
+  "last": 2208
+ },
+ {
+  "key": "fire_strike",
+  "title": "火舞旋风",
+  "first": 2209,
+  "layers": [
+   {
+    "shape": "wind_eye",
+    "caption": "红心回旋",
+    "on": 2209,
+    "rise": 2210,
+    "fall": 2213,
+    "off": 2218,
+    "color": 16742471,
+    "power": 1
+   },
+   {
+    "shape": "twin_ghost",
+    "caption": "翻臂倒冲",
+    "on": 2214,
+    "rise": 2224,
+    "fall": 2246,
+    "off": 2258,
+    "color": 16045302,
+    "power": 1
+   },
+   {
+    "shape": "light_lance",
+    "caption": "反身贯地",
+    "on": 2230,
+    "rise": 2235,
+    "fall": 2253,
+    "off": 2265,
+    "color": 16776890,
+    "power": 1
+   },
+   {
+    "shape": "knockback",
+    "caption": "第一道气浪",
+    "on": 2255,
+    "rise": 2262,
+    "fall": 2273,
+    "off": 2286,
+    "color": 16765828,
+    "power": 1
+   },
+   {
+    "shape": "light_lance",
+    "caption": "紫白光轴",
+    "on": 2277,
+    "rise": 2282,
+    "fall": 2299,
+    "off": 2306,
+    "color": 14853631,
+    "power": 1
+   },
+   {
+    "shape": "gold_fist",
+    "caption": "金拳回旋",
+    "on": 2282,
+    "rise": 2287,
+    "fall": 2301,
+    "off": 2309,
+    "color": 16760622,
+    "power": 1
+   },
+   {
+    "shape": "fire_shell",
+    "caption": "赤焰爆开",
+    "on": 2303,
+    "rise": 2312,
+    "fall": 2342,
+    "off": 2352,
+    "color": 16755809,
+    "power": 1
+   },
+   {
+    "shape": "log_swarm",
+    "caption": "断木炸飞",
+    "on": 2304,
+    "rise": 2313,
+    "fall": 2339,
+    "off": 2352,
+    "color": 13536345,
+    "power": 1
+   }
+  ],
+  "last": 2351
+ },
+ {
+  "key": "fire_after",
+  "title": "烈焰余波",
+  "first": 2352,
+  "layers": [
+   {
+    "shape": "fire_shell",
+    "caption": "沸腾火球",
+    "on": 2352,
+    "rise": 2360,
+    "fall": 2404,
+    "off": 2446,
+    "color": 16750166,
+    "power": 1
+   },
+   {
+    "shape": "ash_billows",
+    "caption": "贴地尘墙",
+    "on": 2355,
+    "rise": 2373,
+    "fall": 2421,
+    "off": 2447,
+    "color": 13998966,
+    "power": 1
+   },
+   {
+    "shape": "white_flash",
+    "caption": "白热消隐",
+    "on": 2371,
+    "rise": 2420,
+    "fall": 2441,
+    "off": 2447,
+    "color": 16775396,
+    "power": 1
+   },
+   {
+    "shape": "front_wave",
+    "caption": "谷口冲波",
+    "on": 2468,
+    "rise": 2477,
+    "fall": 2513,
+    "off": 2532,
+    "color": 16757056,
+    "power": 1
+   },
+   {
+    "shape": "log_swarm",
+    "caption": "滚木余火",
+    "on": 2493,
+    "rise": 2504,
+    "fall": 2538,
+    "off": 2559,
+    "color": 12415027,
+    "power": 1
+   },
+   {
+    "shape": "ash_billows",
+    "caption": "后阵火尘",
+    "on": 2544,
+    "rise": 2559,
+    "fall": 2578,
+    "off": 2584,
+    "color": 14321481,
+    "power": 1
+   },
+   {
+    "shape": "front_wave",
+    "caption": "余波压阵",
+    "on": 2563,
+    "rise": 2571,
+    "fall": 2581,
+    "off": 2584,
+    "color": 16761680,
+    "power": 1
+   }
+  ],
+  "last": 2583
+ }
+]

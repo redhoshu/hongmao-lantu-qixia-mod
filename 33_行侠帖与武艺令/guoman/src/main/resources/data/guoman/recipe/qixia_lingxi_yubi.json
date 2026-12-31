@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " A ",
+    "PRP",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "P": {
+      "item": "minecraft:prismarine_crystals"
+    },
+    "R": {
+      "item": "guoman:qixia_ambush_relic"
+    }
+  },
+  "result": {
+    "id": "guoman:qixia_lingxi_yubi",
+    "count": 1
+  }
+}

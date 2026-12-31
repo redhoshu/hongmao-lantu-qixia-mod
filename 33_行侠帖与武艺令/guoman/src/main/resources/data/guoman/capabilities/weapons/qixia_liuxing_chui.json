@@ -1,0 +1,9 @@
+{
+  "type": "guoman:meteor",
+  "attributes": {
+    "common": {
+      "impact": 3,
+      "max_strikes": 4
+    }
+  }
+}

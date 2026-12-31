@@ -1,0 +1,9 @@
+{
+  "type": "guoman:lantu",
+  "attributes": {
+    "common": {
+      "impact": 1.02,
+      "max_strikes": 1
+    }
+  }
+}

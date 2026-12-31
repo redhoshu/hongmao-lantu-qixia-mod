@@ -1,0 +1,9 @@
+{
+  "type": "guoman:niu_xuanfeng",
+  "attributes": {
+    "common": {
+      "impact": 2.65,
+      "max_strikes": 2
+    }
+  }
+}

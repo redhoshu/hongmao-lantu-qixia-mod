@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MMM",
+    "MKM",
+    "MMM"
+  ],
+  "key": {
+    "M": {
+      "item": "minecraft:gold_ingot"
+    },
+    "K": {
+      "item": "guoman:qixia_vat_iron"
+    }
+  },
+  "result": {
+    "id": "guoman:qixia_vat_gold",
+    "count": 1
+  }
+}

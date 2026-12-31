@@ -1,0 +1,9 @@
+{
+  "type": "guoman:doudou",
+  "attributes": {
+    "common": {
+      "impact": 1.45,
+      "max_strikes": 3
+    }
+  }
+}

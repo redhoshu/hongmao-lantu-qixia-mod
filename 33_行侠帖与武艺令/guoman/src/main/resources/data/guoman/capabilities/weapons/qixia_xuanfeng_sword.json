@@ -1,0 +1,9 @@
+{
+  "type": "guoman:dada",
+  "attributes": {
+    "common": {
+      "impact": 1.8,
+      "max_strikes": 3
+    }
+  }
+}

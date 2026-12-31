@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MMM",
+    "MKM",
+    "MMM"
+  ],
+  "key": {
+    "M": {
+      "item": "minecraft:iron_ingot"
+    },
+    "K": {
+      "item": "guoman:qixia_vat_copper"
+    }
+  },
+  "result": {
+    "id": "guoman:qixia_vat_iron",
+    "count": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "guoman:shali",
+  "attributes": {
+    "common": {
+      "impact": 1.35,
+      "max_strikes": 2
+    }
+  }
+}

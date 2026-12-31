@@ -1,0 +1,535 @@
+{
+  "union.purple": {"sounds": [{"name": "guoman:union/purple", "stream": true}]},
+  "union.scroll_alt": {"sounds":[{"name":"guoman:union/scroll_alt","stream":true}]},
+  "union.scroll": {"sounds":[{"name":"guoman:union/scroll","stream":true}]},
+  "union.meeting": {"sounds": [{"name": "guoman:union/meeting", "stream": true}]},
+  "portal.cross": {
+    "subtitle": "subtitles.guoman.portal.cross",
+    "sounds": [
+      {
+        "name": "guoman:qixia/portal_cross",
+        "stream": false
+      }
+    ]
+  },
+  "music.explore": {
+    "subtitle": "subtitles.guoman.music.explore",
+    "sounds": [
+      {
+        "name": "guoman:qixia/music_explore",
+        "stream": true
+      }
+    ]
+  },
+  "npc.greet": {
+    "subtitle": "subtitles.guoman.npc.greet",
+    "sounds": [
+      {
+        "name": "guoman:qixia/npc_greet",
+        "stream": false
+      }
+    ]
+  },
+  "ui.page": {
+    "subtitle": "subtitles.guoman.ui.page",
+    "sounds": [
+      {
+        "name": "guoman:qixia/ui_page",
+        "stream": false
+      }
+    ]
+  },
+  "action.contact": {
+    "subtitle": "subtitles.guoman.action.contact",
+    "sounds": [
+      {
+        "name": "guoman:qixia/action_contact",
+        "stream": false
+      }
+    ]
+  },
+  "qin.pluck": {
+    "subtitle": "subtitles.guoman.qin.pluck",
+    "sounds": [
+      "guoman:qixia/qin_pluck"
+    ]
+  },
+  "silk.hiss": {
+    "subtitle": "subtitles.guoman.silk.hiss",
+    "sounds": [
+      "guoman:qixia/silk_hiss"
+    ]
+  },
+  "silk.snap": {
+    "subtitle": "subtitles.guoman.silk.snap",
+    "sounds": [
+      "guoman:qixia/silk_snap"
+    ]
+  },
+  "silk.spiral": {
+    "subtitle": "subtitles.guoman.silk.spiral",
+    "sounds": [
+      "guoman:qixia/silk_spiral"
+    ]
+  },
+  "silk.shock": {
+    "subtitle": "subtitles.guoman.silk.shock",
+    "sounds": [
+      "guoman:qixia/silk_shock"
+    ]
+  },
+  "staff.plant": {
+    "subtitle": "subtitles.guoman.staff.plant",
+    "sounds": [
+      "guoman:qixia/staff_plant"
+    ]
+  },
+  "staff.sweep": {
+    "subtitle": "subtitles.guoman.staff.sweep",
+    "sounds": [
+      "guoman:qixia/staff_sweep"
+    ]
+  },
+  "meteor.cast": {
+    "subtitle": "subtitles.guoman.meteor.cast",
+    "sounds": [
+      "guoman:qixia/meteor_cast"
+    ]
+  },
+  "melee.break": {
+    "subtitle": "subtitles.guoman.melee.break",
+    "sounds": [
+      "guoman:qixia/melee_break"
+    ]
+  },
+  "thunder.crack": {
+    "subtitle": "subtitles.guoman.thunder.crack",
+    "sounds": [
+      "guoman:qixia/thunder_crack"
+    ]
+  },
+  "art.gather": {
+    "subtitle": "subtitles.guoman.art.gather",
+    "sounds": [
+      "guoman:qixia/art_gather"
+    ]
+  },
+  "combat.draw": {
+    "subtitle": "subtitles.guoman.combat_draw",
+    "sounds": [
+      "guoman:qixia/trigger_draw0",
+      "guoman:qixia/trigger_draw1",
+      "guoman:qixia/trigger_draw2"
+    ]
+  },
+  "combat.step": {
+    "subtitle": "subtitles.guoman.combat_step",
+    "sounds": [
+      "guoman:qixia/trigger_step0",
+      "guoman:qixia/trigger_step1",
+      "guoman:qixia/trigger_step2"
+    ]
+  },
+  "combat.shatter": {
+    "subtitle": "subtitles.guoman.combat_shatter",
+    "sounds": [
+      "guoman:qixia/trigger_shatter0",
+      "guoman:qixia/trigger_shatter1",
+      "guoman:qixia/trigger_shatter2"
+    ]
+  },
+  "combat.block": {
+    "subtitle": "subtitles.guoman.combat_block",
+    "sounds": [
+      "guoman:qixia/trigger_block0",
+      "guoman:qixia/trigger_block1",
+      "guoman:qixia/trigger_block2"
+    ]
+  },
+  "combat.cut": {
+    "subtitle": "subtitles.guoman.combat_cut",
+    "sounds": [
+      "guoman:qixia/trigger_cut0",
+      "guoman:qixia/trigger_cut1",
+      "guoman:qixia/trigger_cut2"
+    ]
+  },
+  "combat.thrust": {
+    "subtitle": "subtitles.guoman.combat_thrust",
+    "sounds": [
+      "guoman:qixia/trigger_thrust0",
+      "guoman:qixia/trigger_thrust1",
+      "guoman:qixia/trigger_thrust2"
+    ]
+  },
+  "combat.impact": {
+    "subtitle": "subtitles.guoman.combat_impact",
+    "sounds": [
+      "guoman:qixia/trigger_impact0",
+      "guoman:qixia/trigger_impact1",
+      "guoman:qixia/trigger_impact2"
+    ]
+  },
+  "combat.parry": {
+    "subtitle": "subtitles.guoman.combat_parry",
+    "sounds": [
+      "guoman:qixia/trigger_parry0",
+      "guoman:qixia/trigger_parry1",
+      "guoman:qixia/trigger_parry2"
+    ]
+  },
+  "blade.xuanfeng": {
+    "subtitle": "subtitles.guoman.blade_xuanfeng",
+    "sounds": [
+      "guoman:qixia/trigger_xuanfeng0"
+    ]
+  },
+  "blade.qingguang": {
+    "subtitle": "subtitles.guoman.blade_qingguang",
+    "sounds": [
+      "guoman:qixia/trigger_qingguang0"
+    ]
+  },
+  "blade.bingpo": {
+    "subtitle": "subtitles.guoman.blade_bingpo",
+    "sounds": [
+      "guoman:qixia/trigger_bingpo0"
+    ]
+  },
+  "blade.changhong": {
+    "subtitle": "subtitles.guoman.blade_changhong",
+    "sounds": [
+      "guoman:qixia/trigger_changhong0"
+    ]
+  },
+  "blade.union": {
+    "subtitle": "subtitles.guoman.blade_union",
+    "sounds": [
+      "guoman:qixia/trigger_union0"
+    ]
+  },
+  "combat.smash": {
+    "subtitle": "subtitles.guoman.combat_smash",
+    "sounds": [
+      "guoman:qixia/trigger_smash0"
+    ]
+  },
+  "blade.benlei": {
+    "subtitle": "subtitles.guoman.blade_benlei",
+    "sounds": [
+      "guoman:qixia/trigger_benlei0"
+    ]
+  },
+  "blade.ziyun": {
+    "subtitle": "subtitles.guoman.blade_ziyun",
+    "sounds": [
+      "guoman:qixia/trigger_ziyun0"
+    ]
+  },
+  "combat.windup": {
+    "subtitle": "subtitles.guoman.combat_windup",
+    "sounds": [
+      "guoman:qixia/trigger_windup0"
+    ]
+  },
+  "blade.yuhua": {
+    "subtitle": "subtitles.guoman.blade_yuhua",
+    "sounds": [
+      "guoman:qixia/trigger_yuhua0"
+    ]
+  },
+  "huowu.tiger_guard": {
+    "subtitle": "subtitles.guoman.huowu.tiger_guard",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/tiger_guard",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.tiger_advance": {
+    "subtitle": "subtitles.guoman.huowu.tiger_advance",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/tiger_advance",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.tiger_break": {
+    "subtitle": "subtitles.guoman.huowu.tiger_break",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/tiger_break",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.cat_blades": {
+    "subtitle": "subtitles.guoman.huowu.cat_blades",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/cat_blades",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.cat_storm": {
+    "subtitle": "subtitles.guoman.huowu.cat_storm",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/cat_storm",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.cat_charge": {
+    "subtitle": "subtitles.guoman.huowu.cat_charge",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/cat_charge",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.cat_spiral": {
+    "subtitle": "subtitles.guoman.huowu.cat_spiral",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/cat_spiral",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.tiger_warning": {
+    "subtitle": "subtitles.guoman.huowu.tiger_warning",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/tiger_warning",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.cat_reply": {
+    "subtitle": "subtitles.guoman.huowu.cat_reply",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/cat_reply",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.cat_fire": {
+    "subtitle": "subtitles.guoman.huowu.cat_fire",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/cat_fire",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.cat_wind": {
+    "subtitle": "subtitles.guoman.huowu.cat_wind",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/cat_wind",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.cat_dive": {
+    "subtitle": "subtitles.guoman.huowu.cat_dive",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/cat_dive",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.cat_leap": {
+    "subtitle": "subtitles.guoman.huowu.cat_leap",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/cat_leap",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.spiral": {
+    "subtitle": "subtitles.guoman.huowu.spiral",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/spiral",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.crash": {
+    "subtitle": "subtitles.guoman.huowu.crash",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/crash",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.split": {
+    "subtitle": "subtitles.guoman.huowu.split",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/split",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.ward": {
+    "subtitle": "subtitles.guoman.huowu.ward",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/ward",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.film_mix": {
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/film_mix",
+        "stream": true
+      }
+    ]
+  },
+  "huowu.film_voice": {
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/film_voice",
+        "stream": true
+      }
+    ]
+  },
+  "huowu.film_bed": {
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/film_bed",
+        "stream": true
+      }
+    ]
+  },
+  "huowu.live_huo": {
+    "subtitle": "subtitles.guoman.huowu.live_huo",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/live_huo",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.live_feng": {
+    "subtitle": "subtitles.guoman.huowu.live_feng",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/live_feng",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.live_what": {
+    "subtitle": "subtitles.guoman.huowu.live_what",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/live_what",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.live_reply": {
+    "subtitle": "subtitles.guoman.huowu.live_reply",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/live_reply",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.live_dive": {
+    "subtitle": "subtitles.guoman.huowu.live_dive",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/live_dive",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.live_rush": {
+    "subtitle": "subtitles.guoman.huowu.live_rush",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/live_rush",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.live_pillar": {
+    "subtitle": "subtitles.guoman.huowu.live_pillar",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/live_pillar",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.live_blast": {
+    "subtitle": "subtitles.guoman.huowu.live_blast",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/live_blast",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.live_ash": {
+    "subtitle": "subtitles.guoman.huowu.live_ash",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/live_ash",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.swing_old_sun": {
+    "subtitle": "subtitles.guoman.huowu.swing_old_sun",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/swing_old_sun",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.swing_gate": {
+    "subtitle": "subtitles.guoman.huowu.swing_gate",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/swing_gate",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.swing_falling_sun": {
+    "subtitle": "subtitles.guoman.huowu.swing_falling_sun",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/swing_falling_sun",
+        "stream": false
+      }
+    ]
+  },
+  "huowu.swing_burning_sky": {
+    "subtitle": "subtitles.guoman.huowu.swing_burning_sky",
+    "sounds": [
+      {
+        "name": "guoman:qixia/huowu/swing_burning_sky",
+        "stream": false
+      }
+    ]
+  }
+}

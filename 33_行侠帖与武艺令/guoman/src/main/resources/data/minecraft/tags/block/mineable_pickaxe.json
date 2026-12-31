@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "guoman:qixia_vat_stone",
+    "guoman:qixia_vat_copper",
+    "guoman:qixia_vat_iron",
+    "guoman:qixia_vat_gold",
+    "guoman:qixia_vat_diamond",
+    "guoman:qixia_vat_netherite"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " L ",
+  "LML",
+  " L "
+ ],
+ "key": {
+  "L": {
+   "item": "minecraft:leather"
+  },
+  "M": {
+   "item": "minecraft:gold_ingot"
+  }
+ },
+ "result": {
+  "id": "guoman:qixia_wine_gourd_gold",
+  "count": 1
+ }
+}

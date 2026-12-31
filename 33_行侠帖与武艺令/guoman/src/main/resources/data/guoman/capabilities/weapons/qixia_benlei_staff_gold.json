@@ -1,0 +1,9 @@
+{
+  "type": "guoman:staff",
+  "attributes": {
+    "common": {
+      "impact": 2.18,
+      "max_strikes": 4
+    }
+  }
+}

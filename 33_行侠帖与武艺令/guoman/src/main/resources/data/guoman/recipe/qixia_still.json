@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " C ",
+    "BMB",
+    "BBB"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:copper_block"
+    },
+    "B": {
+      "item": "minecraft:mud_bricks"
+    },
+    "M": {
+      "item": "minecraft:blast_furnace"
+    }
+  },
+  "result": {
+    "id": "guoman:qixia_still",
+    "count": 1
+  }
+}

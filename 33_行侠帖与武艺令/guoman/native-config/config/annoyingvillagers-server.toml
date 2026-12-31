@@ -1,0 +1,62 @@
+#Keep ForceTickEntity mobs ticking remotely (Herobrine mobs, Null weapons, Blue Demon, BBQ and Jev).
+#Disabling releases their runtime chunk tickets; player-like Steve/Alex/Chris sessions have separate ownership.
+forceTickMobs = false
+#Show the gray [NPC] prefix for Steve, Alex and Chris in the multiplayer player list.
+#Disabled by default so these NPCs look like normal players in the list.
+npcPrefix = true
+#[ONLY WORK WHEN SmartNpc is installed] Chance for Herobrine possess another player npc into Low Herobrine Clone
+# Default: 0.5
+# Range: 0.0 ~ 1.0
+herobrinePossessRate = 0.0
+#Chance for Steve to be Angry after getting killed
+# Default: 0.2
+# Range: 0.0 ~ 1.0
+angrySteveChance = 0.0
+#Make Trident Festival can break block
+tridentFestivalCanBreakBlock = false
+#Turn on all chatting for NPC
+turnOnNpcChat = false
+#Turn on all voice for NPC
+turnOnNpcVoice = false
+#Enable burning items ability for all of Av NPCs and Mobs
+AvMobCanBurnItem = false
+#Living entity types whose held weapons can be disarmed
+affectedEntityTypes = ["annoyingvillagers:villager_scout", "annoyingvillagers:villager_scout_captain", "annoyingvillagers:blue_villager_knight", "annoyingvillagers:green_villager_knight", "annoyingvillagers:red_villager_knight", "annoyingvillagers:purple_villager_knight", "annoyingvillagers:low_herobrine_clone", "annoyingvillagers:low_shadow_herobrine_clone"]
+#The minimum value (in minutes) for Herobrine's random recall time. This value should be lower than or equal the maximum. After a random time between min and max, Herobrine will vanish and return to the Herobrine dimension.
+# Default: 60
+# Range: 1 ~ 10080
+herobrineRecallMinTime = 60
+#The maximum value (in minutes) for Herobrine's random recall time. This value should be greater than or equal to the minimum. After a random time between min and max, Herobrine will vanish and return to the Herobrine dimension.
+# Default: 300
+# Range: 1 ~ 10080
+herobrineRecallMaxTime = 300
+#The minimum value (in minutes) for Angry Steve's random leave time. This value should be lower than or equal the maximum. After a random time between min and max, Angry Steve will feel exhausted and leave the game.
+# Default: 60
+# Range: 1 ~ 10080
+angrySteveLeaveMinTime = 60
+#The maximum value (in minutes) for Angry Steve's random leave time. This value should be greater than or equal to the minimum. After a random time between min and max, Angry Steve will feel exhausted and leave the game.
+# Default: 300
+# Range: 1 ~ 10080
+angrySteveLeaveMaxTime = 300
+#The minimum value (in minutes) for Blue Demon's random leave time. This value should be lower than or equal the maximum. After a random time between min and max, Blue Demon will feel bored and go away."
+# Default: 60
+# Range: 1 ~ 10080
+blueDemonLeaveMinTime = 60
+#The maximum value (in minutes) for Blue Demon's random leave time. This value should be greater than or equal to the minimum. After a random time between min and max, Blue Demon will feel bored and go away.
+# Default: 300
+# Range: 1 ~ 10080
+blueDemonLeaveMaxTime = 300
+#Weapons/items that cannot be disarmed
+weaponBlacklist = ["minecraft:wooden_sword", "minecraft:wooden_shovel", "minecraft:wooden_pickaxe", "minecraft:wooden_axe", "minecraft:wooden_hoe", "minecraft:stone_sword", "minecraft:stone_shovel", "minecraft:stone_pickaxe", "minecraft:stone_axe", "minecraft:stone_hoe", "annoyingvillagers:legendary_sword", "annoyingvillagers:demoniac_voltage_reaver", "annoyingvillagers:shadow_obsidian_weapon", "annoyingvillagers:obsidian_weapon", "annoyingvillagers:bedrock_weapon", "annoyingvillagers:crafting_table", "annoyingvillagers:wooden_door", "annoyingvillagers:ladder", "annoyingvillagers:trapdoor", "annoyingvillagers:null_weapon", "annoyingvillagers:shadow_obsidian_pillar", "annoyingvillagers:ender_glaive", "annoyingvillagers:ender_slayer_scythe", "annoyingvillagers:demoniac_voltage_reaver", "annoyingvillagers:obsidian_sledgehammer", "annoyingvillagers:shadow_obsidian_sword", "annoyingvillagers:warden_axe", "annoyingvillagers:blue_demon_trident", "annoyingvillagers:darkness_sword", "annoyingvillagers:red_steel_axe", "annoyingvillagers:holy_llama_hammer", "annoyingvillagers:woopie_the_sword", "annoyingvillagers:jessica_the_dark_shield"]
+
+[remoteNpcDeparture]
+	#Allow force-ticked NPCs to leave when no external chunk loader covers them.
+	enabled = true
+	#Minimum unattended online simulation time in minutes. Counts only while this NPC owns a force ticket.
+	# Default: 10
+	# Range: 1 ~ 10080
+	minMinutes = 10
+	#Maximum unattended time in minutes. External loading resets the timer; reversed bounds are normalized.
+	# Default: 30
+	# Range: 1 ~ 10080
+	maxMinutes = 30

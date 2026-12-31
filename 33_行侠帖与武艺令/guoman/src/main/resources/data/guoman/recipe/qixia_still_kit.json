@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PMP",
+    "MKM",
+    "PMP"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "M": {
+      "item": "minecraft:mud_bricks"
+    },
+    "K": {
+      "item": "guoman:qixia_still"
+    }
+  },
+  "result": {
+    "id": "guoman:qixia_still_kit",
+    "count": 1
+  }
+}
