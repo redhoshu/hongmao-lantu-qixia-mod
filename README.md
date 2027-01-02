@@ -1,14 +1,14 @@
 # 虹猫蓝兔七侠传 Mod
 
-**[阶段 33 开发代码与编译说明](33_行侠帖与武艺令/)** · **[阶段 19 公开下载](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage19)** · [版本更新总览](CHANGELOG.md)
+**[阶段 39 公开下载](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage39)** · **[阶段 33 开发代码与编译说明](33_行侠帖与武艺令/)** · [版本更新总览](CHANGELOG.md)
 
-阶段 33「行侠帖」把七封委托、师门修习、七剑守谷与白猫家书连成一轮。玩家可以选择把回报用于练招或补齐收藏，完成后带着已有武艺和信物再走一轮。
+阶段 39「七侠江湖独立版」不再依赖第三方模组，只装一个 JAR 即可运行。本轮补齐酿酒与封缸陈放、灯市换锻材、兵器图样与御剑术入令，并做完整构建与 191 项服务端 GameTest。
 
 ## 选择版本
 
-- **阅读最新代码**　[33_行侠帖与武艺令/guoman](33_行侠帖与武艺令/guoman/) 对应 16.81.0-stage33.0。公开目录可编译 Java 并检查章节逻辑，未包含完整运行资源。阶段 20 至 32 的变动合并在这个快照里。
-- **安装公开成品**　[阶段 19](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage19) 提供 JAR、对应的源码压缩包、安装说明与 SHA-256 校验清单。它不含阶段 33 的新增玩法。
-- **查阅早期版本**　阶段 01 和 02 是资产审计与风格规范。阶段 03 至 18 的改动可通过 [CHANGELOG.md](CHANGELOG.md) 和 Git 提交历史查看。
+- **安装公开成品**　[阶段 39](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage39) 对应 16.83.0-stage39.0，只声明 Minecraft 1.21.1 与 NeoForge 21.1.268 为必需依赖，无需史诗战斗、烦人的村民或车万女仆。附件含 JAR、安装说明与 SHA-256 清单。
+- **阅读开发代码**　[33_行侠帖与武艺令/guoman](33_行侠帖与武艺令/guoman/) 对应 16.81.0-stage33.0。公开目录可编译 Java 并检查章节逻辑，未包含完整运行资源。阶段 20 至 32 的变动合并在这个快照里。
+- **查阅早期版本**　阶段 01 和 02 是资产审计与风格规范。阶段 03 至 38 的改动可通过 [CHANGELOG.md](CHANGELOG.md) 和 Git 提交历史查看。
 
 ## 阶段对照
 
@@ -32,23 +32,23 @@
 | `stage16` | 触发演出融合 | stage15.1（沿用） | 战斗状态参数、七剑分色剑光与音效、shader |
 | `stage17` | 七剑合璧关键帧 | stage15.1（沿用） | 九段状态机，终击帧结算 |
 | `stage18` | 大招前摇 | stage15.1（沿用） | 七阶段前摇模板，玩家与 NPC 全接入 |
-| `stage19` | 触发演出融合·握持攻击黑心虎 | **stage19.0** | 七剑网格与握点、黑心虎 rig、光效统一 —— **[下载](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage19)** |
+| `stage19` | 触发演出融合·握持攻击黑心虎 | stage19.0 | 七剑网格与握点、黑心虎 rig、光效统一 |
 | 开发代码 | [行侠帖与武艺令](33_行侠帖与武艺令/) | **stage33.0** | 七封委托、守谷助阵、武艺令、玩家合璧和家书尾声 |
+| `stage39` | 七侠江湖独立版 | **stage39.0** | 酿酒与封缸陈放、灯市换锻材、兵器图样、御剑术入令、去第三方依赖 —— **[下载](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage39)** |
 
-stage01 与 stage02 是审计与风格定稿阶段，没有可运行的 jar，只在仓库里保留文档与资产清单。版本号沿革：`stage03.1 → … → 14.3 → 15.1 →（16–18 沿用 15.1）→ 19.0`；16–18 不换号是为了不与已装存档冲突，三个 jar 同名不同内容，以 `SHA256.txt` 区分。
+stage01 与 stage02 是审计与风格定稿阶段，没有可运行的 jar，只在仓库里保留文档与资产清单。版本号沿革：`stage03.1 → … → 14.3 → 15.1 →（16–18 沿用 15.1）→ 19.0 → … → 39.0`；16–18 不换号是为了不与已装存档冲突，三个 jar 同名不同内容，以 `SHA256.txt` 区分。
 
-## 下载阶段 19 的公开构建
+## 下载阶段 39 的公开构建
 
-当前对外提供 [stage19 的四个附件](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage19)。
+当前对外提供 [stage39 的三个附件](https://github.com/redhoshu/hongmao-lantu-qixia-mod/releases/tag/stage39)。
 
 | 附件 | 说明 |
 |---|---|
-| `guoman-16.81.0-stage19.0.jar` | Mod 本体，20.0 MB |
-| `guoman-16.81.0-stage19.0-src.zip` | 对应源码包，19.3 MB |
+| `guoman-16.83.0-stage39.0.jar` | Mod 本体，105 MB，只依赖 Minecraft + NeoForge |
 | `SHA256.txt` | 该阶段全部产物的校验和 |
 | `INSTALL-zh.md` | 装机、本阶段内容与验收说明 |
 
-上传后逐个比对 GitHub 返回的 `digest` 与本地 sha256，一致。历史版本（stage03–stage18）的改动与体积见 [CHANGELOG.md](CHANGELOG.md)；它们的构建已下架。
+上传后逐个比对 GitHub 返回的 `digest` 与本地 sha256，一致。历史版本（stage03–stage38）的改动与体积见 [CHANGELOG.md](CHANGELOG.md)；它们的构建已下架。
 
 ## 许可
 
